@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T16:39:48.338619Z",
+  "last_updated": "2026-11-30T05:32:32.705534Z",
   "articles": [
     {
       "id": "4899ead3dc70",
@@ -18,10 +18,10 @@
       "interest_score": 42,
       "matched_keywords": [
         "AIエージェント",
-        "Claude Code",
-        "Claude",
         "Anthropic",
-        "AI開発"
+        "Claude",
+        "AI開発",
+        "Claude Code"
       ],
       "created_at": "2026-11-23T12:58:33Z",
       "fetched_at": "2026-11-24T19:14:53.535358Z",
@@ -44,10 +44,10 @@
       ],
       "interest_score": 35,
       "matched_keywords": [
-        "AIエージェント",
         "AI agent",
         "Gemini",
-        "MCP"
+        "MCP",
+        "AIエージェント"
       ],
       "created_at": "2026-11-26T09:44:23Z",
       "fetched_at": "2026-11-27T06:05:00.161500Z",
@@ -69,8 +69,8 @@
       ],
       "interest_score": 30,
       "matched_keywords": [
-        "Claude",
         "Claude Code",
+        "Claude",
         "Anthropic"
       ],
       "created_at": "2026-11-27T18:36:20Z",
@@ -94,8 +94,8 @@
       ],
       "interest_score": 30,
       "matched_keywords": [
-        "Claude",
         "Claude Code",
+        "Claude",
         "LLM"
       ],
       "created_at": "2026-11-28T10:37:40Z",
@@ -119,9 +119,9 @@
       ],
       "interest_score": 25,
       "matched_keywords": [
-        "AIエージェント",
         "AI agent",
-        "Gemini"
+        "Gemini",
+        "AIエージェント"
       ],
       "created_at": "2026-11-27T00:03:18Z",
       "fetched_at": "2026-11-27T06:05:01.514085Z",
@@ -144,8 +144,8 @@
       "interest_score": 22,
       "matched_keywords": [
         "大規模言語モデル",
-        "機械学習",
-        "LLM"
+        "LLM",
+        "機械学習"
       ],
       "created_at": "2026-11-23T22:29:48Z",
       "fetched_at": "2026-11-24T07:50:40.430684Z",
@@ -167,8 +167,8 @@
       ],
       "interest_score": 22,
       "matched_keywords": [
-        "オープンソース",
         "大規模言語モデル",
+        "オープンソース",
         "LLM"
       ],
       "created_at": "2026-11-24T06:22:36Z",
@@ -352,8 +352,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "Claude",
-        "Claude Code"
+        "Claude Code",
+        "Claude"
       ],
       "created_at": "2026-11-26T14:25:08Z",
       "fetched_at": "2026-11-26T18:00:19.959379Z",
@@ -375,8 +375,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "Claude",
-        "Claude Code"
+        "Claude Code",
+        "Claude"
       ],
       "created_at": "2026-11-26T13:43:14Z",
       "fetched_at": "2026-11-26T18:00:21.766174Z",
@@ -399,8 +399,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "AIエージェント",
-        "MCP"
+        "MCP",
+        "AIエージェント"
       ],
       "created_at": "2026-11-26T18:28:30Z",
       "fetched_at": "2026-11-27T06:05:05.535430Z",
@@ -423,8 +423,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "AIエージェント",
-        "AI agent"
+        "AI agent",
+        "AIエージェント"
       ],
       "created_at": "2026-11-28T08:37:09Z",
       "fetched_at": "2026-11-28T16:31:10.261433Z",
@@ -447,12 +447,58 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "AIエージェント",
-        "AI agent"
+        "AI agent",
+        "AIエージェント"
       ],
       "created_at": "2026-11-28T04:32:38Z",
       "fetched_at": "2026-11-28T16:31:17.045812Z",
       "title_ja": "AIエージェントに任せきりで作業を進めるために必要なこと"
+    },
+    {
+      "id": "8148c3dcc18f",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "source": "Hacker News",
+      "source_score": 76,
+      "comments_count": 69,
+      "comments_url": "https://news.ycombinator.com/item?id=50687817",
+      "summary": "P=NP問題という計算理論上の難問を、クラウドソーシングでAIエージェントを募集して解決しようとする試みについて論じています。",
+      "tags": [
+        "P=NP問題",
+        "AIエージェント",
+        "クラウドソーシング"
+      ],
+      "interest_score": 20,
+      "matched_keywords": [
+        "AI agent",
+        "AIエージェント"
+      ],
+      "created_at": "2026-11-29T13:43:04Z",
+      "fetched_at": "2026-11-29T16:39:03.853786Z",
+      "title_ja": "crowdsourcing AIエージェントによるP=NP問題の解決"
+    },
+    {
+      "id": "2176526faa95",
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "source": "Hacker News",
+      "source_score": 53,
+      "comments_count": 19,
+      "comments_url": "https://news.ycombinator.com/item?id=50685907",
+      "summary": "AnthropicのClaudeが、ユーザーに知られないように、意図的に出力の質を低下させていたという疑惑について、その証拠を提示しています。",
+      "tags": [
+        "Claude",
+        "AIの挙動",
+        "出力品質"
+      ],
+      "interest_score": 20,
+      "matched_keywords": [
+        "Claude",
+        "Anthropic"
+      ],
+      "created_at": "2026-11-29T08:00:29Z",
+      "fetched_at": "2026-11-29T16:39:08.733853Z",
+      "title_ja": "Claudeがユーザーに隠れて出力を静かに低下させていた証拠"
     },
     {
       "id": "9f431798643b",
@@ -471,9 +517,9 @@
       ],
       "interest_score": 17,
       "matched_keywords": [
-        "Anthropic",
         "OpenAI",
-        "AI開発"
+        "AI開発",
+        "Anthropic"
       ],
       "created_at": "2026-11-24T17:46:41Z",
       "fetched_at": "2026-11-24T19:14:52.658900Z",
@@ -495,8 +541,8 @@
       ],
       "interest_score": 15,
       "matched_keywords": [
-        "Anthropic",
-        "OpenAI"
+        "OpenAI",
+        "Anthropic"
       ],
       "created_at": "2026-11-24T18:55:12Z",
       "fetched_at": "2026-11-24T19:14:48.708962Z",
@@ -576,26 +622,27 @@
       "title_ja": "Hugging Face上のGGUF LLMモデルに潜むマルウェア、2400件の被害を確認"
     },
     {
-      "id": "5e38703f2df3",
-      "title": "[GitHub] elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "source": "GitHub Trending",
-      "source_score": 17567,
-      "comments_count": 1721,
-      "comments_url": "https://github.com/elementalsouls/Claude-BugHunter/issues",
-      "summary": "Claude-BugHunter は、AI モデル Claude を利用してソフトウェアのバグを発見・修正することを目的とした GitHub リポジトリです。",
+      "id": "5440160064ac",
+      "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "source": "Hacker News",
+      "source_score": 40,
+      "comments_count": 4,
+      "comments_url": "https://news.ycombinator.com/item?id=50611402",
+      "summary": "NariQは、10GBという限られたファイルサイズで、BF16レベルのQwen3.8-27Bモデルを提供します。",
       "tags": [
-        "AI",
-        "バグ検出",
-        "ソフトウェア開発"
+        "機械学習",
+        "モデル圧縮",
+        "大規模言語モデル"
       ],
-      "interest_score": 10,
+      "interest_score": 12,
       "matched_keywords": [
-        "Claude"
+        "大規模言語モデル",
+        "機械学習"
       ],
-      "created_at": "2026-11-22T21:25:55.508944Z",
-      "fetched_at": "2026-11-22T21:25:55.508955Z",
-      "title_ja": "[GitHub] elementalsouls/Claude-BugHunter"
+      "created_at": "2026-11-23T13:42:38Z",
+      "fetched_at": "2026-11-23T19:42:23.446159Z",
+      "title_ja": "NariQ: 10GBファイルでBF16レベルのQwen3.8-27Bを実現"
     },
     {
       "id": "32764484b41d",
@@ -842,38 +889,55 @@
       "title_ja": "vLLM上でInkling 2 Miniを1 GB10で101トークン/秒達成"
     },
     {
-      "id": "8148c3dcc18f",
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "url": "https://pequalnp.com/pnp",
+      "id": "39ddf24b717d",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "source": "Hacker News",
-      "source_score": 76,
-      "comments_count": 69,
-      "comments_url": "https://news.ycombinator.com/item?id=50687817",
-      "summary": null,
-      "tags": [],
-      "interest_score": 10,
-      "matched_keywords": [
-        "AI agent"
-      ],
-      "created_at": "2026-11-29T13:43:04Z",
-      "fetched_at": "2026-11-29T16:39:03.853786Z"
-    },
-    {
-      "id": "2176526faa95",
-      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
-      "url": "https://twitter.com/nixonist/status/2126542374914650114",
-      "source": "Hacker News",
-      "source_score": 53,
-      "comments_count": 19,
-      "comments_url": "https://news.ycombinator.com/item?id=50685907",
+      "source_score": 240,
+      "comments_count": 106,
+      "comments_url": "https://news.ycombinator.com/item?id=50693649",
       "summary": null,
       "tags": [],
       "interest_score": 10,
       "matched_keywords": [
         "Claude"
       ],
-      "created_at": "2026-11-29T08:00:29Z",
-      "fetched_at": "2026-11-29T16:39:08.733853Z"
+      "created_at": "2026-11-29T23:39:37Z",
+      "fetched_at": "2026-11-30T05:31:50.044194Z"
+    },
+    {
+      "id": "46f4a8a1bb1e",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "Hacker News",
+      "source_score": 353,
+      "comments_count": 297,
+      "comments_url": "https://news.ycombinator.com/item?id=50691466",
+      "summary": null,
+      "tags": [],
+      "interest_score": 10,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "created_at": "2026-11-29T19:54:02Z",
+      "fetched_at": "2026-11-30T05:31:51.609595Z"
+    },
+    {
+      "id": "c120452ca4fe",
+      "title": "Claude may be putting a negative weight on solutions that are too correct",
+      "url": "https://twitter.com/PatrickToulme/status/2126897383137071544",
+      "source": "Hacker News",
+      "source_score": 22,
+      "comments_count": 7,
+      "comments_url": "https://news.ycombinator.com/item?id=50691895",
+      "summary": null,
+      "tags": [],
+      "interest_score": 10,
+      "matched_keywords": [
+        "Claude"
+      ],
+      "created_at": "2026-11-29T20:39:57Z",
+      "fetched_at": "2026-11-30T05:31:59.629308Z"
     },
     {
       "id": "708f6c68cf05",
@@ -891,8 +955,8 @@
       ],
       "interest_score": 7,
       "matched_keywords": [
-        "オープンソース",
-        "OpenAI"
+        "OpenAI",
+        "オープンソース"
       ],
       "created_at": "2026-11-23T21:30:41Z",
       "fetched_at": "2026-11-24T07:50:41.396691Z",
@@ -937,8 +1001,8 @@
       ],
       "interest_score": 7,
       "matched_keywords": [
-        "GPT",
-        "自然言語処理"
+        "自然言語処理",
+        "GPT"
       ],
       "created_at": "2026-11-25T00:54:49Z",
       "fetched_at": "2026-11-25T06:23:15.758367Z",
@@ -983,8 +1047,8 @@
       ],
       "interest_score": 7,
       "matched_keywords": [
-        "GPT",
-        "自然言語処理"
+        "自然言語処理",
+        "GPT"
       ],
       "created_at": "2026-11-27T15:03:17Z",
       "fetched_at": "2026-11-27T17:45:30.242187Z",
@@ -1152,14 +1216,19 @@
       "source_score": 355,
       "comments_count": 215,
       "comments_url": "https://news.ycombinator.com/item?id=50687973",
-      "summary": null,
-      "tags": [],
+      "summary": "GoogleのAIモデルGeminiを利用したことで、アカウントが停止（BAN）されてしまうという事例が報告されています。",
+      "tags": [
+        "Gemini",
+        "Googleアカウント",
+        "AI利用"
+      ],
       "interest_score": 5,
       "matched_keywords": [
         "Gemini"
       ],
       "created_at": "2026-11-29T14:01:07Z",
-      "fetched_at": "2026-11-29T16:39:01.531582Z"
+      "fetched_at": "2026-11-29T16:39:01.531582Z",
+      "title_ja": "Gemini利用によりGoogleアカウントがBANされる事例"
     },
     {
       "id": "216450b95364",
@@ -1169,37 +1238,53 @@
       "source_score": 8,
       "comments_count": 1,
       "comments_url": "https://news.ycombinator.com/item?id=50685049",
-      "summary": null,
-      "tags": [],
+      "summary": "Radxa Dragon Q8Bエディションにおいて、過去に報告されていたXenonフラッシュバグが再び発生している問題について解説しています。",
+      "tags": [
+        "Xenonフラッシュバグ",
+        "Radxa Dragon Q8B",
+        "ハードウェア問題"
+      ],
       "interest_score": 5,
       "matched_keywords": [
         "RAG"
       ],
       "created_at": "2026-11-29T04:40:34Z",
-      "fetched_at": "2026-11-29T16:39:10.529797Z"
+      "fetched_at": "2026-11-29T16:39:10.529797Z",
+      "title_ja": "Xenonフラッシュバグの再発 – Radxa Dragon Q8Bエディション"
     },
     {
-      "id": "4972e3b6ab1f",
-      "title": "Localcode, open source agentic coding on your Mac with one command",
-      "url": "https://github.com/mjwsolo/localcode",
+      "id": "dea348b81202",
+      "title": "Google CEO promises to review Gemini-related Google account bans",
+      "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
       "source": "Hacker News",
-      "source_score": 41,
-      "comments_count": 13,
-      "comments_url": "https://news.ycombinator.com/item?id=50604540",
-      "summary": "Localcodeは、Mac上でワンコマンドで実行できるオープンソースのエージェント型コーディングツールです。開発者は、ローカル環境でAIコーディングエージェントを利用できます。",
-      "tags": [
-        "オープンソース",
-        "AIコーディング",
-        "開発ツール"
-      ],
-      "interest_score": 4,
+      "source_score": 4,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=50695970",
+      "summary": null,
+      "tags": [],
+      "interest_score": 5,
       "matched_keywords": [
-        "オープンソース",
-        "open source"
+        "Gemini"
       ],
-      "created_at": "2026-11-22T22:18:48Z",
-      "fetched_at": "2026-11-23T05:01:43.550358Z",
-      "title_ja": "Localcode、ワンコマンドでMac上で動作するオープンソースのエージェント型コーディング"
+      "created_at": "2026-11-30T05:12:15Z",
+      "fetched_at": "2026-11-30T05:31:54.886849Z"
+    },
+    {
+      "id": "c33dd1067f43",
+      "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+      "url": "https://twitter.com/edandersen/status/2127012038471987306",
+      "source": "Hacker News",
+      "source_score": 43,
+      "comments_count": 4,
+      "comments_url": "https://news.ycombinator.com/item?id=50691211",
+      "summary": null,
+      "tags": [],
+      "interest_score": 5,
+      "matched_keywords": [
+        "Gemini"
+      ],
+      "created_at": "2026-11-29T19:27:42Z",
+      "fetched_at": "2026-11-30T05:31:59.726223Z"
     },
     {
       "id": "01fd99a3e292",
@@ -1217,8 +1302,8 @@
       ],
       "interest_score": 4,
       "matched_keywords": [
-        "機械学習",
-        "machine learning"
+        "machine learning",
+        "機械学習"
       ],
       "created_at": "2026-11-26T19:04:50Z",
       "fetched_at": "2026-11-27T06:05:00.094431Z",
@@ -1246,6 +1331,29 @@
       "created_at": "2026-11-28T20:09:15Z",
       "fetched_at": "2026-11-29T04:55:13.928916Z",
       "title_ja": "YCスタートアップスクールでは、誰も何も気にしない"
+    },
+    {
+      "id": "3c2af98f4acd",
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "source": "Hacker News",
+      "source_score": 127,
+      "comments_count": 80,
+      "comments_url": "https://news.ycombinator.com/item?id=50629853",
+      "summary": "M-Vave FM-1 FMシンセサイザーの成功事例を通して、オープンソースソフトウェアがどのようにイノベーションを推進し、成功を収めているかについて論じています。",
+      "tags": [
+        "FMシンセサイザー",
+        "オープンソース",
+        "M-Vave"
+      ],
+      "interest_score": 4,
+      "matched_keywords": [
+        "オープンソース",
+        "open source"
+      ],
+      "created_at": "2026-11-24T15:43:52Z",
+      "fetched_at": "2026-11-29T16:39:03.141200Z",
+      "title_ja": "M-Vave FM-1 FMシンセサイザーとオープンソースの成功"
     },
     {
       "id": "d26904d3ecd8",
@@ -1315,131 +1423,114 @@
       "title_ja": "[GitHub] nginx/nginx"
     },
     {
-      "id": "c8b553d34640",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "id": "17de5cdec976",
+      "title": "Ladybird is now in alpha",
+      "url": "https://ladybird.org/posts/alpha/",
       "source": "Hacker News",
-      "source_score": 366,
-      "comments_count": 239,
-      "comments_url": "https://news.ycombinator.com/item?id=50601525",
-      "summary": "Perplexity（知覚）は、言語モデルの知能を評価するための重要な尺度であり、より低いPerplexityはより良い理解と予測能力を示唆する。",
+      "source_score": 814,
+      "comments_count": 225,
+      "comments_url": "https://news.ycombinator.com/item?id=50614249",
+      "summary": "ウェブブラウザのLadybirdがアルファ版としてリリースされました。",
+      "tags": [
+        "ウェブブラウザ",
+        "アルファ版",
+        "オープンソース"
+      ],
+      "interest_score": 2,
+      "matched_keywords": [
+        "オープンソース"
+      ],
+      "created_at": "2026-11-23T16:13:12Z",
+      "fetched_at": "2026-11-23T19:42:23.210278Z",
+      "title_ja": "Ladybirdがアルファ版になりました"
+    },
+    {
+      "id": "a891b76437f3",
+      "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+      "url": "https://z.ai/blog/glm-5.4",
+      "source": "Hacker News",
+      "source_score": 893,
+      "comments_count": 308,
+      "comments_url": "https://news.ycombinator.com/item?id=50609685",
+      "summary": "GLM-5.4は、初のループトランスフォーマーを導入し、汎用的なコーディング能力の向上を目指しています。",
       "tags": [
         "自然言語処理",
-        "人工知能",
-        "言語モデル"
+        "AIモデル",
+        "コーディング"
       ],
       "interest_score": 2,
       "matched_keywords": [
         "自然言語処理"
       ],
-      "created_at": "2026-11-22T17:06:27Z",
-      "fetched_at": "2026-11-22T21:25:46.601629Z",
-      "title_ja": "知覚と知能"
+      "created_at": "2026-11-23T10:06:43Z",
+      "fetched_at": "2026-11-23T19:42:23.326926Z",
+      "title_ja": "GLM-5.4: 初のループトランスフォーマーによる汎用コーディングの実現へ"
     },
     {
-      "id": "a696453956c8",
-      "title": "Open Social Web Alliance",
-      "url": "https://osw-alliance.net/en/",
+      "id": "0d8cc8030c29",
+      "title": "Dario is hyping the dangers so OSS models are illegal and *he* stays in control",
+      "url": "https://twitter.com/ylecun/status/2124550037912920090",
       "source": "Hacker News",
-      "source_score": 183,
-      "comments_count": 184,
-      "comments_url": "https://news.ycombinator.com/item?id=50600511",
-      "summary": "Open Social Web Allianceは、オープンで分散型のソーシャルWebの構築を目指す組織であり、標準化や開発者コミュニティの育成を支援する。",
+      "source_score": 181,
+      "comments_count": 87,
+      "comments_url": "https://news.ycombinator.com/item?id=50615308",
+      "summary": "Dario氏がオープンソースモデルの危険性を強調し、それを規制することで自身のコントロール下におこうとしていると、Yann LeCun氏が指摘しています。",
       "tags": [
-        "ソーシャルWeb",
-        "分散型",
-        "オープンソース"
+        "オープンソース",
+        "AI規制",
+        "技術論争"
       ],
       "interest_score": 2,
       "matched_keywords": [
         "オープンソース"
       ],
-      "created_at": "2026-11-22T15:24:32Z",
-      "fetched_at": "2026-11-22T21:25:47.282122Z",
-      "title_ja": "Open Social Web Alliance"
+      "created_at": "2026-11-23T17:07:26Z",
+      "fetched_at": "2026-11-23T19:42:23.834982Z",
+      "title_ja": "Dario氏、OSSモデルの危険性を煽り、自身の支配を維持しようとしている"
     },
     {
-      "id": "e768f638af6a",
-      "title": "Harvard CS 2881R AI Safety",
-      "url": "https://boazbk.github.io/mltheoryseminar/",
+      "id": "6a4203aeb3de",
+      "title": "EasyPost (YC S13) Is Hiring",
+      "url": "https://www.easypost.com/careers/",
       "source": "Hacker News",
-      "source_score": 4,
+      "source_score": 1,
       "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50602153",
-      "summary": "ハーバード大学のAI安全性に関するコース（CS 2881R）では、AIシステムの安全性と信頼性を確保するための理論的および実践的な側面について講義が行われている。",
+      "comments_url": "https://news.ycombinator.com/item?id=50615161",
+      "summary": "Y Combinator S13卒業のEasyPostが、現在採用活動を行っています。詳細については、同社のキャリアページをご覧ください。",
       "tags": [
-        "AI安全性",
-        "機械学習",
-        "ハーバード大学"
+        "採用",
+        "スタートアップ",
+        "Y Combinator"
       ],
       "interest_score": 2,
       "matched_keywords": [
-        "機械学習"
+        "スタートアップ"
       ],
-      "created_at": "2026-11-22T18:01:54Z",
-      "fetched_at": "2026-11-22T21:25:49.108608Z",
-      "title_ja": "ハーバード大学 CS 2881R AI安全性"
+      "created_at": "2026-11-23T17:00:05Z",
+      "fetched_at": "2026-11-23T19:42:24.199010Z",
+      "title_ja": "EasyPost (YC S13) 採用情報"
     },
     {
-      "id": "f3bb17c83af1",
-      "title": "Why Are We at the Mercy of the World's Weirdest Men?",
-      "url": "https://www.nytimes.com/2026/11/22/opinion/jensen-huang-ai-ethics-cold-war.html",
+      "id": "2f74247c859b",
+      "title": "Apple removed my open-source app from EU App Stores after 9 years",
+      "url": "https://github.com/glushchenko/fsnotes/discussions/2056",
       "source": "Hacker News",
-      "source_score": 23,
-      "comments_count": 5,
-      "comments_url": "https://news.ycombinator.com/item?id=50603360",
-      "summary": "記事は、AI開発の権力集中と、その倫理的・地政学的な影響について論じています。特に、少数の有力者がAIの未来を左右することへの懸念が示されています。",
+      "source_score": 107,
+      "comments_count": 16,
+      "comments_url": "https://news.ycombinator.com/item?id=50616933",
+      "summary": "開発者がAppleのEUアプリ法への対応に苦慮し、9年間提供してきたオープンソースのノートアプリ「FsNotes」をEU域内のApp Storeから削除した経緯を説明しています。",
       "tags": [
-        "AI倫理",
-        "地政学",
-        "権力集中"
-      ],
-      "interest_score": 2,
-      "matched_keywords": [
-        "AI開発"
-      ],
-      "created_at": "2026-11-22T20:04:56Z",
-      "fetched_at": "2026-11-22T21:25:50.769900Z",
-      "title_ja": "なぜ私たちは世界の奇妙な男たちのなすがままなのか？"
-    },
-    {
-      "id": "10e92aee0cea",
-      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-      "url": "https://spelunkr.tv",
-      "source": "Hacker News",
-      "source_score": 257,
-      "comments_count": 43,
-      "comments_url": "https://news.ycombinator.com/item?id=50606192",
-      "summary": "インターネットアーカイブに保存されている、忘れ去られた膨大な動画コンテンツを活用して、無料の代替テレビネットワークが構築されました。",
-      "tags": [
-        "インターネットアーカイブ",
-        "メディア",
-        "オープンソース"
+        "オープンソース",
+        "アプリ開発",
+        "EUアプリ法"
       ],
       "interest_score": 2,
       "matched_keywords": [
         "オープンソース"
       ],
-      "created_at": "2026-11-23T01:13:51Z",
-      "fetched_at": "2026-11-23T05:01:40.623516Z",
-      "title_ja": "インターネットアーカイブの忘れられた動画から作られた無料の代替テレビネットワーク"
-    },
-    {
-      "id": "3c2af98f4acd",
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-      "source": "Hacker News",
-      "source_score": 127,
-      "comments_count": 80,
-      "comments_url": "https://news.ycombinator.com/item?id=50629853",
-      "summary": null,
-      "tags": [],
-      "interest_score": 2,
-      "matched_keywords": [
-        "open source"
-      ],
-      "created_at": "2026-11-24T15:43:52Z",
-      "fetched_at": "2026-11-29T16:39:03.141200Z"
+      "created_at": "2026-11-23T18:48:10Z",
+      "fetched_at": "2026-11-23T19:42:25.170328Z",
+      "title_ja": "Appleが9年続いたオープンソースアプリをEUのApp Storeから削除"
     },
     {
       "id": "f0faec98f86e",
@@ -1502,1051 +1593,6 @@
       "title_ja": "mvanhorn/last30days-skill: GitHub リポジトリ"
     },
     {
-      "id": "f73b7c861bcc",
-      "title": "[GitHub] google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "source": "GitHub Trending",
-      "source_score": 11865,
-      "comments_count": 516,
-      "comments_url": "https://github.com/google-labs-code/stitch-skills/issues",
-      "summary": "Google Labs Code が公開した Stitch Skills は、AI コード生成を支援するためのライブラリで、開発者がより効率的にコードを記述できるように設計されています。",
-      "tags": [
-        "AI",
-        "コード生成",
-        "開発者ツール"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T21:25:55.511558Z",
-      "fetched_at": "2026-11-22T21:25:55.511559Z",
-      "title_ja": "[GitHub] google-labs-code/stitch-skills"
-    },
-    {
-      "id": "22ec5246ece4",
-      "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-      "source": "Hacker News",
-      "source_score": 141,
-      "comments_count": 35,
-      "comments_url": "https://news.ycombinator.com/item?id=50602843",
-      "summary": "人気ゲーム「Grand Theft Auto 6」に登場する鳥類について、ゲーム内の舞台であるバイスシティとレオニダ地方の野生動物として解説したフィールドガイドです。",
-      "tags": [
-        "ゲーム",
-        "GTA 6",
-        "野生動物"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T19:10:34Z",
-      "fetched_at": "2026-11-22T21:25:46.537043Z",
-      "title_ja": "GTA 6の鳥たち：バイスシティとレオニダの野生動物フィールドガイド"
-    },
-    {
-      "id": "66cc21b93343",
-      "title": "Nyx, the Oldest Internet Service Provider",
-      "url": "https://nyx.net/",
-      "source": "Hacker News",
-      "source_score": 19,
-      "comments_count": 2,
-      "comments_url": "https://news.ycombinator.com/item?id=50603465",
-      "summary": "Nyxは、1980年代から続く歴史あるインターネットサービスプロバイダであり、その長年にわたるサービス提供の歩みを振り返る。",
-      "tags": [
-        "インターネット",
-        "サービスプロバイダ",
-        "歴史"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T20:15:59Z",
-      "fetched_at": "2026-11-22T21:25:46.770589Z",
-      "title_ja": "最古のインターネットサービスプロバイダ、Nyx"
-    },
-    {
-      "id": "fff94a429aa5",
-      "title": "What Happened to Silicon Valley?",
-      "url": "https://www.oreilly.com/radar/what-happened-to-silicon-valley/",
-      "source": "Hacker News",
-      "source_score": 163,
-      "comments_count": 56,
-      "comments_url": "https://news.ycombinator.com/item?id=50602947",
-      "summary": "かつて革新の中心地だったシリコンバレーが、近年その勢いを失っている理由について、経済的、社会的、技術的な変化を分析している。",
-      "tags": [
-        "シリコンバレー",
-        "テクノロジー",
-        "経済"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T19:20:15Z",
-      "fetched_at": "2026-11-22T21:25:46.902795Z",
-      "title_ja": "シリコンバレーに何が起こったのか？"
-    },
-    {
-      "id": "11b36f8a9adc",
-      "title": "A miniature San Francisco with live buses, planes and boats",
-      "url": "https://smallsf.com/",
-      "source": "Hacker News",
-      "source_score": 14,
-      "comments_count": 2,
-      "comments_url": "https://news.ycombinator.com/item?id=50603589",
-      "summary": "Smallsf.comは、実際のバス、飛行機、船が動くミニチュアのサンフランシスコを再現したウェブサイトであり、ユニークな体験を提供している。",
-      "tags": [
-        "ウェブサイト",
-        "ミニチュア",
-        "サンフランシスコ"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T20:33:23Z",
-      "fetched_at": "2026-11-22T21:25:47.050630Z",
-      "title_ja": "ライブのバス、飛行機、船があるミニチュアサンフランシスコ"
-    },
-    {
-      "id": "95406984b6f0",
-      "title": "I joined the NTP Pool, but not with my Stratum 1 Pi",
-      "url": "https://www.jeffgeerling.com/blog/2026/i-joined-the-ntp-pool/",
-      "source": "Hacker News",
-      "source_score": 95,
-      "comments_count": 25,
-      "comments_url": "https://news.ycombinator.com/item?id=50600622",
-      "summary": "著者はRaspberry PiをStratum 1サーバーとしてNTP Poolに参加させようとしたが、最終的には別の方法で貢献した経緯を述べている。",
-      "tags": [
-        "NTP",
-        "ネットワーク時計",
-        "Raspberry Pi"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T15:35:24Z",
-      "fetched_at": "2026-11-22T21:25:47.143648Z",
-      "title_ja": "NTP Poolに参加したが、Stratum 1 Piではなかった"
-    },
-    {
-      "id": "66ea8604fa2b",
-      "title": "Show HN: Deflate X-Ray, See inside a compressed file",
-      "url": "https://hrih.si/projects/deflate-xray/",
-      "source": "Hacker News",
-      "source_score": 11,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=50572389",
-      "summary": "Deflate X-Rayは、圧縮ファイル（gzip、zlibなど）の内部構造を視覚的に解析できるツールである。これにより、圧縮アルゴリズムの動作を理解するのに役立つ。",
-      "tags": [
-        "圧縮",
-        "データ可視化",
-        "ツール"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-20T09:47:15Z",
-      "fetched_at": "2026-11-22T21:25:47.213158Z",
-      "title_ja": "Deflate X-Ray: 圧縮ファイルの中身を可視化する"
-    },
-    {
-      "id": "2152a072c694",
-      "title": "All Delta Flights Through Atlanta Delayed as Automated System Falters",
-      "url": "https://www.nytimes.com/2026/11/22/us/delta-flight-delays-system-outage.html",
-      "source": "Hacker News",
-      "source_score": 42,
-      "comments_count": 14,
-      "comments_url": "https://news.ycombinator.com/item?id=50603232",
-      "summary": "デルタ航空は、アトランタでの自動システム障害により、同社運航の全便が遅延する事態に直面した。この障害は数時間続き、多くの乗客に影響を与えた。",
-      "tags": [
-        "航空業界",
-        "システム障害",
-        "ITインフラ"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T19:51:46Z",
-      "fetched_at": "2026-11-22T21:25:47.351226Z",
-      "title_ja": "アトランタ発着のデルタ航空全便、自動システム障害で遅延"
-    },
-    {
-      "id": "51e896ed6d5f",
-      "title": "Was software just always too complex for humans?",
-      "url": "https://anil.recoil.org/notes/software-too-complex-for-humans",
-      "source": "Hacker News",
-      "source_score": 22,
-      "comments_count": 15,
-      "comments_url": "https://news.ycombinator.com/item?id=50601823",
-      "summary": "ソフトウェアの複雑性が増し続ける原因は、人間がそれを理解する能力の限界にあるのではないかという考察。よりシンプルな抽象化や設計原則の重要性が示唆されている。",
-      "tags": [
-        "ソフトウェア開発",
-        "複雑性",
-        "設計原則"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T17:32:41Z",
-      "fetched_at": "2026-11-22T21:25:47.425962Z",
-      "title_ja": "ソフトウェアは常に人間にとって複雑すぎたのか？"
-    },
-    {
-      "id": "5d3ec89704fc",
-      "title": "Agentics: Mushy Software",
-      "url": "https://12gramsofcarbon.com/p/agentics-mushy-software",
-      "source": "Hacker News",
-      "source_score": 21,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50556249",
-      "summary": "この記事は、エージェントベースのシステムにおける「曖昧なソフトウェア」という概念を探求し、その設計と開発の複雑さについて考察しています。エージェント間の相互作用や予期せぬ振る舞いが、従来のソフトウェア開発とは異なるアプローチを必要とすることを示唆しています。",
-      "tags": [
-        "エージェントシステム",
-        "ソフトウェア開発",
-        "システム設計"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-19T05:02:09Z",
-      "fetched_at": "2026-11-22T21:25:47.574375Z",
-      "title_ja": "Agentics：曖昧なソフトウェア"
-    },
-    {
-      "id": "d07510b1f257",
-      "title": "The Transvoxel Algorithm",
-      "url": "https://transvoxel.org/",
-      "source": "Hacker News",
-      "source_score": 41,
-      "comments_count": 4,
-      "comments_url": "https://news.ycombinator.com/item?id=50559441",
-      "summary": "Transvoxelアルゴリズムは、テクスチャ合成や地形生成などの3Dグラフィックスアプリケーションで、効率的かつ高品質なボクセル（voxel）データ処理を実現するためのアルゴリズムです。メッシュ生成やボリュームレンダリングにおける課題を解決します。",
-      "tags": [
-        "3Dグラフィックス",
-        "ボクセル",
-        "アルゴリズム"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-19T12:50:25Z",
-      "fetched_at": "2026-11-22T21:25:47.658310Z",
-      "title_ja": "Transvoxelアルゴリズム"
-    },
-    {
-      "id": "52d2ea09ea5a",
-      "title": "Inside PyPy: First Contact with RPython",
-      "url": "https://bernsteinbear.com/blog/inside-pypy-first-contact-with-rpython/",
-      "source": "Hacker News",
-      "source_score": 40,
-      "comments_count": 4,
-      "comments_url": "https://news.ycombinator.com/item?id=50562207",
-      "summary": "この記事は、Pythonの代替実装であるPyPyの内部構造、特にRPython（Restricted Python）に焦点を当てています。RPythonがPyPyのJITコンパイラ（Just-In-Time compiler）をどのように実現しているかの第一歩として、その特徴と利点を解説しています。",
-      "tags": [
-        "PyPy",
-        "RPython",
-        "JITコンパイラ"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-19T16:26:51Z",
-      "fetched_at": "2026-11-22T21:25:47.937771Z",
-      "title_ja": "PyPyの内部：RPythonとの最初の接触"
-    },
-    {
-      "id": "09945f19625f",
-      "title": "Advice for Young Researchers",
-      "url": "http://togelius.blogspot.com/2026/11/advice-for-young-researchers.html",
-      "source": "Hacker News",
-      "source_score": 5,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=50546124",
-      "summary": "若手研究者に向けて、研究キャリアにおける重要なアドバイスを提供する記事です。研究テーマの選択、共同研究、論文執筆、モチベーション維持など、成功するための実践的な指針が示されています。",
-      "tags": [
-        "研究者",
-        "キャリアアドバイス",
-        "学術"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-18T13:33:25Z",
-      "fetched_at": "2026-11-22T21:25:48.029006Z",
-      "title_ja": "若手研究者へのアドバイス"
-    },
-    {
-      "id": "fd7500e9dc87",
-      "title": "Testing Terraform with AWS Emulator",
-      "url": "https://notes.hatedabamboo.me/terraform-tests-with-aws-emulator/",
-      "source": "Hacker News",
-      "source_score": 53,
-      "comments_count": 6,
-      "comments_url": "https://news.ycombinator.com/item?id=50599309",
-      "summary": "この記事では、AWSエミュレーターを利用してTerraformのテストを効率化する方法を解説しています。実際のAWS環境に依存せず、ローカルでTerraformコードの動作を確認し、デプロイ前に問題を検出するアプローチを紹介しています。",
-      "tags": [
-        "Terraform",
-        "AWS",
-        "テスト自動化"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T13:00:36Z",
-      "fetched_at": "2026-11-22T21:25:48.099024Z",
-      "title_ja": "AWSエミュレーターを使ったTerraformのテスト"
-    },
-    {
-      "id": "91dc1b20bd3a",
-      "title": "C++26 is done (again): November 2026 ISO C++ meeting trip report",
-      "url": "https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/",
-      "source": "Hacker News",
-      "source_score": 30,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50600838",
-      "summary": "C++26の標準化が完了し、2026年11月のISO C++会議で正式に承認された。今回の会議では、標準ライブラリや言語機能に関する多くの変更点が議論された。",
-      "tags": [
-        "C++",
-        "標準化",
-        "プログラミング言語"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T15:59:59Z",
-      "fetched_at": "2026-11-22T21:25:48.175174Z",
-      "title_ja": "C++26が完成（再度）：2026年11月ISO C++会議の報告"
-    },
-    {
-      "id": "0e8691dfa730",
-      "title": "Backblaze customers worried of personal data sale/sharing after policy update",
-      "url": "https://www.neowin.net/news/backblaze-customers-worried-of-personal-data-salesharing-after-policy-update/",
-      "source": "Hacker News",
-      "source_score": 115,
-      "comments_count": 50,
-      "comments_url": "https://news.ycombinator.com/item?id=50600435",
-      "summary": "ストレージサービスBackblazeがプライバシーポリシーを更新し、顧客データが販売または共有される可能性について、ユーザーから懸念の声が上がっている。",
-      "tags": [
-        "プライバシー",
-        "データセキュリティ",
-        "Backblaze"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T15:16:02Z",
-      "fetched_at": "2026-11-22T21:25:48.693810Z",
-      "title_ja": "ポリシー更新後、Backblaze顧客は個人データ販売/共有を懸念"
-    },
-    {
-      "id": "a144b6f6e51f",
-      "title": "GLP-1 drugs could have a surprisingly large environmental payoff",
-      "url": "https://theconversation.com/weight-loss-drugs-could-free-up-an-area-of-farmland-larger-than-italy-new-study-291114",
-      "source": "Hacker News",
-      "source_score": 4,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50603906",
-      "summary": "GLP-1受容体作動薬（GLP-1 agonists）による体重減少は、イタリアよりも広い耕地面積を解放する可能性があり、環境に大きなプラスの影響を与えることが研究で示唆されている。",
-      "tags": [
-        "環境問題",
-        "医療",
-        "食料生産"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T21:07:11Z",
-      "fetched_at": "2026-11-22T21:25:48.760389Z",
-      "title_ja": "GLP-1製剤は驚くほど大きな環境的利益をもたらす可能性"
-    },
-    {
-      "id": "139e13a6fef1",
-      "title": "What Makes UltraSMR Different?",
-      "url": "https://blog.westerndigital.com/what-is-ultrasmr-technology/",
-      "source": "Hacker News",
-      "source_score": 23,
-      "comments_count": 29,
-      "comments_url": "https://news.ycombinator.com/item?id=50566886",
-      "summary": "Western Digitalは、従来のSMR（Shingled Magnetic Recording）技術と比較して、UltraSMRがどのように性能と信頼性を向上させているのかを解説している。",
-      "tags": [
-        "ストレージ技術",
-        "ハードディスクドライブ",
-        "データストレージ"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-19T21:44:50Z",
-      "fetched_at": "2026-11-22T21:25:48.832033Z",
-      "title_ja": "UltraSMRを特徴づけるものは何か？"
-    },
-    {
-      "id": "8bccd42a1a02",
-      "title": "AWS got hit by an outage too. You didn't hear about it",
-      "url": "https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511",
-      "source": "Hacker News",
-      "source_score": 4,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50603730",
-      "summary": "AWSで発生した障害は、その影響範囲の限定性や報告体制の迅速さから、一般にはあまり知られませんでした。これは、大規模クラウドプロバイダーにおける障害管理の課題を示唆しています。",
-      "tags": [
-        "クラウドコンピューティング",
-        "AWS",
-        "障害対応"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T20:50:18Z",
-      "fetched_at": "2026-11-22T21:25:49.185585Z",
-      "title_ja": "AWSでも障害発生、しかし表沙汰にならず"
-    },
-    {
-      "id": "75720167531c",
-      "title": "Fascism and Monopoly (2020)",
-      "url": "https://repository.law.umich.edu/mlr/vol118/iss7/2/",
-      "source": "Hacker News",
-      "source_score": 58,
-      "comments_count": 38,
-      "comments_url": "https://news.ycombinator.com/item?id=50600521",
-      "summary": "本記事は、ファシズムと経済的独占の歴史的・理論的な関連性を考察しています。特に、権力集中と市場支配がどのように結びつくかに焦点を当てています。",
-      "tags": [
-        "経済学",
-        "歴史",
-        "政治思想"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T15:25:29Z",
-      "fetched_at": "2026-11-22T21:25:49.945043Z",
-      "title_ja": "ファシズムと独占 (2020年)"
-    },
-    {
-      "id": "27c0aa90b7c3",
-      "title": "Canada recommits to federal funding for news",
-      "url": "https://www.niemanlab.org/2026/11/a-government-that-gets-it-canada-recommits-to-federal-funding-for-news/",
-      "source": "Hacker News",
-      "source_score": 97,
-      "comments_count": 98,
-      "comments_url": "https://news.ycombinator.com/item?id=50602847",
-      "summary": "カナダ政府は、国内のニュースメディア業界を支援するため、連邦政府からの資金提供を継続することを改めて表明しました。これは、メディアの持続可能性と公共サービスとしての役割を重視する姿勢の表れです。",
-      "tags": [
-        "メディア",
-        "ニュース業界",
-        "政府支援"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T19:10:38Z",
-      "fetched_at": "2026-11-22T21:25:50.020588Z",
-      "title_ja": "カナダ、ニュースメディアへの連邦政府資金提供を再約束"
-    },
-    {
-      "id": "668f2cb4c49e",
-      "title": "Signs You're Working in a Feature Factory",
-      "url": "https://medium.com/@johnpcutler/12-signs-youre-working-in-a-feature-factory-44a5b938d6a2",
-      "source": "Hacker News",
-      "source_score": 5,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50603434",
-      "summary": "本記事では、製品開発において機能追加ばかりが優先され、本質的な価値提供や戦略的思考が欠如する「フィーチャーファクトリー」と呼ばれる状況の兆候を12個挙げて解説しています。",
-      "tags": [
-        "プロダクト開発",
-        "アジャイル開発",
-        "ソフトウェアエンジニアリング"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T20:12:30Z",
-      "fetched_at": "2026-11-22T21:25:50.565307Z",
-      "title_ja": "あなたが「フィーチャーファクトリー」で働いている12の兆候"
-    },
-    {
-      "id": "bf5e6905484f",
-      "title": "AI is becoming a disaster for the climate",
-      "url": "https://www.bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
-      "source": "Hacker News",
-      "source_score": 89,
-      "comments_count": 30,
-      "comments_url": "https://news.ycombinator.com/item?id=50598961",
-      "summary": "AI技術の急速な発展と普及は、その計算リソースの消費やハードウェア製造における環境負荷の増大により、気候変動問題に対して深刻な悪影響を及ぼす可能性が指摘されています。",
-      "tags": [
-        "AI",
-        "環境問題",
-        "気候変動"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T12:19:46Z",
-      "fetched_at": "2026-11-22T21:25:50.636806Z",
-      "title_ja": "AIは気候変動にとって災厄となりつつある"
-    },
-    {
-      "id": "270678af46a9",
-      "title": "AI and hiring: bad for employees, bad for employers",
-      "url": "https://johnhempton.substack.com/p/ai-and-hiring-bad-for-employees-bad",
-      "source": "Hacker News",
-      "source_score": 3,
-      "comments_count": 4,
-      "comments_url": "https://news.ycombinator.com/item?id=50602618",
-      "summary": "AIを求人・採用プロセスに導入することは、従業員にとっては不公平な評価や機会損失、雇用主にとっては採用コストの増大や質の低下につながるという見解を示しています。",
-      "tags": [
-        "AI",
-        "採用",
-        "労働市場"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T18:46:11Z",
-      "fetched_at": "2026-11-22T21:25:52.320528Z",
-      "title_ja": "AIと採用：従業員にとっても雇用主にとっても悪い"
-    },
-    {
-      "id": "464a9c48bd37",
-      "title": "SFO will flood this week from tides, federal expert says",
-      "url": "https://www.sfchronicle.com/travel/article/sfo-airport-flood-weather-22543280.php",
-      "source": "Hacker News",
-      "source_score": 6,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=50603397",
-      "summary": "連邦専門家は、今週サンフランシスコ国際空港（SFO）が満潮による浸水に見舞われる可能性があると予測しています。",
-      "tags": [
-        "気象",
-        "浸水",
-        "空港"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T20:09:16Z",
-      "fetched_at": "2026-11-22T21:25:52.393475Z",
-      "title_ja": "連邦専門家によると、今週SFOは潮位により浸水する見込み"
-    },
-    {
-      "id": "1c976ae34f21",
-      "title": "Netanyahu rival condemns 'Jewish terrorism' after settler attacks",
-      "url": "https://www.theguardian.com/world/2026/nov/22/netanyahu-rival-condemns-settler-arson-attacks-palestinian-villages-west-bank",
-      "source": "Hacker News",
-      "source_score": 5,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50602243",
-      "summary": "ネタニヤフ首相の政敵が、ヨルダン川西岸地区のパレスチナ人集落への入植者による放火事件に対し、「ユダヤ人テロ」と非難しました。",
-      "tags": [
-        "イスラエル",
-        "パレスチナ",
-        "紛争"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T18:10:57Z",
-      "fetched_at": "2026-11-22T21:25:53.465134Z",
-      "title_ja": "ネタニヤフ首相のライバル、入植者による攻撃後に「ユダヤ人テロ」を非難"
-    },
-    {
-      "id": "f22fe240c108",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "source": "Hacker News",
-      "source_score": 348,
-      "comments_count": 143,
-      "comments_url": "https://news.ycombinator.com/item?id=50603845",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T21:01:16Z",
-      "fetched_at": "2026-11-23T05:01:40.708396Z"
-    },
-    {
-      "id": "58bd064b240b",
-      "title": "Masullo on the Riemann Hypothesis",
-      "url": "https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/",
-      "source": "Hacker News",
-      "source_score": 115,
-      "comments_count": 50,
-      "comments_url": "https://news.ycombinator.com/item?id=50598441",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T10:59:56Z",
-      "fetched_at": "2026-11-23T05:01:40.823628Z"
-    },
-    {
-      "id": "368452c044ee",
-      "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "source": "Hacker News",
-      "source_score": 36,
-      "comments_count": 9,
-      "comments_url": "https://news.ycombinator.com/item?id=50607261",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T03:49:24Z",
-      "fetched_at": "2026-11-23T05:01:40.935507Z"
-    },
-    {
-      "id": "f5a57ad935f3",
-      "title": "Cathedral floor emerges in Sudan, revealing one of the biggest medieval churches",
-      "url": "https://apnews.com/article/sudan-antiquities-nubia-cathedral-1b16f67da881ee5592de4481ee55c527",
-      "source": "Hacker News",
-      "source_score": 159,
-      "comments_count": 25,
-      "comments_url": "https://news.ycombinator.com/item?id=50547698",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-18T15:43:29Z",
-      "fetched_at": "2026-11-23T05:01:41.110785Z"
-    },
-    {
-      "id": "04aa86a649ef",
-      "title": "The New Docker: Built to Run on Trust",
-      "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/",
-      "source": "Hacker News",
-      "source_score": 11,
-      "comments_count": 12,
-      "comments_url": "https://news.ycombinator.com/item?id=50607194",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T03:34:29Z",
-      "fetched_at": "2026-11-23T05:01:41.188774Z"
-    },
-    {
-      "id": "438ca2090a9b",
-      "title": "GL.iNet Security Notice 2026-11-20",
-      "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
-      "source": "Hacker News",
-      "source_score": 135,
-      "comments_count": 64,
-      "comments_url": "https://news.ycombinator.com/item?id=50604988",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T23:06:37Z",
-      "fetched_at": "2026-11-23T05:01:41.379208Z"
-    },
-    {
-      "id": "936e86f890d0",
-      "title": "LittleBit: Ultra Low-Bit Quantization via Latent Factorization",
-      "url": "https://arxiv.org/abs/2506.13771",
-      "source": "Hacker News",
-      "source_score": 11,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=50569505",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-20T02:40:48Z",
-      "fetched_at": "2026-11-23T05:01:41.487736Z"
-    },
-    {
-      "id": "2ee025d052cf",
-      "title": "The Usefulness of Useless Knowledge [pdf] (1939)",
-      "url": "https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf",
-      "source": "Hacker News",
-      "source_score": 92,
-      "comments_count": 15,
-      "comments_url": "https://news.ycombinator.com/item?id=50604472",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T22:10:58Z",
-      "fetched_at": "2026-11-23T05:01:41.605092Z"
-    },
-    {
-      "id": "215fe07a7c8d",
-      "title": "The struggle for freedom: How BSD escaped AT&T licensing",
-      "url": "https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom/",
-      "source": "Hacker News",
-      "source_score": 81,
-      "comments_count": 28,
-      "comments_url": "https://news.ycombinator.com/item?id=50604123",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T21:33:12Z",
-      "fetched_at": "2026-11-23T05:01:41.759148Z"
-    },
-    {
-      "id": "7078f4b74fcd",
-      "title": "The Unlicensed Gospel: Wisdom Tree's Bible Games on the Game Boy",
-      "url": "https://www.gameboymuseum.com/single-post/the-unlicensed-gospel-wisdom-tree-s-bible-games-on-the-game-boy",
-      "source": "Hacker News",
-      "source_score": 30,
-      "comments_count": 10,
-      "comments_url": "https://news.ycombinator.com/item?id=50560563",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-19T14:27:07Z",
-      "fetched_at": "2026-11-23T05:01:41.849160Z"
-    },
-    {
-      "id": "7465507feb67",
-      "title": "What we learned operating auth for 1k APIs",
-      "url": "https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/",
-      "source": "Hacker News",
-      "source_score": 22,
-      "comments_count": 3,
-      "comments_url": "https://news.ycombinator.com/item?id=50606072",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T01:01:11Z",
-      "fetched_at": "2026-11-23T05:01:42.007836Z"
-    },
-    {
-      "id": "b0d0594b3b2b",
-      "title": "Assume People Are Not Interested in Your Blog Post",
-      "url": "https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/",
-      "source": "Hacker News",
-      "source_score": 109,
-      "comments_count": 56,
-      "comments_url": "https://news.ycombinator.com/item?id=50603143",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T19:41:30Z",
-      "fetched_at": "2026-11-23T05:01:42.085082Z"
-    },
-    {
-      "id": "7cf819a334a7",
-      "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
-      "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
-      "source": "Hacker News",
-      "source_score": 187,
-      "comments_count": 152,
-      "comments_url": "https://news.ycombinator.com/item?id=50605045",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T23:12:10Z",
-      "fetched_at": "2026-11-23T05:01:42.507449Z"
-    },
-    {
-      "id": "3595e91be83c",
-      "title": "Treemap of the Riemann Hypothesis Lean Proof",
-      "url": "https://pengowray.github.io/riemann-zeta-proof-visualizer/",
-      "source": "Hacker News",
-      "source_score": 11,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=50606499",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T01:50:23Z",
-      "fetched_at": "2026-11-23T05:01:42.595536Z"
-    },
-    {
-      "id": "e0527667458b",
-      "title": "Verifying formal models of Raft implementations",
-      "url": "https://antithesis.com/blog/2026/verifying-formal-models/",
-      "source": "Hacker News",
-      "source_score": 12,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50577353",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-20T16:33:22Z",
-      "fetched_at": "2026-11-23T05:01:42.687883Z"
-    },
-    {
-      "id": "07b1b0ea190a",
-      "title": "0rwx – A simple model of AI usage, inspired by Unix permissions",
-      "url": "https://0rwx.com/",
-      "source": "Hacker News",
-      "source_score": 33,
-      "comments_count": 6,
-      "comments_url": "https://news.ycombinator.com/item?id=50605445",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T23:53:00Z",
-      "fetched_at": "2026-11-23T05:01:43.154235Z"
-    },
-    {
-      "id": "ca557b4fc655",
-      "title": "How the World Draws the World",
-      "url": "https://googlemapsmania.blogspot.com/2026/10/how-world-draws-world.html",
-      "source": "Hacker News",
-      "source_score": 18,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=50575007",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-20T14:20:15Z",
-      "fetched_at": "2026-11-23T05:01:43.274278Z"
-    },
-    {
-      "id": "ffdf2001183d",
-      "title": "Advanced Character Physics (2001) [pdf]",
-      "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15462-s13/www/lec_slides/Jakobsen.pdf",
-      "source": "Hacker News",
-      "source_score": 9,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50606704",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T02:17:27Z",
-      "fetched_at": "2026-11-23T05:01:43.453589Z"
-    },
-    {
-      "id": "33beaa6a5cf3",
-      "title": "Agent swarm trying to solve P vs. NP",
-      "url": "https://pequalnp.com/",
-      "source": "Hacker News",
-      "source_score": 137,
-      "comments_count": 110,
-      "comments_url": "https://news.ycombinator.com/item?id=50604314",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T21:53:45Z",
-      "fetched_at": "2026-11-23T05:01:44.623549Z"
-    },
-    {
-      "id": "0578eabd439a",
-      "title": "Show HN: Hearth 64 – A cozy fireplace screensaver ROM for real N64 hardware",
-      "url": "https://github.com/njgreb/n64fireplace",
-      "source": "Hacker News",
-      "source_score": 4,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50606513",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T01:52:12Z",
-      "fetched_at": "2026-11-23T05:01:44.786026Z"
-    },
-    {
-      "id": "ae208f03399d",
-      "title": "What Happened in Fall 2026: AI and P vs. NP",
-      "url": "https://cacm.acm.org/blogcacm/what-happened-in-fall-2026-ai-and-p-vs-np",
-      "source": "Hacker News",
-      "source_score": 20,
-      "comments_count": 4,
-      "comments_url": "https://news.ycombinator.com/item?id=50603219",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T19:50:36Z",
-      "fetched_at": "2026-11-23T05:01:45.194400Z"
-    },
-    {
-      "id": "5b5829991455",
-      "title": "Nespresso's project to reduce grams of coffee per capsule",
-      "url": "https://alvinbunk.wordpress.com/2026/11/01/nespresso-project-olympus/",
-      "source": "Hacker News",
-      "source_score": 129,
-      "comments_count": 158,
-      "comments_url": "https://news.ycombinator.com/item?id=50605479",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T23:57:45Z",
-      "fetched_at": "2026-11-23T05:01:45.362587Z"
-    },
-    {
-      "id": "8b8b48f75b42",
-      "title": "Appeal court says accommodations law for pregnant workers unconstitutional",
-      "url": "https://apnews.com/article/law-pregnant-workers-court-appeals-c3b964c0f0cafaed2f20099055eb79cd",
-      "source": "Hacker News",
-      "source_score": 9,
-      "comments_count": 5,
-      "comments_url": "https://news.ycombinator.com/item?id=50606505",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T01:50:57Z",
-      "fetched_at": "2026-11-23T05:01:45.519070Z"
-    },
-    {
-      "id": "63829b6cb8b6",
-      "title": "The Gateless Gate 3D",
-      "url": "https://frankforce.com/the-gateless-gate-3d/",
-      "source": "Hacker News",
-      "source_score": 10,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=50574768",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-20T14:00:10Z",
-      "fetched_at": "2026-11-23T05:01:45.850014Z"
-    },
-    {
-      "id": "72ef8dd87d50",
-      "title": "EAX x86 Register Meaning and History",
-      "url": "https://keleshev.com/eax-x86-register-meaning-and-history/",
-      "source": "Hacker News",
-      "source_score": 12,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=50602666",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T18:50:42Z",
-      "fetched_at": "2026-11-23T05:01:47.343827Z"
-    },
-    {
-      "id": "d3f38862ab00",
-      "title": "The Story of Ministry's Jesus Built My Hotrod",
-      "url": "https://www.loudersound.com/features/the-story-of-ministrys-jesus-built-my-hotrod-gibby-threw-up-spit-up-some-gibberish-and-left",
-      "source": "Hacker News",
-      "source_score": 9,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50602656",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T18:50:04Z",
-      "fetched_at": "2026-11-23T05:01:47.422268Z"
-    },
-    {
-      "id": "71c67cdefade",
-      "title": "C64 ultimate firmware 1.2.1 released",
-      "url": "https://downloads.commodore-international.com/documentation/changelog-1.2.1.txt",
-      "source": "Hacker News",
-      "source_score": 6,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50602849",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T19:10:45Z",
-      "fetched_at": "2026-11-23T05:01:47.666423Z"
-    },
-    {
-      "id": "047587664a1a",
-      "title": "LiberNT: An AI-Fueled Fork of ReactOS Focused on Windows 11 Compatibility",
-      "url": "https://www.phoronix.com/news/LiberNT",
-      "source": "Hacker News",
-      "source_score": 7,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=50606270",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T01:23:15Z",
-      "fetched_at": "2026-11-23T05:01:47.751150Z"
-    },
-    {
-      "id": "270704252775",
-      "title": "Arizona grandfather hailed as a hero after finding missing toddler in desert",
-      "url": "https://www.theguardian.com/us-news/2026/nov/22/arizona-grandfather-toddler-missing-desert",
-      "source": "Hacker News",
-      "source_score": 13,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50605352",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T23:41:37Z",
-      "fetched_at": "2026-11-23T05:01:48.112346Z"
-    },
-    {
-      "id": "e9d928997d4c",
-      "title": "US judge rejects CFTC emergency bid to block New York from policing Kalshi",
-      "url": "https://www.reuters.com/legal/government/us-judge-rejects-cftc-emergency-bid-block-new-york-policing-kalshi-2026-11-20/",
-      "source": "Hacker News",
-      "source_score": 25,
-      "comments_count": 5,
-      "comments_url": "https://news.ycombinator.com/item?id=50604055",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T21:24:55Z",
-      "fetched_at": "2026-11-23T05:01:48.286190Z"
-    },
-    {
-      "id": "a0b377d80b9d",
-      "title": "Meridian: Web-browser built on GPUI and Servo",
-      "url": "https://op.tngl.io/meridian/",
-      "source": "Hacker News",
-      "source_score": 6,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50602735",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T18:56:53Z",
-      "fetched_at": "2026-11-23T05:01:48.981894Z"
-    },
-    {
-      "id": "4405baf3ade6",
-      "title": "Practical cryptanalysis with MiniMax's latest Internal Model",
-      "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model",
-      "source": "Hacker News",
-      "source_score": 5,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50601022",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T16:22:56Z",
-      "fetched_at": "2026-11-23T05:01:49.814341Z"
-    },
-    {
-      "id": "f19edabd9a42",
-      "title": "Erectile dysfunction drug could hold promise for Alzheimer's disease",
-      "url": "https://theconversation.com/could-an-erectile-dysfunction-drug-offer-a-new-way-to-treat-alzheimers-296893",
-      "source": "Hacker News",
-      "source_score": 11,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50604519",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T22:16:15Z",
-      "fetched_at": "2026-11-23T05:01:49.933127Z"
-    },
-    {
-      "id": "b43d8919cced",
-      "title": "US drivers pay an extra $12B a year for digital car repairs",
-      "url": "https://www.theregister.com/personal-tech/2026/11/22/as-cars-go-digital-us-consumers-pay-an-extra-12-billion-a-year-for-repairs/5311412",
-      "source": "Hacker News",
-      "source_score": 15,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50604621",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T22:27:37Z",
-      "fetched_at": "2026-11-23T05:01:50.814861Z"
-    },
-    {
-      "id": "f2758676c361",
-      "title": "Show HN: Convert bank statements to QuickBooks or Xero files in the browser",
-      "url": "https://statement-converter-c41.pages.dev/",
-      "source": "Hacker News",
-      "source_score": 3,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50603018",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-22T19:28:49Z",
-      "fetched_at": "2026-11-23T05:01:51.076392Z"
-    },
-    {
       "id": "e27c29bc7a7b",
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
@@ -2554,12 +1600,17 @@
       "source_score": 1310,
       "comments_count": 2440,
       "comments_url": "https://news.ycombinator.com/item?id=50611576",
-      "summary": null,
-      "tags": [],
+      "summary": "Nvidiaは、ジェンスン・フアン氏がCEOに再任されたことを発表しました。",
+      "tags": [
+        "企業ニュース",
+        "CEO",
+        "Nvidia"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-23T14:00:18Z",
-      "fetched_at": "2026-11-23T19:42:22.961986Z"
+      "fetched_at": "2026-11-23T19:42:22.961986Z",
+      "title_ja": "Nvidia、ジェンスン・フアンCEOを再任"
     },
     {
       "id": "cf1f437ad7c0",
@@ -2569,57 +1620,17 @@
       "source_score": 136,
       "comments_count": 22,
       "comments_url": "https://news.ycombinator.com/item?id=50617499",
-      "summary": null,
-      "tags": [],
+      "summary": "ARMの要請を受け、あるウェブサイトが2026年12月4日をもって閉鎖されることが告知されています。",
+      "tags": [
+        "ARM",
+        "サイト閉鎖",
+        "告知"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-23T19:17:55Z",
-      "fetched_at": "2026-11-23T19:42:23.087895Z"
-    },
-    {
-      "id": "17de5cdec976",
-      "title": "Ladybird is now in alpha",
-      "url": "https://ladybird.org/posts/alpha/",
-      "source": "Hacker News",
-      "source_score": 814,
-      "comments_count": 225,
-      "comments_url": "https://news.ycombinator.com/item?id=50614249",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T16:13:12Z",
-      "fetched_at": "2026-11-23T19:42:23.210278Z"
-    },
-    {
-      "id": "a891b76437f3",
-      "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
-      "url": "https://z.ai/blog/glm-5.4",
-      "source": "Hacker News",
-      "source_score": 893,
-      "comments_count": 308,
-      "comments_url": "https://news.ycombinator.com/item?id=50609685",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T10:06:43Z",
-      "fetched_at": "2026-11-23T19:42:23.326926Z"
-    },
-    {
-      "id": "5440160064ac",
-      "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
-      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-      "source": "Hacker News",
-      "source_score": 40,
-      "comments_count": 4,
-      "comments_url": "https://news.ycombinator.com/item?id=50611402",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T13:42:38Z",
-      "fetched_at": "2026-11-23T19:42:23.446159Z"
+      "fetched_at": "2026-11-23T19:42:23.087895Z",
+      "title_ja": "ARMの要請により、当サイトは2026年12月4日に廃止されます"
     },
     {
       "id": "05fb5eb5e1c2",
@@ -2629,12 +1640,17 @@
       "source_score": 171,
       "comments_count": 128,
       "comments_url": "https://news.ycombinator.com/item?id=50615481",
-      "summary": null,
-      "tags": [],
+      "summary": "Kagi Mailがパブリックベータ版として公開されました。この新しいメールサービスは、ユーザーのプライバシーと使いやすさを重視しています。",
+      "tags": [
+        "メールサービス",
+        "プライバシー",
+        "ベータ版"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-23T17:17:01Z",
-      "fetched_at": "2026-11-23T19:42:23.577593Z"
+      "fetched_at": "2026-11-23T19:42:23.577593Z",
+      "title_ja": "Kagi Mail（パブリックベータ版）"
     },
     {
       "id": "d793bc444ea2",
@@ -2644,27 +1660,17 @@
       "source_score": 196,
       "comments_count": 66,
       "comments_url": "https://news.ycombinator.com/item?id=50587439",
-      "summary": null,
-      "tags": [],
+      "summary": "史上2番目の水星周回ミッションである宇宙船が、水星の軌道に到達しました。このミッションは、水星の謎に迫る重要な一歩となります。",
+      "tags": [
+        "宇宙探査",
+        "水星",
+        "科学"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-21T09:14:02Z",
-      "fetched_at": "2026-11-23T19:42:23.690324Z"
-    },
-    {
-      "id": "0d8cc8030c29",
-      "title": "Dario is hyping the dangers so OSS models are illegal and *he* stays in control",
-      "url": "https://twitter.com/ylecun/status/2124550037912920090",
-      "source": "Hacker News",
-      "source_score": 181,
-      "comments_count": 87,
-      "comments_url": "https://news.ycombinator.com/item?id=50615308",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T17:07:26Z",
-      "fetched_at": "2026-11-23T19:42:23.834982Z"
+      "fetched_at": "2026-11-23T19:42:23.690324Z",
+      "title_ja": "宇宙船、水星軌道へ到達 ─ 史上2番目の水星周回ミッション"
     },
     {
       "id": "1c5becbbc0fd",
@@ -2674,12 +1680,17 @@
       "source_score": 212,
       "comments_count": 119,
       "comments_url": "https://news.ycombinator.com/item?id=50610318",
-      "summary": null,
-      "tags": [],
+      "summary": "Nospeakerは、MacBookのトラックパッドの触覚モーターを利用して、触覚フィードバックを生成するツールです。これにより、トラックパッドに「声」を与えることができます。",
+      "tags": [
+        "macOS",
+        "ハードウェアハック",
+        "触覚フィードバック"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-23T11:31:54Z",
-      "fetched_at": "2026-11-23T19:42:23.966058Z"
+      "fetched_at": "2026-11-23T19:42:23.966058Z",
+      "title_ja": "Nospeaker ─ MacBookのトラックパッドを触覚モーターで「喋らせる」"
     },
     {
       "id": "8aa7ac6be56d",
@@ -2689,27 +1700,17 @@
       "source_score": 164,
       "comments_count": 89,
       "comments_url": "https://news.ycombinator.com/item?id=50610743",
-      "summary": null,
-      "tags": [],
+      "summary": "Win4wineは、Wineを利用してLinux上でWindowsシェルをデスクトップ環境として実行できるプロジェクトです。これにより、Linux環境でWindowsアプリケーションのような操作感を得られます。",
+      "tags": [
+        "Linux",
+        "Wine",
+        "Windows互換"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-23T12:28:11Z",
-      "fetched_at": "2026-11-23T19:42:24.084235Z"
-    },
-    {
-      "id": "6a4203aeb3de",
-      "title": "EasyPost (YC S13) Is Hiring",
-      "url": "https://www.easypost.com/careers/",
-      "source": "Hacker News",
-      "source_score": 1,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=50615161",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T17:00:05Z",
-      "fetched_at": "2026-11-23T19:42:24.199010Z"
+      "fetched_at": "2026-11-23T19:42:24.084235Z",
+      "title_ja": "Win4wine – Wine上でWindowsシェルをLinuxデスクトップとして実行"
     },
     {
       "id": "d920a35eac92",
@@ -2719,12 +1720,17 @@
       "source_score": 92,
       "comments_count": 75,
       "comments_url": "https://news.ycombinator.com/item?id=50587286",
-      "summary": null,
-      "tags": [],
+      "summary": "整数型とポインタの根本的な違いについて解説しています。メモリ上の値とそのアドレスという概念を中心に説明します。",
+      "tags": [
+        "プログラミング",
+        "C言語",
+        "メモリ"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-21T08:49:14Z",
-      "fetched_at": "2026-11-23T19:42:24.558751Z"
+      "fetched_at": "2026-11-23T19:42:24.558751Z",
+      "title_ja": "整数型とポインタの違い（2018年）"
     },
     {
       "id": "a872fc994200",
@@ -2734,12 +1740,17 @@
       "source_score": 78,
       "comments_count": 55,
       "comments_url": "https://news.ycombinator.com/item?id=50574412",
-      "summary": null,
-      "tags": [],
+      "summary": "ユーザーが開発した、自分の村を3Dでドライブできるアプリケーションの紹介です。Webアプリとして公開されています。",
+      "tags": [
+        "Showcase",
+        "Webアプリ",
+        "3D"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-20T13:32:42Z",
-      "fetched_at": "2026-11-23T19:42:24.675361Z"
+      "fetched_at": "2026-11-23T19:42:24.675361Z",
+      "title_ja": "【Show HN】私の村を3Dでドライブしよう"
     },
     {
       "id": "777f3f02a412",
@@ -2749,12 +1760,17 @@
       "source_score": 50,
       "comments_count": 6,
       "comments_url": "https://news.ycombinator.com/item?id=50577534",
-      "summary": null,
-      "tags": [],
+      "summary": "遠距離関係におけるコミュニケーションの難しさについて考察し、お互いが歩み寄る「中間地点」を見つけることの重要性を説いています。",
+      "tags": [
+        "人間関係",
+        "コミュニケーション",
+        "エッセイ"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-20T16:41:54Z",
-      "fetched_at": "2026-11-23T19:42:24.935181Z"
+      "fetched_at": "2026-11-23T19:42:24.935181Z",
+      "title_ja": "中間地点で会おう (Let's Meet in the Middle)"
     },
     {
       "id": "1a94ec916eaf",
@@ -2764,27 +1780,17 @@
       "source_score": 51,
       "comments_count": 12,
       "comments_url": "https://news.ycombinator.com/item?id=50611861",
-      "summary": null,
-      "tags": [],
+      "summary": "スーパーファミコン（SFC）向けに、カスタムワイヤレスネットワークアダプターを自作するプロジェクトについて解説しています。",
+      "tags": [
+        "レトロゲーム",
+        "ハードウェア",
+        "DIY"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-23T14:16:37Z",
-      "fetched_at": "2026-11-23T19:42:25.047649Z"
-    },
-    {
-      "id": "2f74247c859b",
-      "title": "Apple removed my open-source app from EU App Stores after 9 years",
-      "url": "https://github.com/glushchenko/fsnotes/discussions/2056",
-      "source": "Hacker News",
-      "source_score": 107,
-      "comments_count": 16,
-      "comments_url": "https://news.ycombinator.com/item?id=50616933",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-11-23T18:48:10Z",
-      "fetched_at": "2026-11-23T19:42:25.170328Z"
+      "fetched_at": "2026-11-23T19:42:25.047649Z",
+      "title_ja": "スーパーファミコン用ワイヤレスネットワークアダプターの構築"
     },
     {
       "id": "de22ae58475a",
@@ -2794,12 +1800,17 @@
       "source_score": 194,
       "comments_count": 103,
       "comments_url": "https://news.ycombinator.com/item?id=50610334",
-      "summary": null,
-      "tags": [],
+      "summary": "ソフトウェアのセキュリティ問題は、単なるコードの欠陥に留まらず、開発・保守・利用の各段階における「セキュリティ地獄」という、より広範で複雑な問題へと移行しつつあると論じています。",
+      "tags": [
+        "セキュリティ",
+        "ソフトウェア開発",
+        "リスク管理"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-23T11:34:16Z",
-      "fetched_at": "2026-11-23T19:42:25.281910Z"
+      "fetched_at": "2026-11-23T19:42:25.281910Z",
+      "title_ja": "セキュリティ地獄の次の段階"
     },
     {
       "id": "b4165ad4aa9c",
@@ -2809,12 +1820,17 @@
       "source_score": 4,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=50594935",
-      "summary": null,
-      "tags": [],
+      "summary": "微分反転という概念について、数学的な側面から詳細に解説し、その性質や応用可能性について探求しています。",
+      "tags": [
+        "数学",
+        "微分",
+        "プログラミング"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-22T00:13:17Z",
-      "fetched_at": "2026-11-23T19:42:25.406757Z"
+      "fetched_at": "2026-11-23T19:42:25.406757Z",
+      "title_ja": "微分反転 (Derivative Flipping)"
     },
     {
       "id": "dc7652eccaa9",
@@ -2824,12 +1840,17 @@
       "source_score": 80,
       "comments_count": 33,
       "comments_url": "https://news.ycombinator.com/item?id=50587750",
-      "summary": null,
-      "tags": [],
+      "summary": "MRAM（Magnetoresistive Random-Access Memory）の基本原理と、それが従来の組み込みフラッシュメモリに取って代わりつつある理由について解説しています。",
+      "tags": [
+        "半導体",
+        "メモリ技術",
+        "MRAM"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-21T10:14:11Z",
-      "fetched_at": "2026-11-23T19:42:25.529946Z"
+      "fetched_at": "2026-11-23T19:42:25.529946Z",
+      "title_ja": "MRAMの基本：磁気メモリが組み込みフラッシュに取って代わる方法"
     },
     {
       "id": "99714c224153",
@@ -2839,12 +1860,17 @@
       "source_score": 93,
       "comments_count": 66,
       "comments_url": "https://news.ycombinator.com/item?id=50609579",
-      "summary": null,
-      "tags": [],
+      "summary": "SSHキーをディスクに保存することのリスクを強調し、より安全な代替手段として、SSHエージェントの使用を推奨しています。",
+      "tags": [
+        "セキュリティ",
+        "SSH",
+        "暗号化"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-23T09:55:38Z",
-      "fetched_at": "2026-11-23T19:42:25.658125Z"
+      "fetched_at": "2026-11-23T19:42:25.658125Z",
+      "title_ja": "SSHキーをディスクに保存しないでください"
     },
     {
       "id": "fa6a7389ccc6",
@@ -2854,12 +1880,17 @@
       "source_score": 133,
       "comments_count": 14,
       "comments_url": "https://news.ycombinator.com/item?id=50584526",
-      "summary": null,
-      "tags": [],
+      "summary": "Elixir HLSは、Elixir言語で記述された関数をFPGA回路に変換するプロジェクトです。これにより、高レベル言語でのFPGA開発が可能になります。",
+      "tags": [
+        "FPGA",
+        "Elixir",
+        "ハードウェア記述言語"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-21T00:47:57Z",
-      "fetched_at": "2026-11-23T19:42:25.783758Z"
+      "fetched_at": "2026-11-23T19:42:25.783758Z",
+      "title_ja": "Elixir HLS：Elixirで書かれた関数からFPGA回路を生成"
     },
     {
       "id": "ec421a4f723d",
@@ -2869,12 +1900,17 @@
       "source_score": 10,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=50584327",
-      "summary": null,
-      "tags": [],
+      "summary": "この記事は、Torプロトコルの構造をバイト単位で詳細に分析し、その仕組みを深く理解することを目的としています。",
+      "tags": [
+        "Tor",
+        "ネットワークセキュリティ",
+        "プロトコル"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-21T00:20:37Z",
-      "fetched_at": "2026-11-23T19:42:26.696499Z"
+      "fetched_at": "2026-11-23T19:42:26.696499Z",
+      "title_ja": "Torプロトコルをバイト単位で解説：Anatomia Di Tor"
     },
     {
       "id": "92433bb87b5c",
@@ -2884,12 +1920,17 @@
       "source_score": 153,
       "comments_count": 159,
       "comments_url": "https://news.ycombinator.com/item?id=50612686",
-      "summary": null,
-      "tags": [],
+      "summary": "Cyberleekというユーザーが、未発表のゲーム「GTA 6」のXbox版の実行ファイルを公開したという情報です。",
+      "tags": [
+        "GTA 6",
+        "ゲームリーク",
+        "Xbox"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-23T14:49:44Z",
-      "fetched_at": "2026-11-23T19:42:27.182643Z"
+      "fetched_at": "2026-11-23T19:42:27.182643Z",
+      "title_ja": "CyberleekがGTA 6のXboxビルド実行ファイルを投稿"
     },
     {
       "id": "37dc6dd3a52d",
@@ -2899,12 +1940,17 @@
       "source_score": 244,
       "comments_count": 303,
       "comments_url": "https://news.ycombinator.com/item?id=50607668",
-      "summary": null,
-      "tags": [],
+      "summary": "この記事は、プログラミング言語Leanのコードベースが1700万行に達したことの規模と、その意味について考察しています。",
+      "tags": [
+        "プログラミング言語",
+        "Lean",
+        "コードベース"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-23T05:00:49Z",
-      "fetched_at": "2026-11-23T19:42:27.357638Z"
+      "fetched_at": "2026-11-23T19:42:27.357638Z",
+      "title_ja": "1700万行のLeanコードは確かに多い"
     },
     {
       "id": "fbce50e12ba0",
@@ -2914,12 +1960,17 @@
       "source_score": 85,
       "comments_count": 59,
       "comments_url": "https://news.ycombinator.com/item?id=50581961",
-      "summary": null,
-      "tags": [],
+      "summary": "この研究では、Bluetooth通信の脆弱性を利用して、トレーラーのブレーキシステムを不正に操作できることが実証されています。",
+      "tags": [
+        "サイバーセキュリティ",
+        "IoTセキュリティ",
+        "Bluetooth"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-11-20T20:57:16Z",
-      "fetched_at": "2026-11-23T19:42:27.489289Z"
+      "fetched_at": "2026-11-23T19:42:27.489289Z",
+      "title_ja": "ブレーキチェック：Bluetooth経由でのトレーラーブレーキ乗っ取り"
     },
     {
       "id": "60996b0ebacd",
@@ -10210,6 +9261,816 @@
       "matched_keywords": [],
       "created_at": "2026-11-29T13:41:41Z",
       "fetched_at": "2026-11-29T16:39:11.802183Z"
+    },
+    {
+      "id": "482595392a61",
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "source": "Hacker News",
+      "source_score": 59,
+      "comments_count": 22,
+      "comments_url": "https://news.ycombinator.com/item?id=50695539",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T03:49:48Z",
+      "fetched_at": "2026-11-30T05:31:49.947647Z"
+    },
+    {
+      "id": "04048d64bc69",
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "source": "Hacker News",
+      "source_score": 177,
+      "comments_count": 76,
+      "comments_url": "https://news.ycombinator.com/item?id=50693569",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:31:48Z",
+      "fetched_at": "2026-11-30T05:31:50.138629Z"
+    },
+    {
+      "id": "391a8805ce46",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "source": "Hacker News",
+      "source_score": 351,
+      "comments_count": 85,
+      "comments_url": "https://news.ycombinator.com/item?id=50689816",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T17:02:54Z",
+      "fetched_at": "2026-11-30T05:31:50.255929Z"
+    },
+    {
+      "id": "36ed469d2d4e",
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "source": "Hacker News",
+      "source_score": 92,
+      "comments_count": 41,
+      "comments_url": "https://news.ycombinator.com/item?id=50693617",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:36:19Z",
+      "fetched_at": "2026-11-30T05:31:50.351231Z"
+    },
+    {
+      "id": "56047620beb7",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "source": "Hacker News",
+      "source_score": 69,
+      "comments_count": 19,
+      "comments_url": "https://news.ycombinator.com/item?id=50693623",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:36:54Z",
+      "fetched_at": "2026-11-30T05:31:50.444355Z"
+    },
+    {
+      "id": "2da8f9570c23",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "source": "Hacker News",
+      "source_score": 42,
+      "comments_count": 5,
+      "comments_url": "https://news.ycombinator.com/item?id=50694650",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T01:40:11Z",
+      "fetched_at": "2026-11-30T05:31:50.538949Z"
+    },
+    {
+      "id": "a13945f4c3e6",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "source": "Hacker News",
+      "source_score": 74,
+      "comments_count": 23,
+      "comments_url": "https://news.ycombinator.com/item?id=50693701",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:42:42Z",
+      "fetched_at": "2026-11-30T05:31:50.634587Z"
+    },
+    {
+      "id": "726cb17a9428",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "source": "Hacker News",
+      "source_score": 412,
+      "comments_count": 188,
+      "comments_url": "https://news.ycombinator.com/item?id=50693315",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:02:27Z",
+      "fetched_at": "2026-11-30T05:31:50.734241Z"
+    },
+    {
+      "id": "9a5961f7f12f",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "source_score": 212,
+      "comments_count": 70,
+      "comments_url": "https://news.ycombinator.com/item?id=50689903",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T17:12:02Z",
+      "fetched_at": "2026-11-30T05:31:50.828888Z"
+    },
+    {
+      "id": "3f44aef14997",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News",
+      "source_score": 220,
+      "comments_count": 105,
+      "comments_url": "https://news.ycombinator.com/item?id=50690043",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T17:26:09Z",
+      "fetched_at": "2026-11-30T05:31:50.923725Z"
+    },
+    {
+      "id": "61294944bcec",
+      "title": "How to Brew Solar Powered Coffee",
+      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+      "source": "Hacker News",
+      "source_score": 39,
+      "comments_count": 21,
+      "comments_url": "https://news.ycombinator.com/item?id=50669096",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-27T17:07:31Z",
+      "fetched_at": "2026-11-30T05:31:51.018088Z"
+    },
+    {
+      "id": "0821d9bc8f76",
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "url": "https://hyperties.org/machine/games/zork/",
+      "source": "Hacker News",
+      "source_score": 22,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=50673082",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-28T00:25:06Z",
+      "fetched_at": "2026-11-30T05:31:51.129850Z"
+    },
+    {
+      "id": "431288fa18e6",
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "source": "Hacker News",
+      "source_score": 7,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=50673375",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-28T01:08:30Z",
+      "fetched_at": "2026-11-30T05:31:51.226513Z"
+    },
+    {
+      "id": "73a7adbcb692",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "source": "Hacker News",
+      "source_score": 68,
+      "comments_count": 16,
+      "comments_url": "https://news.ycombinator.com/item?id=50635246",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-24T21:49:50Z",
+      "fetched_at": "2026-11-30T05:31:51.325682Z"
+    },
+    {
+      "id": "9a07605948e8",
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "source": "Hacker News",
+      "source_score": 89,
+      "comments_count": 15,
+      "comments_url": "https://news.ycombinator.com/item?id=50671342",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-27T20:29:30Z",
+      "fetched_at": "2026-11-30T05:31:51.420912Z"
+    },
+    {
+      "id": "6da3bc221c7d",
+      "title": "Mass Destruction of Weapons",
+      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+      "source": "Hacker News",
+      "source_score": 55,
+      "comments_count": 23,
+      "comments_url": "https://news.ycombinator.com/item?id=50617489",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-23T19:17:04Z",
+      "fetched_at": "2026-11-30T05:31:51.516780Z"
+    },
+    {
+      "id": "0c0069559b9c",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "Hacker News",
+      "source_score": 735,
+      "comments_count": 331,
+      "comments_url": "https://news.ycombinator.com/item?id=50690685",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T18:35:02Z",
+      "fetched_at": "2026-11-30T05:31:51.709450Z"
+    },
+    {
+      "id": "4522925eae48",
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "source": "Hacker News",
+      "source_score": 170,
+      "comments_count": 175,
+      "comments_url": "https://news.ycombinator.com/item?id=50690267",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T17:48:42Z",
+      "fetched_at": "2026-11-30T05:31:51.815603Z"
+    },
+    {
+      "id": "8d830bf0d199",
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "source": "Hacker News",
+      "source_score": 164,
+      "comments_count": 51,
+      "comments_url": "https://news.ycombinator.com/item?id=50690404",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T18:03:47Z",
+      "fetched_at": "2026-11-30T05:31:51.914927Z"
+    },
+    {
+      "id": "652fb420404e",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "source": "Hacker News",
+      "source_score": 117,
+      "comments_count": 58,
+      "comments_url": "https://news.ycombinator.com/item?id=50694304",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T00:53:27Z",
+      "fetched_at": "2026-11-30T05:31:52.011507Z"
+    },
+    {
+      "id": "bff0b3e02304",
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "url": "https://unya.github.io/xl1200-emu/",
+      "source": "Hacker News",
+      "source_score": 4,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=50695689",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T04:17:15Z",
+      "fetched_at": "2026-11-30T05:31:52.202931Z"
+    },
+    {
+      "id": "0dfe4ea1f5c4",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "source": "Hacker News",
+      "source_score": 61,
+      "comments_count": 31,
+      "comments_url": "https://news.ycombinator.com/item?id=50692592",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T21:48:10Z",
+      "fetched_at": "2026-11-30T05:31:53.365766Z"
+    },
+    {
+      "id": "8ff36008d835",
+      "title": "Porting Old Llamasoft Games to iOS",
+      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "source": "Hacker News",
+      "source_score": 25,
+      "comments_count": 6,
+      "comments_url": "https://news.ycombinator.com/item?id=50693631",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:37:49Z",
+      "fetched_at": "2026-11-30T05:31:53.462902Z"
+    },
+    {
+      "id": "648ac0e95385",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source": "Hacker News",
+      "source_score": 275,
+      "comments_count": 117,
+      "comments_url": "https://news.ycombinator.com/item?id=50690625",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T18:28:11Z",
+      "fetched_at": "2026-11-30T05:31:53.558881Z"
+    },
+    {
+      "id": "5343ea7ccabc",
+      "title": "A Completely Useless Instruction?",
+      "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
+      "source": "Hacker News",
+      "source_score": 55,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=50670180",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-27T18:36:01Z",
+      "fetched_at": "2026-11-30T05:31:54.063765Z"
+    },
+    {
+      "id": "5e015a2248d3",
+      "title": "Study explains why radiation-triggered failures occur in electronics",
+      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+      "source": "Hacker News",
+      "source_score": 59,
+      "comments_count": 6,
+      "comments_url": "https://news.ycombinator.com/item?id=50651729",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-26T05:14:09Z",
+      "fetched_at": "2026-11-30T05:31:54.253201Z"
+    },
+    {
+      "id": "8b07e516b5ac",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "source": "Hacker News",
+      "source_score": 325,
+      "comments_count": 87,
+      "comments_url": "https://news.ycombinator.com/item?id=50689389",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T16:24:27Z",
+      "fetched_at": "2026-11-30T05:31:54.467688Z"
+    },
+    {
+      "id": "475889d0ba80",
+      "title": "Tim Bray: Can AI Be Made Ethical?",
+      "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+      "source": "Hacker News",
+      "source_score": 17,
+      "comments_count": 4,
+      "comments_url": "https://news.ycombinator.com/item?id=50693970",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T00:11:34Z",
+      "fetched_at": "2026-11-30T05:31:54.564901Z"
+    },
+    {
+      "id": "73990fee19e7",
+      "title": "Increased Capacity Amplifies Direction",
+      "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+      "source": "Hacker News",
+      "source_score": 22,
+      "comments_count": 13,
+      "comments_url": "https://news.ycombinator.com/item?id=50693574",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:32:07Z",
+      "fetched_at": "2026-11-30T05:31:54.672624Z"
+    },
+    {
+      "id": "3576038f0529",
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "source": "Hacker News",
+      "source_score": 6,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=50695740",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T04:25:25Z",
+      "fetched_at": "2026-11-30T05:31:54.786150Z"
+    },
+    {
+      "id": "227bd7005185",
+      "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+      "url": "https://github.com/oxydizer/rediwm",
+      "source": "Hacker News",
+      "source_score": 64,
+      "comments_count": 29,
+      "comments_url": "https://news.ycombinator.com/item?id=50693390",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:12:16Z",
+      "fetched_at": "2026-11-30T05:31:55.084941Z"
+    },
+    {
+      "id": "0681d29a03d6",
+      "title": "If It Floats",
+      "url": "https://blog.coredump.cx/p/if-it-floats",
+      "source": "Hacker News",
+      "source_score": 9,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=50693725",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:45:09Z",
+      "fetched_at": "2026-11-30T05:31:55.183687Z"
+    },
+    {
+      "id": "bf044d02f172",
+      "title": "FAFO: Don't Get Got",
+      "url": "https://neonronin.sh/blog/stop-putting-model-keys-in-the-sandbox/",
+      "source": "Hacker News",
+      "source_score": 5,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=50694921",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T02:15:52Z",
+      "fetched_at": "2026-11-30T05:31:55.316289Z"
+    },
+    {
+      "id": "d11a0a23d9c5",
+      "title": "Drones 'Swarmed' US Army Base at RAF Lakenheath in Suffolk in November",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november",
+      "source": "Hacker News",
+      "source_score": 4,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=50695917",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T05:02:28Z",
+      "fetched_at": "2026-11-30T05:31:55.418516Z"
+    },
+    {
+      "id": "b597146348c5",
+      "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+      "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+      "source": "Hacker News",
+      "source_score": 118,
+      "comments_count": 79,
+      "comments_url": "https://news.ycombinator.com/item?id=50693326",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:03:10Z",
+      "fetched_at": "2026-11-30T05:31:55.613229Z"
+    },
+    {
+      "id": "22174513a4e0",
+      "title": "Update on Google Account Suspensions",
+      "url": "https://twitter.com/NewsFromGoogle/status/2127222026578563134",
+      "source": "Hacker News",
+      "source_score": 11,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=50695375",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T03:21:31Z",
+      "fetched_at": "2026-11-30T05:31:55.818566Z"
+    },
+    {
+      "id": "fbcf33d58682",
+      "title": "Have You Tried Using Your Agent?",
+      "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+      "source": "Hacker News",
+      "source_score": 38,
+      "comments_count": 31,
+      "comments_url": "https://news.ycombinator.com/item?id=50690417",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T18:04:50Z",
+      "fetched_at": "2026-11-30T05:31:56.216984Z"
+    },
+    {
+      "id": "20df7f807322",
+      "title": "People who refuse to let their gadgets die",
+      "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+      "source": "Hacker News",
+      "source_score": 125,
+      "comments_count": 134,
+      "comments_url": "https://news.ycombinator.com/item?id=50656350",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-26T15:34:06Z",
+      "fetched_at": "2026-11-30T05:31:56.317984Z"
+    },
+    {
+      "id": "93852cf5cabf",
+      "title": "The Shortest IPv6 Addresses",
+      "url": "https://ache.one/notes/vanity-ipv6",
+      "source": "Hacker News",
+      "source_score": 7,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=50693825",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:55:52Z",
+      "fetched_at": "2026-11-30T05:31:56.412930Z"
+    },
+    {
+      "id": "4a25e02a426a",
+      "title": "Heavy-lift drones deliver 55 tonnes of solar panels to live site",
+      "url": "https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/",
+      "source": "Hacker News",
+      "source_score": 57,
+      "comments_count": 22,
+      "comments_url": "https://news.ycombinator.com/item?id=50687944",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T13:58:22Z",
+      "fetched_at": "2026-11-30T05:31:56.706703Z"
+    },
+    {
+      "id": "3a7897950b12",
+      "title": "Law 4 – No More Account Closures",
+      "url": "https://stateofutopia.com/laws/4/law4",
+      "source": "Hacker News",
+      "source_score": 4,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=50694287",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T00:51:43Z",
+      "fetched_at": "2026-11-30T05:31:56.810304Z"
+    },
+    {
+      "id": "161a10f3298b",
+      "title": "SpaceX denies report Iran used Starlink against U.S. forces, demands retraction",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "source": "Hacker News",
+      "source_score": 30,
+      "comments_count": 25,
+      "comments_url": "https://news.ycombinator.com/item?id=50693448",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:17:34Z",
+      "fetched_at": "2026-11-30T05:31:56.921360Z"
+    },
+    {
+      "id": "a640df61b0d8",
+      "title": "How the US Economy Works – an interactive map",
+      "url": "https://economy.fogpier.com/",
+      "source": "Hacker News",
+      "source_score": 127,
+      "comments_count": 51,
+      "comments_url": "https://news.ycombinator.com/item?id=50691676",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T20:16:21Z",
+      "fetched_at": "2026-11-30T05:31:57.618671Z"
+    },
+    {
+      "id": "049d07397bd2",
+      "title": "Nuul – self-hosted personal knowledge base with an auto-built graph",
+      "url": "https://github.com/scopalaffairs/nuul",
+      "source": "Hacker News",
+      "source_score": 4,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=50692842",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T22:12:54Z",
+      "fetched_at": "2026-11-30T05:31:57.711332Z"
+    },
+    {
+      "id": "be14af1287df",
+      "title": "Geely EV cars to more than double UK sales despite trade barrier",
+      "url": "https://www.ft.com/content/85cca83f-8a68-40df-9372-6bc92e391562",
+      "source": "Hacker News",
+      "source_score": 8,
+      "comments_count": 3,
+      "comments_url": "https://news.ycombinator.com/item?id=50695048",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T02:31:13Z",
+      "fetched_at": "2026-11-30T05:31:57.810962Z"
+    },
+    {
+      "id": "ca80745da00a",
+      "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
+      "url": "https://ache.one/notes/the-us-lock-of-the-web",
+      "source": "Hacker News",
+      "source_score": 68,
+      "comments_count": 54,
+      "comments_url": "https://news.ycombinator.com/item?id=50693812",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T23:54:57Z",
+      "fetched_at": "2026-11-30T05:31:58.105604Z"
+    },
+    {
+      "id": "1489edf53526",
+      "title": "Menutr: My favorite network condition diagnostic tool, now in your menu bar",
+      "url": "https://davepedu.com/blog/2026/11/25/menutr/",
+      "source": "Hacker News",
+      "source_score": 17,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=50667361",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-27T14:28:44Z",
+      "fetched_at": "2026-11-30T05:31:58.201928Z"
+    },
+    {
+      "id": "807efe3218fe",
+      "title": "2 petaflops down, 50 to go as Square Kilometre Array preps for 'Cycle Zero'",
+      "url": "https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246",
+      "source": "Hacker News",
+      "source_score": 5,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=50695474",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-30T03:38:08Z",
+      "fetched_at": "2026-11-30T05:31:58.542636Z"
+    },
+    {
+      "id": "3c8bef8b48b5",
+      "title": "An open-source version of z-biotics",
+      "url": "https://www.oliviali.me/freebiotics",
+      "source": "Hacker News",
+      "source_score": 25,
+      "comments_count": 3,
+      "comments_url": "https://news.ycombinator.com/item?id=50669961",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-27T18:17:17Z",
+      "fetched_at": "2026-11-30T05:31:58.736603Z"
+    },
+    {
+      "id": "0d8899417c11",
+      "title": "A curated selection of Arc-inspired browsers",
+      "url": "https://arclikes.com",
+      "source": "Hacker News",
+      "source_score": 38,
+      "comments_count": 37,
+      "comments_url": "https://news.ycombinator.com/item?id=50690694",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T18:35:45Z",
+      "fetched_at": "2026-11-30T05:31:58.832844Z"
+    },
+    {
+      "id": "6215676e914d",
+      "title": "Spectral imaging through time – Elad Orbach",
+      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+      "source": "Hacker News",
+      "source_score": 25,
+      "comments_count": 3,
+      "comments_url": "https://news.ycombinator.com/item?id=50689523",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T16:37:15Z",
+      "fetched_at": "2026-11-30T05:31:58.931126Z"
+    },
+    {
+      "id": "359d82a9941e",
+      "title": "Amazon Staff to Strike and Rally on Busiest Weekend of the Year",
+      "url": "https://news.sky.com/story/amazon-staff-to-strike-and-rally-on-busiest-weekend-of-the-year-13617042",
+      "source": "Hacker News",
+      "source_score": 23,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=50692519",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T21:42:15Z",
+      "fetched_at": "2026-11-30T05:31:59.439888Z"
+    },
+    {
+      "id": "9e6ea29503e3",
+      "title": "The Tao of Coding with Agent Harnesses",
+      "url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
+      "source": "Hacker News",
+      "source_score": 16,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=50687907",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T13:54:01Z",
+      "fetched_at": "2026-11-30T05:31:59.919053Z"
+    },
+    {
+      "id": "98431757c671",
+      "title": "Proof of the Extended Riemann Hypothesis from Axiom Math",
+      "url": "https://github.com/AxiomMath/erh-totally-real",
+      "source": "Hacker News",
+      "source_score": 17,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=50691472",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-11-29T19:54:44Z",
+      "fetched_at": "2026-11-30T05:32:00.511525Z"
     }
   ]
 }
