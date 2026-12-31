@@ -1,31 +1,6 @@
 {
-  "last_updated": "2026-12-31T04:37:37.259457Z",
+  "last_updated": "2026-12-31T15:55:48.250850Z",
   "articles": [
-    {
-      "id": "04c2ea756fd7",
-      "title": "[GitHub] BerriAI/litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "source": "GitHub Trending",
-      "source_score": 65709,
-      "comments_count": 80,
-      "comments_url": "https://github.com/BerriAI/litellm/issues",
-      "summary": "LiteLLMは、OpenAI, Azure, Anthropic, Cohereなど、さまざまなLLMプロバイダーのAPIを統一されたインターフェースで利用できるPythonライブラリです。これにより、モデルの切り替えやテストが容易になります。",
-      "tags": [
-        "大規模言語モデル",
-        "LLM",
-        "Python"
-      ],
-      "interest_score": 35,
-      "matched_keywords": [
-        "大規模言語モデル",
-        "Anthropic",
-        "LLM",
-        "OpenAI"
-      ],
-      "created_at": "2026-12-24T15:18:15.509367Z",
-      "fetched_at": "2026-12-24T15:18:15.509369Z",
-      "title_ja": "LiteLLM - 大規模言語モデル(LLM)の統一インターフェース"
-    },
     {
       "id": "2fd47ee6db0c",
       "title": "[GitHub] anthropics/claude-code-action",
@@ -42,10 +17,10 @@
       ],
       "interest_score": 32,
       "matched_keywords": [
-        "AI開発",
         "Anthropic",
-        "Claude",
-        "Claude Code"
+        "AI開発",
+        "Claude Code",
+        "Claude"
       ],
       "created_at": "2026-12-26T14:36:18.788177Z",
       "fetched_at": "2026-12-26T14:36:18.788178Z",
@@ -67,39 +42,14 @@
       ],
       "interest_score": 32,
       "matched_keywords": [
+        "自然言語処理",
         "Claude Code",
         "LLM",
-        "Claude",
-        "自然言語処理"
+        "Claude"
       ],
       "created_at": "2026-12-29T21:22:36Z",
       "fetched_at": "2026-12-30T04:27:38.006900Z",
       "title_ja": "Claude Codeのコンパクションの変遷とそのコンテキストへの影響"
-    },
-    {
-      "id": "f4dc7845d5a0",
-      "title": "[GitHub] f/prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "source": "GitHub Trending",
-      "source_score": 180858,
-      "comments_count": 146,
-      "comments_url": "https://github.com/f/prompts.chat/issues",
-      "summary": "Prompts.chatは、GPT-3.5 TurboやGPT-4などの大規模言語モデル（LLM）向けのプロンプトを管理・共有するためのGitHubリポジトリです。LLMとの対話を効率化するためのプロンプトエンジニアリングを支援します。",
-      "tags": [
-        "LLM",
-        "プロンプトエンジニアリング",
-        "GitHub"
-      ],
-      "interest_score": 30,
-      "matched_keywords": [
-        "大規模言語モデル",
-        "LLM",
-        "プロンプトエンジニアリング",
-        "GPT"
-      ],
-      "created_at": "2026-12-24T15:18:15.508504Z",
-      "fetched_at": "2026-12-24T15:18:15.508506Z",
-      "title_ja": "[GitHub] f/prompts.chat"
     },
     {
       "id": "227d78f6e01d",
@@ -118,9 +68,9 @@
       ],
       "interest_score": 22,
       "matched_keywords": [
-        "大規模言語モデル",
+        "AI開発",
         "LLM",
-        "AI開発"
+        "大規模言語モデル"
       ],
       "created_at": "2026-12-25T14:59:14Z",
       "fetched_at": "2026-12-25T21:01:07.712958Z",
@@ -142,9 +92,9 @@
       ],
       "interest_score": 22,
       "matched_keywords": [
+        "機械学習",
         "AIエージェント",
-        "AI agent",
-        "機械学習"
+        "AI agent"
       ],
       "created_at": "2026-12-25T11:26:48Z",
       "fetched_at": "2026-12-25T21:01:11.229027Z",
@@ -166,9 +116,9 @@
       ],
       "interest_score": 22,
       "matched_keywords": [
+        "自然言語処理",
         "Anthropic",
-        "Claude",
-        "自然言語処理"
+        "Claude"
       ],
       "created_at": "2026-12-26T01:55:21Z",
       "fetched_at": "2026-12-26T04:01:32.972663Z",
@@ -190,9 +140,9 @@
       ],
       "interest_score": 22,
       "matched_keywords": [
-        "大規模言語モデル",
+        "オープンソース",
         "LLM",
-        "オープンソース"
+        "大規模言語モデル"
       ],
       "created_at": "2026-12-26T20:11:08Z",
       "fetched_at": "2026-12-27T03:45:12.919656Z",
@@ -248,6 +198,30 @@
       "title_ja": "「No Claude」ライセンスが10日間でGitHubスター25,000件を達成、更新情報あり"
     },
     {
+      "id": "8d4182b43cce",
+      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+      "url": "https://github.com/mishafyi/OpenDesign-MCP",
+      "source": "Hacker News",
+      "source_score": 17,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51123786",
+      "summary": "開発者がClaudeが独自のUIコンポーネントを構築するのを防ぐために、20万件のUIコンポーネントをインデックス化したプロジェクト「OpenDesign-MCP」が公開されました。",
+      "tags": [
+        "AI",
+        "UIコンポーネント",
+        "オープンソース"
+      ],
+      "interest_score": 22,
+      "matched_keywords": [
+        "オープンソース",
+        "MCP",
+        "Claude"
+      ],
+      "created_at": "2026-12-30T20:18:17Z",
+      "fetched_at": "2026-12-31T04:37:05.374963Z",
+      "title_ja": "ClaudeのUIコンポーネント再構築を防ぐため20万件のUIコンポーネントをインデックス化"
+    },
+    {
       "id": "2b6ee65bf953",
       "title": "LLMs love explaining my own work to me",
       "url": "https://www.mattkeeter.com/blog/2026-12-24-recruiters/",
@@ -263,8 +237,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "大規模言語モデル",
-        "LLM"
+        "LLM",
+        "大規模言語モデル"
       ],
       "created_at": "2026-12-25T07:19:13Z",
       "fetched_at": "2026-12-25T15:23:03.905317Z",
@@ -310,8 +284,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "大規模言語モデル",
-        "LLM"
+        "LLM",
+        "大規模言語モデル"
       ],
       "created_at": "2026-12-25T23:17:07Z",
       "fetched_at": "2026-12-26T04:01:30.366744Z",
@@ -333,8 +307,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "大規模言語モデル",
-        "LLM"
+        "LLM",
+        "大規模言語モデル"
       ],
       "created_at": "2026-12-26T06:21:09Z",
       "fetched_at": "2026-12-26T14:36:10.702965Z",
@@ -517,35 +491,30 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "大規模言語モデル",
-        "LLM"
+        "LLM",
+        "大規模言語モデル"
       ],
       "created_at": "2026-12-30T16:38:29Z",
       "fetched_at": "2026-12-30T21:45:11.379125Z",
       "title_ja": "LLMの仕組み：直感的で視覚的なガイド"
     },
     {
-      "id": "d7dc32f00be2",
-      "title": "[GitHub] stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "source": "GitHub Trending",
-      "source_score": 210119,
-      "comments_count": 3007,
-      "comments_url": "https://github.com/stablyai/orca/issues",
-      "summary": "Orcaは、Microsoftが開発した新しい言語モデルで、複雑な推論タスクにおいて、GPT-4などの最先端モデルに匹敵する性能を示します。",
-      "tags": [
-        "大規模言語モデル",
-        "AI",
-        "Microsoft"
-      ],
-      "interest_score": 15,
+      "id": "2fb243bb9064",
+      "title": "Anthropic Claude Desktop Privacy Class Action",
+      "url": "https://www.hallattorneys.com/anthropic",
+      "source": "Hacker News",
+      "source_score": 62,
+      "comments_count": 5,
+      "comments_url": "https://news.ycombinator.com/item?id=51129192",
+      "summary": null,
+      "tags": [],
+      "interest_score": 20,
       "matched_keywords": [
-        "大規模言語モデル",
-        "GPT"
+        "Anthropic",
+        "Claude"
       ],
-      "created_at": "2026-12-24T15:18:15.507990Z",
-      "fetched_at": "2026-12-24T15:18:15.507992Z",
-      "title_ja": "Orca - Microsoftの新しい言語モデル"
+      "created_at": "2026-12-31T06:05:19Z",
+      "fetched_at": "2026-12-31T15:54:35.421482Z"
     },
     {
       "id": "ee5fe9803cf7",
@@ -563,8 +532,8 @@
       ],
       "interest_score": 15,
       "matched_keywords": [
-        "AIエージェント",
-        "OpenAI"
+        "OpenAI",
+        "AIエージェント"
       ],
       "created_at": "2026-12-26T15:20:23Z",
       "fetched_at": "2026-12-26T19:51:01.064642Z",
@@ -594,6 +563,24 @@
       "title_ja": "Geminiのための専用暗号解析保護機能"
     },
     {
+      "id": "36efd64c822d",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "source": "Hacker News",
+      "source_score": 26,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51133791",
+      "summary": null,
+      "tags": [],
+      "interest_score": 15,
+      "matched_keywords": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "created_at": "2026-12-31T15:09:24Z",
+      "fetched_at": "2026-12-31T15:54:24.800271Z"
+    },
+    {
       "id": "cdaf6947b82f",
       "title": "Claude Opus 5.6 beats Fable 5.2 benchmarks at half the token price",
       "url": "https://www.heise.de/en/news/Claude-Opus-5-6-beats-Fable-5-2-benchmarks-at-half-the-token-price-11569101.html",
@@ -609,8 +596,8 @@
       ],
       "interest_score": 12,
       "matched_keywords": [
-        "Claude",
-        "自然言語処理"
+        "自然言語処理",
+        "Claude"
       ],
       "created_at": "2026-12-26T01:49:52Z",
       "fetched_at": "2026-12-26T04:01:38.169068Z",
@@ -632,8 +619,8 @@
       ],
       "interest_score": 12,
       "matched_keywords": [
-        "AI開発",
-        "Anthropic"
+        "Anthropic",
+        "AI開発"
       ],
       "created_at": "2026-12-29T10:49:54Z",
       "fetched_at": "2026-12-29T16:07:30.525579Z",
@@ -684,50 +671,6 @@
       "created_at": "2026-12-28T18:23:07.988588Z",
       "fetched_at": "2026-12-28T18:23:07.988591Z",
       "title_ja": "[GitHub] agent-wechat"
-    },
-    {
-      "id": "ea97e2f9b307",
-      "title": "[GitHub] anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "source": "GitHub Trending",
-      "source_score": 211617,
-      "comments_count": 417,
-      "comments_url": "https://github.com/anthropics/skills/issues",
-      "summary": "Anthropic Skillsは、AnthropicのAIモデルに特定のスキルを学習させ、より高度なタスクを実行できるようにするためのフレームワークです。",
-      "tags": [
-        "AI",
-        "スキル学習",
-        "フレームワーク"
-      ],
-      "interest_score": 10,
-      "matched_keywords": [
-        "Anthropic"
-      ],
-      "created_at": "2026-12-24T15:18:15.509832Z",
-      "fetched_at": "2026-12-24T15:18:15.509833Z",
-      "title_ja": "Anthropic Skills - AnthropicのAIモデルのスキル開発フレームワーク"
-    },
-    {
-      "id": "32417d782202",
-      "title": "[GitHub] anthropics/sandbox-runtime",
-      "url": "https://github.com/anthropics/sandbox-runtime",
-      "source": "GitHub Trending",
-      "source_score": 8206,
-      "comments_count": 429,
-      "comments_url": "https://github.com/anthropics/sandbox-runtime/issues",
-      "summary": "Anthropic Sandbox Runtimeは、AnthropicのAIモデルを安全かつ効率的に実行するためのサンドボックス環境を提供します。",
-      "tags": [
-        "AI",
-        "実行環境",
-        "サンドボックス"
-      ],
-      "interest_score": 10,
-      "matched_keywords": [
-        "Anthropic"
-      ],
-      "created_at": "2026-12-24T15:18:15.510294Z",
-      "fetched_at": "2026-12-24T15:18:15.510295Z",
-      "title_ja": "Anthropic Sandbox Runtime - AnthropicのAI実行環境"
     },
     {
       "id": "31133109ca76",
@@ -1228,31 +1171,70 @@
       "source_score": 238,
       "comments_count": 63,
       "comments_url": "https://news.ycombinator.com/item?id=51127182",
-      "summary": null,
-      "tags": [],
+      "summary": "Anthropicが、以前発見されたスパイウェア「Umber Finch」に類似した新たなスパイウェア「Glistening Summit」を導入したことが報告されています。",
+      "tags": [
+        "セキュリティ",
+        "AI",
+        "脆弱性"
+      ],
       "interest_score": 10,
       "matched_keywords": [
         "Anthropic"
       ],
       "created_at": "2026-12-31T01:14:32Z",
-      "fetched_at": "2026-12-31T04:36:59.699577Z"
+      "fetched_at": "2026-12-31T04:36:59.699577Z",
+      "title_ja": "Anthropic、スパイウェア「Umber Finch」を別の「Glistening Summit」に置き換え"
     },
     {
-      "id": "8d4182b43cce",
-      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-      "url": "https://github.com/mishafyi/OpenDesign-MCP",
+      "id": "eea0ff413697",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "Hacker News",
-      "source_score": 17,
-      "comments_count": 2,
-      "comments_url": "https://news.ycombinator.com/item?id=51123786",
+      "source_score": 954,
+      "comments_count": 361,
+      "comments_url": "https://news.ycombinator.com/item?id=51130170",
       "summary": null,
       "tags": [],
       "interest_score": 10,
       "matched_keywords": [
         "Claude"
       ],
-      "created_at": "2026-12-30T20:18:17Z",
-      "fetched_at": "2026-12-31T04:37:05.374963Z"
+      "created_at": "2026-12-31T08:50:46Z",
+      "fetched_at": "2026-12-31T15:54:22.431146Z"
+    },
+    {
+      "id": "4798e6a33a6c",
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "source": "Hacker News",
+      "source_score": 89,
+      "comments_count": 84,
+      "comments_url": "https://news.ycombinator.com/item?id=51131794",
+      "summary": null,
+      "tags": [],
+      "interest_score": 10,
+      "matched_keywords": [
+        "LLM"
+      ],
+      "created_at": "2026-12-31T12:16:33Z",
+      "fetched_at": "2026-12-31T15:54:29.058190Z"
+    },
+    {
+      "id": "6a3218732e1f",
+      "title": "[GitHub] hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "GitHub Trending",
+      "source_score": 8662,
+      "comments_count": 22,
+      "comments_url": "https://github.com/hatchet-dev/hatchet/issues",
+      "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "tags": [],
+      "interest_score": 10,
+      "matched_keywords": [
+        "AI agent"
+      ],
+      "created_at": "2026-12-31T15:54:38.262360Z",
+      "fetched_at": "2026-12-31T15:54:38.262362Z"
     },
     {
       "id": "a6f6ce8cf66e",
@@ -1316,8 +1298,8 @@
       ],
       "interest_score": 7,
       "matched_keywords": [
-        "Gemini",
-        "AI開発"
+        "AI開発",
+        "Gemini"
       ],
       "created_at": "2026-12-29T14:16:35Z",
       "fetched_at": "2026-12-29T16:07:26.347852Z",
@@ -1339,8 +1321,8 @@
       ],
       "interest_score": 7,
       "matched_keywords": [
-        "RAG",
-        "オープンソース"
+        "オープンソース",
+        "RAG"
       ],
       "created_at": "2026-12-29T16:07:40.247245Z",
       "fetched_at": "2026-12-29T16:07:40.247247Z",
@@ -1385,79 +1367,13 @@
       ],
       "interest_score": 6,
       "matched_keywords": [
-        "AI開発",
         "機械学習",
+        "AI開発",
         "machine learning"
       ],
       "created_at": "2026-12-26T11:36:45Z",
       "fetched_at": "2026-12-26T19:51:03.055984Z",
       "title_ja": "10-411: 機械学習のためのコンパイラ"
-    },
-    {
-      "id": "104af78168ff",
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "source": "Hacker News",
-      "source_score": 140,
-      "comments_count": 64,
-      "comments_url": "https://news.ycombinator.com/item?id=51036911",
-      "summary": "OpenAIが、同社のCodexモデルを用いた楽曲の作曲を禁止したとの情報がRedditで共有されています。これは、AIによる創作活動における倫理的・技術的な制約に関する議論を呼んでいます。",
-      "tags": [
-        "OpenAI",
-        "Codex",
-        "AI作曲"
-      ],
-      "interest_score": 5,
-      "matched_keywords": [
-        "OpenAI"
-      ],
-      "created_at": "2026-12-24T12:47:51Z",
-      "fetched_at": "2026-12-24T15:18:02.830354Z",
-      "title_ja": "OpenAI、Codexによる楽曲作曲を禁止"
-    },
-    {
-      "id": "a5d44c2775a6",
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "source": "Hacker News",
-      "source_score": 165,
-      "comments_count": 63,
-      "comments_url": "https://news.ycombinator.com/item?id=51033607",
-      "summary": "Redditの投稿では、OpenAIがCodexモデルを使用してコードを介して楽曲を生成することを禁止したのではないかという疑問が提起されています。この件は、AIの利用範囲に関する議論を促しています。",
-      "tags": [
-        "OpenAI",
-        "Codex",
-        "AI倫理"
-      ],
-      "interest_score": 5,
-      "matched_keywords": [
-        "OpenAI"
-      ],
-      "created_at": "2026-12-24T05:23:39Z",
-      "fetched_at": "2026-12-24T15:18:08.503527Z",
-      "title_ja": "OpenAIはCodexによるコード経由の楽曲作曲を禁止したのか？"
-    },
-    {
-      "id": "a007d135d213",
-      "title": "[GitHub] google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "source": "GitHub Trending",
-      "source_score": 9098,
-      "comments_count": 550,
-      "comments_url": "https://github.com/google-gemini/demolab/issues",
-      "summary": "google-gemini/demolabは、GoogleのGeminiモデルの機能を試すためのデモラボリポジトリです。多様なタスクにおけるGeminiの性能を体験できます。",
-      "tags": [
-        "Gemini",
-        "Google AI",
-        "デモ"
-      ],
-      "interest_score": 5,
-      "matched_keywords": [
-        "Gemini"
-      ],
-      "created_at": "2026-12-24T15:18:15.507066Z",
-      "fetched_at": "2026-12-24T15:18:15.507068Z",
-      "title_ja": "[GitHub] google-gemini/demolab"
     },
     {
       "id": "654d4bfa0c21",
@@ -1612,6 +1528,40 @@
       "created_at": "2026-12-30T13:38:21Z",
       "fetched_at": "2026-12-30T15:53:48.619606Z",
       "title_ja": "医療フラッシュカードの「CSAM」コンテンツでOpenAIユーザーがBANされる"
+    },
+    {
+      "id": "db686679e2f9",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "source_score": 220,
+      "comments_count": 82,
+      "comments_url": "https://news.ycombinator.com/item?id=51133672",
+      "summary": null,
+      "tags": [],
+      "interest_score": 5,
+      "matched_keywords": [
+        "GPT"
+      ],
+      "created_at": "2026-12-31T15:01:25Z",
+      "fetched_at": "2026-12-31T15:54:22.298296Z"
+    },
+    {
+      "id": "8715d70f7c6f",
+      "title": "[GitHub] bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "source": "GitHub Trending",
+      "source_score": 88105,
+      "comments_count": 403,
+      "comments_url": "https://github.com/bytedance/deer-flow/issues",
+      "summary": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "tags": [],
+      "interest_score": 5,
+      "matched_keywords": [
+        "RAG"
+      ],
+      "created_at": "2026-12-31T15:54:38.262522Z",
+      "fetched_at": "2026-12-31T15:54:38.262523Z"
     },
     {
       "id": "2fc77162fef1",
@@ -1771,70 +1721,92 @@
       "title_ja": "MetaによるAstryxプロジェクト（GitHub）"
     },
     {
-      "id": "277b65516faf",
-      "title": "New Inkling Interaction Model",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "id": "91220f10f5a6",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
-      "source_score": 140,
-      "comments_count": 26,
-      "comments_url": "https://news.ycombinator.com/item?id=51011477",
-      "summary": "Thinking Machines社が、AIとの新しいインタラクションモデルである「Inkling」を発表しました。",
+      "source_score": 491,
+      "comments_count": 208,
+      "comments_url": "https://news.ycombinator.com/item?id=51027595",
+      "summary": "オープンソースAIの支持者たちが、AI規制に関するワシントンでの政策決定に影響を与えるため、組織的なロビー活動を開始しています。",
       "tags": [
         "AI",
-        "インタラクションデザイン",
-        "自然言語処理"
+        "オープンソース",
+        "政策"
       ],
       "interest_score": 2,
       "matched_keywords": [
-        "自然言語処理"
+        "オープンソース"
       ],
-      "created_at": "2026-12-22T19:03:56Z",
-      "fetched_at": "2026-12-24T15:18:03.909091Z",
-      "title_ja": "新しいInklingインタラクションモデル"
+      "created_at": "2026-12-23T19:17:45Z",
+      "fetched_at": "2026-12-24T20:57:57.542142Z",
+      "title_ja": "オープンソースAI支持者がワシントンでロビー活動を組織"
     },
     {
-      "id": "82f482f809f7",
-      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+      "id": "34dd2b762da7",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "Hacker News",
-      "source_score": 1,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51034329",
-      "summary": "Y Combinator W23卒業企業のOneTextが、リモートまたはサンフランシスコ・ベイエリアで活躍できるエンジニアリングリーダーを募集しています。",
+      "source_score": 253,
+      "comments_count": 30,
+      "comments_url": "https://news.ycombinator.com/item?id=50991550",
+      "summary": "オープンソースのAIモデルの利用を始めるための入門ガイドが提供されています。",
       "tags": [
-        "採用",
-        "エンジニア",
-        "スタートアップ"
+        "AI",
+        "オープンモデル",
+        "ガイド"
       ],
       "interest_score": 2,
       "matched_keywords": [
-        "スタートアップ"
+        "オープンソース"
       ],
-      "created_at": "2026-12-24T07:01:01Z",
-      "fetched_at": "2026-12-24T15:18:04.325800Z",
-      "title_ja": "OneText (YC W23) がエンジニアリングリーダーを募集 (リモートまたはサンフランシスコ・ベイエリア)"
+      "created_at": "2026-12-21T14:59:51Z",
+      "fetched_at": "2026-12-24T20:57:57.664622Z",
+      "title_ja": "オープンモデルの始め方"
     },
     {
-      "id": "1a4af1a5b54f",
-      "title": "A (Long) Peek into Reinforcement Learning (2018)",
-      "url": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
+      "id": "4b2ca3e5a2c6",
+      "title": "MGBA 0.11.0",
+      "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
       "source": "Hacker News",
-      "source_score": 7,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51018966",
-      "summary": "この記事は、2018年時点での強化学習（Reinforcement Learning）の概要を詳細に解説したものです。強化学習の基本的な概念、アルゴリズム、そしてその応用について網羅的に触れています。",
+      "source_score": 14,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=51039187",
+      "summary": "オープンソースのゲームエミュレータであるMGBAのバージョン0.11.0のリリースノートです。新機能やバグ修正について詳細に記載されています。",
       "tags": [
-        "強化学習",
-        "機械学習",
-        "AI"
+        "エミュレータ",
+        "オープンソース",
+        "ゲーム開発"
       ],
       "interest_score": 2,
       "matched_keywords": [
-        "機械学習"
+        "オープンソース"
       ],
-      "created_at": "2026-12-23T05:58:16Z",
-      "fetched_at": "2026-12-24T15:18:06.238353Z",
-      "title_ja": "強化学習の（長文）覗き見（2018年）"
+      "created_at": "2026-12-24T15:57:28Z",
+      "fetched_at": "2026-12-24T20:58:04.824735Z",
+      "title_ja": "MGBA 0.11.0"
+    },
+    {
+      "id": "92c9e0f6e6fd",
+      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+      "url": "https://www.elarisbrowser.com/",
+      "source": "Hacker News",
+      "source_score": 16,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51029005",
+      "summary": "UXに焦点を当てた新しいブラウザ「Elaris」が紹介されています。これはLadybirdブラウザエンジンを基盤として開発されています。",
+      "tags": [
+        "ブラウザ",
+        "UX",
+        "オープンソース"
+      ],
+      "interest_score": 2,
+      "matched_keywords": [
+        "オープンソース"
+      ],
+      "created_at": "2026-12-23T21:16:35Z",
+      "fetched_at": "2026-12-24T20:58:05.192395Z",
+      "title_ja": "Show HN: LadybirdベースのUX重視ブラウザ「Elaris」"
     },
     {
       "id": "7344796a1c66",
@@ -1917,686 +1889,6 @@
       "title_ja": "LinkedIn Skills (GitHub)"
     },
     {
-      "id": "d2e7f6acabc6",
-      "title": "[GitHub] pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "source": "GitHub Trending",
-      "source_score": 110531,
-      "comments_count": 1050,
-      "comments_url": "https://github.com/pingdotgg/t3code/issues",
-      "summary": "t3codeは、ティーンエイジャーがプログラミングを学ぶのを支援する、コード変換に特化したツールです。",
-      "tags": [
-        "プログラミング",
-        "教育",
-        "ティーンエイジャー"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T15:18:15.510069Z",
-      "fetched_at": "2026-12-24T15:18:15.510071Z",
-      "title_ja": "t3code - ティーンエイジャー向けのコード変換ツール"
-    },
-    {
-      "id": "9f1062f56dec",
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "source": "Hacker News",
-      "source_score": 796,
-      "comments_count": 389,
-      "comments_url": "https://news.ycombinator.com/item?id=51036197",
-      "summary": "オランダの裁判所が、Metaのスマートグラス（メタバース関連のデバイス）の販売および利用を即時禁止する判決を下しました。プライバシーやデータ保護に関する懸念が理由とみられます。",
-      "tags": [
-        "Meta",
-        "スマートグラス",
-        "オランダ",
-        "裁判",
-        "プライバシー"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T11:35:41Z",
-      "fetched_at": "2026-12-24T15:18:01.363121Z",
-      "title_ja": "オランダでMetaのスマートグラスが即時禁止に"
-    },
-    {
-      "id": "df4b07de0064",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "Hacker News",
-      "source_score": 490,
-      "comments_count": 303,
-      "comments_url": "https://news.ycombinator.com/item?id=51036170",
-      "summary": "NVIDIAのCEOであるジェンスン・フアン氏は、同社が今後はフロンティアAIモデル企業として活動していくことを発表しました。これは、AIモデル開発の最前線でリーダーシップを発揮していくという同社の新たな戦略を示唆しています。",
-      "tags": [
-        "AI",
-        "NVIDIA",
-        "ジェンスン・フアン"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T11:33:09Z",
-      "fetched_at": "2026-12-24T15:18:01.492816Z",
-      "title_ja": "NVIDIA、NVIDIAをフロンティアAIモデル企業へと転換"
-    },
-    {
-      "id": "b7590d66196a",
-      "title": "Meta Glasses Banned in the Netherlands",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "source": "Hacker News",
-      "source_score": 424,
-      "comments_count": 66,
-      "comments_url": "https://news.ycombinator.com/item?id=51036267",
-      "summary": "オランダの裁判所は、Meta（旧Facebook）のグラスの販売を禁止する判決を下しました。この判決は、プライバシーやデータ保護に関する懸念に基づいている可能性があります。",
-      "tags": [
-        "Meta",
-        "オランダ",
-        "プライバシー",
-        "法令"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T11:45:46Z",
-      "fetched_at": "2026-12-24T15:18:01.623852Z",
-      "title_ja": "オランダにおけるMetaグラスの販売禁止"
-    },
-    {
-      "id": "d82a8a917d55",
-      "title": "Loyal Puli 1.5",
-      "url": "https://loyal.ai/puli1.5",
-      "source": "Hacker News",
-      "source_score": 56,
-      "comments_count": 18,
-      "comments_url": "https://news.ycombinator.com/item?id=51037432",
-      "summary": "Loyal.aiが提供するPuli 1.5に関する情報です。これは、AIモデルや関連技術のアップデート、あるいは新機能の発表である可能性があります。",
-      "tags": [
-        "AI",
-        "Loyal.ai",
-        "Puli"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T13:33:24Z",
-      "fetched_at": "2026-12-24T15:18:01.759299Z",
-      "title_ja": "Loyal Puli 1.5"
-    },
-    {
-      "id": "237eb0eee5b2",
-      "title": "Sale of Meta glasses banned in the Netherlands",
-      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-      "source": "Hacker News",
-      "source_score": 147,
-      "comments_count": 12,
-      "comments_url": "https://news.ycombinator.com/item?id=51036136",
-      "summary": "オランダにおいてMeta（旧Facebook）のスマートグラスの販売が禁止されました。この禁止措置は、現地当局による規制強化の一環と考えられます。",
-      "tags": [
-        "Meta",
-        "スマートグラス",
-        "オランダ",
-        "販売禁止"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T11:28:35Z",
-      "fetched_at": "2026-12-24T15:18:01.894359Z",
-      "title_ja": "オランダでのMetaグラス販売禁止"
-    },
-    {
-      "id": "d23097112104",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "source": "Hacker News",
-      "source_score": 543,
-      "comments_count": 256,
-      "comments_url": "https://news.ycombinator.com/item?id=51033885",
-      "summary": "Neutrino-2は、わずか4.8GBという軽量なモデルサイズでありながら、フロンティアレベルの推論能力を備えたAIモデルです。これにより、リソースが限られた環境でも高度なAI処理が可能になります。",
-      "tags": [
-        "AIモデル",
-        "推論",
-        "Neutrino-2",
-        "軽量化"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T06:01:58Z",
-      "fetched_at": "2026-12-24T15:18:02.023790Z",
-      "title_ja": "Neutrino-2: 4.8GBでフロンティアレベルの推論能力を実現"
-    },
-    {
-      "id": "53ebdab8f48a",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "source": "Hacker News",
-      "source_score": 107,
-      "comments_count": 51,
-      "comments_url": "https://news.ycombinator.com/item?id=51035653",
-      "summary": "わずかな血液サンプルから、1時間以内に4つの致命的な病気を診断できる新技術が開発されました。これにより、迅速な診断と治療の開始が可能になります。",
-      "tags": [
-        "医療技術",
-        "診断",
-        "病気"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T10:20:46Z",
-      "fetched_at": "2026-12-24T15:18:02.160275Z",
-      "title_ja": "わずかな血液で1時間以内に4つの致命的な病気を診断できる新技術"
-    },
-    {
-      "id": "434dc6ddb15d",
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "source": "Hacker News",
-      "source_score": 178,
-      "comments_count": 60,
-      "comments_url": "https://news.ycombinator.com/item?id=51034783",
-      "summary": "Samsungは、スマートホームプラットフォームSmartThingsのAPIアクセスを有料化することを発表しました。これにより、Home Assistantなどのサードパーティ製統合サービスに影響が出る可能性があります。",
-      "tags": [
-        "スマートホーム",
-        "API",
-        "サードパーティ統合"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T08:12:25Z",
-      "fetched_at": "2026-12-24T15:18:02.299298Z",
-      "title_ja": "Samsung、SmartThings APIアクセスを有料化へ"
-    },
-    {
-      "id": "abc21b21943b",
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "source": "Hacker News",
-      "source_score": 100,
-      "comments_count": 50,
-      "comments_url": "https://news.ycombinator.com/item?id=51035998",
-      "summary": "投稿者は、1984年当時の落書きを含め、ベルリンの壁の5.3kmを3Dで再構築したプロジェクトを紹介しています。",
-      "tags": [
-        "3Dモデリング",
-        "歴史",
-        "プロジェクト紹介"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T11:07:04Z",
-      "fetched_at": "2026-12-24T15:18:02.565698Z",
-      "title_ja": "HN紹介：1984年の落書き付き、ベルリンの壁5.3kmを3Dで再構築"
-    },
-    {
-      "id": "aa22856a0c0f",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "source": "Hacker News",
-      "source_score": 251,
-      "comments_count": 86,
-      "comments_url": "https://news.ycombinator.com/item?id=51036098",
-      "summary": "オランダの裁判所が、Metaに対し、国内でのスマートグラスの販売を停止するよう命じました。これは、プライバシーに関する懸念が背景にあるとみられます。",
-      "tags": [
-        "プライバシー",
-        "スマートグラス",
-        "規制"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T11:23:22Z",
-      "fetched_at": "2026-12-24T15:18:02.698763Z",
-      "title_ja": "オランダ裁判所、Metaにスマートグラスの販売停止を命じる"
-    },
-    {
-      "id": "346157097fb2",
-      "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
-      "url": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
-      "source": "Hacker News",
-      "source_score": 11,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51022509",
-      "summary": "ポンティアックは、同社最後の偉大なマッスルカーとして知られるモデルを、わずか72台しか製造しませんでした。これは希少価値の高い一台となっています。",
-      "tags": [
-        "自動車",
-        "マッスルカー",
-        "希少車"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-23T13:03:36Z",
-      "fetched_at": "2026-12-24T15:18:03.101916Z",
-      "title_ja": "ポンティアック、最後の偉大なマッスルカーをわずか72台のみ製造"
-    },
-    {
-      "id": "b08325a70c85",
-      "title": "Rust 1.101.0",
-      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-      "source": "Hacker News",
-      "source_score": 43,
-      "comments_count": 4,
-      "comments_url": "https://news.ycombinator.com/item?id=51037898",
-      "summary": "Rustプログラミング言語のバージョン1.101.0がリリースされました。",
-      "tags": [
-        "Rust",
-        "プログラミング言語",
-        "リリースノート"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T14:10:34Z",
-      "fetched_at": "2026-12-24T15:18:03.373224Z",
-      "title_ja": "Rust 1.101.0 リリース"
-    },
-    {
-      "id": "7d82d09df5c7",
-      "title": "Show HN: BUSE – Block Devices in Userspace",
-      "url": "https://github.com/guilt/buse",
-      "source": "Hacker News",
-      "source_score": 13,
-      "comments_count": 3,
-      "comments_url": "https://news.ycombinator.com/item?id=51037202",
-      "summary": "ユーザー空間でブロックデバイスを扱える「BUSE」というプロジェクトの紹介です。",
-      "tags": [
-        "Linux",
-        "ユーザー空間",
-        "ブロックデバイス"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T13:12:45Z",
-      "fetched_at": "2026-12-24T15:18:03.507831Z",
-      "title_ja": "Show HN: BUSE – ユーザー空間でのブロックデバイス"
-    },
-    {
-      "id": "08c83fbb6053",
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "Hacker News",
-      "source_score": 109,
-      "comments_count": 74,
-      "comments_url": "https://news.ycombinator.com/item?id=51022204",
-      "summary": "AIに関するニューヨーク・タイムズ紙の記事が、元学生によって作者が意図せず利用された経緯と、その記事がAIの本質を捉え損ねているという筆者の見解が語られています。",
-      "tags": [
-        "AI",
-        "倫理",
-        "メディア"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-23T12:35:09Z",
-      "fetched_at": "2026-12-24T15:18:04.040884Z",
-      "title_ja": "元学生がAIに関するNYT記事のために私を騙した。彼は本質を見誤った。"
-    },
-    {
-      "id": "63cfb107e5db",
-      "title": "Ugly (But Fast) Dot Product",
-      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-      "source": "Hacker News",
-      "source_score": 87,
-      "comments_count": 22,
-      "comments_url": "https://news.ycombinator.com/item?id=51014394",
-      "summary": "この記事では、見た目は醜いが、パフォーマンスに優れる内積（Dot Product）の実装方法について解説しています。特に、計算速度を重視する文脈での応用が示唆されています。",
-      "tags": [
-        "アルゴリズム",
-        "最適化",
-        "プログラミング"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-22T21:57:43Z",
-      "fetched_at": "2026-12-24T15:18:04.457506Z",
-      "title_ja": "醜いが（高速な）内積計算"
-    },
-    {
-      "id": "da0a1cd27036",
-      "title": "Derek Lowe: A Clinical Trial Nightmare",
-      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-      "source": "Hacker News",
-      "source_score": 83,
-      "comments_count": 23,
-      "comments_url": "https://news.ycombinator.com/item?id=51034426",
-      "summary": "Derek Lowe氏が、臨床試験における予期せぬ問題や困難に直面した「悪夢」のような経験について語っています。医薬品開発の現実の厳しさと複雑さが浮き彫りになります。",
-      "tags": [
-        "医薬品開発",
-        "臨床試験",
-        "科学"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T07:18:00Z",
-      "fetched_at": "2026-12-24T15:18:04.725136Z",
-      "title_ja": "Derek Lowe: 臨床試験の悪夢"
-    },
-    {
-      "id": "1bf7ec17b7e7",
-      "title": "ChromaType: Syntax Highlighting Baked into the Font",
-      "url": "https://paulirish.github.io/chromatype/",
-      "source": "Hacker News",
-      "source_score": 96,
-      "comments_count": 11,
-      "comments_url": "https://news.ycombinator.com/item?id=51016384",
-      "summary": "ChromaTypeは、フォント自体にシンタックスハイライト機能が組み込まれた革新的な技術です。これにより、コードエディタやドキュメントでのコード表示がよりリッチで視覚的に分かりやすくなります。",
-      "tags": [
-        "フォント",
-        "コーディング",
-        "UI/UX"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-23T00:25:44Z",
-      "fetched_at": "2026-12-24T15:18:04.854316Z",
-      "title_ja": "ChromaType: フォントに組み込まれたシンタックスハイライト"
-    },
-    {
-      "id": "5249816c3bee",
-      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "Hacker News",
-      "source_score": 6,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51038407",
-      "summary": "Metaの社員が、開発中のAIチャットボットの回答が、コンテンツを提供するパブリッシャーからのウェブトラフィックを減少させる可能性を認識していたことが、訴訟文書の未編集部分から明らかになりました。",
-      "tags": [
-        "AI",
-        "ソーシャルメディア",
-        "ビジネスモデル"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T14:55:51Z",
-      "fetched_at": "2026-12-24T15:18:05.971833Z",
-      "title_ja": "Meta社員はAI回答が「パブリッシャーからのトラフィックを奪う可能性」を認識していた"
-    },
-    {
-      "id": "76299665dc22",
-      "title": "The rules of the internet are made by people who show up. You should show up",
-      "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
-      "source": "Hacker News",
-      "source_score": 24,
-      "comments_count": 12,
-      "comments_url": "https://news.ycombinator.com/item?id=51036878",
-      "summary": "インターネットのルールは、実際に参加し、行動を起こした人々によって形成される。技術コミュニティへの参加の重要性を説いている。",
-      "tags": [
-        "インターネット",
-        "コミュニティ",
-        "参加"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T12:43:57Z",
-      "fetched_at": "2026-12-24T15:18:06.370698Z",
-      "title_ja": "インターネットのルールは、参加した人々によって作られる。あなたも参加すべきだ"
-    },
-    {
-      "id": "ef20202708f4",
-      "title": "Beyond the camera bump – An interview with MetaOptics",
-      "url": "https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics",
-      "source": "Hacker News",
-      "source_score": 15,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51009467",
-      "summary": "MetaOpticsへのインタビュー記事で、同社の技術や将来の展望について語られている。特に、カメラバンプに代わる技術に焦点を当てている。",
-      "tags": [
-        "カメラ技術",
-        "スマートフォン",
-        "インタビュー"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-22T16:51:30Z",
-      "fetched_at": "2026-12-24T15:18:06.640855Z",
-      "title_ja": "カメラバンプの向こう側 – MetaOpticsへのインタビュー"
-    },
-    {
-      "id": "00896df730ad",
-      "title": "Phantom of Heilbronn",
-      "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
-      "source": "Hacker News",
-      "source_score": 38,
-      "comments_count": 9,
-      "comments_url": "https://news.ycombinator.com/item?id=51018338",
-      "summary": "「ハイルブロンの幻影」として知られる、DNA鑑定による犯人特定にまつわる謎の事件について解説している。",
-      "tags": [
-        "事件",
-        "科学捜査",
-        "DNA鑑定"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-23T04:22:38Z",
-      "fetched_at": "2026-12-24T15:18:07.034225Z",
-      "title_ja": "ハイルブロンの幻影"
-    },
-    {
-      "id": "9fb5586ad72c",
-      "title": "French court forces public DNS providers to censor data visualization site [pdf]",
-      "url": "https://mafrance.app/jugementOVMF.pdf",
-      "source": "Hacker News",
-      "source_score": 6,
-      "comments_count": 5,
-      "comments_url": "https://news.ycombinator.com/item?id=51036536",
-      "summary": "フランスの裁判所が、公共DNSプロバイダーに対し、特定のデータ可視化サイトへのアクセスを検閲するよう命じた。これは検閲と表現の自由に関する議論を呼んでいる。",
-      "tags": [
-        "検閲",
-        "表現の自由",
-        "DNS"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T12:13:57Z",
-      "fetched_at": "2026-12-24T15:18:07.166609Z",
-      "title_ja": "フランスの裁判所、公共DNSプロバイダーにデータ可視化サイトの検閲を命じる"
-    },
-    {
-      "id": "0f9176c116fe",
-      "title": "Court blocks website tracking anti-Christian and Islamist crime",
-      "url": "https://mafrance.app/en",
-      "source": "Hacker News",
-      "source_score": 21,
-      "comments_count": 7,
-      "comments_url": "https://news.ycombinator.com/item?id=51034619",
-      "summary": "キリスト教徒やイスラム教徒に対する犯罪を追跡していたウェブサイトが、裁判所の命令によりブロックされた。この件は、犯罪追跡とプライバシー、検閲のバランスについて論じている。",
-      "tags": [
-        "検閲",
-        "犯罪追跡",
-        "ウェブサイト"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T07:46:53Z",
-      "fetched_at": "2026-12-24T15:18:07.302761Z",
-      "title_ja": "キリスト教徒やイスラム教徒に対する犯罪を追跡するウェブサイト、裁判所によりブロックされる"
-    },
-    {
-      "id": "aebbd6cace11",
-      "title": "Coloring Call Stacks",
-      "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
-      "source": "Hacker News",
-      "source_score": 57,
-      "comments_count": 3,
-      "comments_url": "https://news.ycombinator.com/item?id=51007596",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-22T14:57:21Z",
-      "fetched_at": "2026-12-24T15:18:07.564550Z"
-    },
-    {
-      "id": "a9622b74e3d6",
-      "title": "Finding Shakespeare in a Haystack",
-      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
-      "source": "Hacker News",
-      "source_score": 82,
-      "comments_count": 3,
-      "comments_url": "https://news.ycombinator.com/item?id=50919927",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-16T14:11:47Z",
-      "fetched_at": "2026-12-24T15:18:07.965270Z"
-    },
-    {
-      "id": "da63db0ab49b",
-      "title": "Rock added to farm fields can remove CO₂ without becoming a source",
-      "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
-      "source": "Hacker News",
-      "source_score": 7,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51037631",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T13:49:23Z",
-      "fetched_at": "2026-12-24T15:18:08.099059Z"
-    },
-    {
-      "id": "5efd3d2cad9f",
-      "title": "Projecting on Blankness about Death",
-      "url": "https://www.oaklandreviewofbooks.org/projecting-on-blankness-about-death/",
-      "source": "Hacker News",
-      "source_score": 7,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51023313",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-23T14:13:58Z",
-      "fetched_at": "2026-12-24T15:18:09.560295Z"
-    },
-    {
-      "id": "8564f8161fe9",
-      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
-      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
-      "source": "Hacker News",
-      "source_score": 16,
-      "comments_count": 5,
-      "comments_url": "https://news.ycombinator.com/item?id=51036067",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T11:16:44Z",
-      "fetched_at": "2026-12-24T15:18:10.646057Z"
-    },
-    {
-      "id": "a58d3a69dbf2",
-      "title": "Valve's Handbook for New Employees (2012) [pdf]",
-      "url": "https://steamcdn-a.akamaihd.net/apps/valve/Valve_NewEmployeeHandbook.pdf",
-      "source": "Hacker News",
-      "source_score": 24,
-      "comments_count": 4,
-      "comments_url": "https://news.ycombinator.com/item?id=51035738",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T10:30:58Z",
-      "fetched_at": "2026-12-24T15:18:11.165896Z"
-    },
-    {
-      "id": "3077fc109754",
-      "title": "The 6 Worst Technologies of 2026",
-      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "source": "Hacker News",
-      "source_score": 4,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51037492",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T13:38:41Z",
-      "fetched_at": "2026-12-24T15:18:13.041548Z"
-    },
-    {
-      "id": "fa22d1fb4f14",
-      "title": "China's space weapon test is a Sputnik moment for missile defense",
-      "url": "https://www.thespacereview.com/article/5388/1",
-      "source": "Hacker News",
-      "source_score": 5,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51037244",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T13:16:46Z",
-      "fetched_at": "2026-12-24T15:18:14.104327Z"
-    },
-    {
-      "id": "1487f491e0bf",
-      "title": "[GitHub] pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "source": "GitHub Trending",
-      "source_score": 9776,
-      "comments_count": 124,
-      "comments_url": "https://github.com/pydantic/monty/issues",
-      "summary": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T15:18:15.510537Z",
-      "fetched_at": "2026-12-24T15:18:15.510539Z"
-    },
-    {
-      "id": "2a4f190b580c",
-      "title": "[GitHub] Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "source": "GitHub Trending",
-      "source_score": 16652,
-      "comments_count": 360,
-      "comments_url": "https://github.com/Thysrael/Horizon/issues",
-      "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T15:18:15.510755Z",
-      "fetched_at": "2026-12-24T15:18:15.510756Z"
-    },
-    {
-      "id": "830aaf8c5b6e",
-      "title": "[GitHub] x119/OpenIHU",
-      "url": "https://github.com/x119/OpenIHU",
-      "source": "GitHub Trending",
-      "source_score": 194,
-      "comments_count": 37,
-      "comments_url": "https://github.com/x119/OpenIHU/issues",
-      "summary": "Take control of your Volvo.",
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T15:18:15.510968Z",
-      "fetched_at": "2026-12-24T15:18:15.510970Z"
-    },
-    {
-      "id": "91220f10f5a6",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News",
-      "source_score": 491,
-      "comments_count": 208,
-      "comments_url": "https://news.ycombinator.com/item?id=51027595",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-24T20:57:57.542142Z"
-    },
-    {
-      "id": "34dd2b762da7",
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "source": "Hacker News",
-      "source_score": 253,
-      "comments_count": 30,
-      "comments_url": "https://news.ycombinator.com/item?id=50991550",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-21T14:59:51Z",
-      "fetched_at": "2026-12-24T20:57:57.664622Z"
-    },
-    {
       "id": "6e3f3b4aa892",
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
@@ -2604,12 +1896,17 @@
       "source_score": 322,
       "comments_count": 147,
       "comments_url": "https://news.ycombinator.com/item?id=51039008",
-      "summary": null,
-      "tags": [],
+      "summary": "AMD RDNA3 GPUに対応したMetalドライバを搭載したArmベースのHackintoshが紹介されており、Armアーキテクチャ上でのGPU利用の可能性が示されています。",
+      "tags": [
+        "Hackintosh",
+        "GPU",
+        "Arm"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T15:42:51Z",
-      "fetched_at": "2026-12-24T20:57:57.884874Z"
+      "fetched_at": "2026-12-24T20:57:57.884874Z",
+      "title_ja": "AMD RDNA3 GPU対応Metalドライバ搭載のArm Hackintosh"
     },
     {
       "id": "b5f86a07a00d",
@@ -2619,12 +1916,17 @@
       "source_score": 123,
       "comments_count": 50,
       "comments_url": "https://news.ycombinator.com/item?id=51040075",
-      "summary": null,
-      "tags": [],
+      "summary": "JFK暗殺事件に関するCIAの機密文書のうち、メキシコ支局に関連する最後の部分が公開された。これにより、事件の真相解明に向けた新たな情報が得られる可能性がある。",
+      "tags": [
+        "JFK暗殺事件",
+        "CIA",
+        "機密解除"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T17:05:01Z",
-      "fetched_at": "2026-12-24T20:57:58.011311Z"
+      "fetched_at": "2026-12-24T20:57:58.011311Z",
+      "title_ja": "CIAメキシコ支局：JFK暗殺事件に関する最後の機密記録"
     },
     {
       "id": "3de89322ee36",
@@ -2634,12 +1936,17 @@
       "source_score": 90,
       "comments_count": 50,
       "comments_url": "https://news.ycombinator.com/item?id=51028540",
-      "summary": null,
-      "tags": [],
+      "summary": "このプロジェクトは、英語の単語がどのように発音されるかを視覚的に示し、学習者が発音を理解するのを助ける。",
+      "tags": [
+        "英語学習",
+        "発音",
+        "プロジェクト"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-23T20:34:29Z",
-      "fetched_at": "2026-12-24T20:57:58.230188Z"
+      "fetched_at": "2026-12-24T20:57:58.230188Z",
+      "title_ja": "Show HN: Say Sans – 英語の発音がどのように聞こえるかを確認"
     },
     {
       "id": "751feb327b81",
@@ -2649,12 +1956,17 @@
       "source_score": 74,
       "comments_count": 94,
       "comments_url": "https://news.ycombinator.com/item?id=51030842",
-      "summary": null,
-      "tags": [],
+      "summary": "意識のハードプロブレムは、物理的な脳の状態や機能とは直接相関しないという議論が展開されている。",
+      "tags": [
+        "意識",
+        "哲学",
+        "脳科学"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-23T23:50:16Z",
-      "fetched_at": "2026-12-24T20:57:58.338637Z"
+      "fetched_at": "2026-12-24T20:57:58.338637Z",
+      "title_ja": "意識のハードプロブレムは何も相関しない"
     },
     {
       "id": "c4df71f1a7fe",
@@ -2664,12 +1976,17 @@
       "source_score": 65,
       "comments_count": 42,
       "comments_url": "https://news.ycombinator.com/item?id=51041097",
-      "summary": null,
-      "tags": [],
+      "summary": "記事は、プログラミングにおけるヘッダーファイルの重要性と、その設計思想について考察している。",
+      "tags": [
+        "プログラミング",
+        "ヘッダーファイル",
+        "C++"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T18:33:57Z",
-      "fetched_at": "2026-12-24T20:57:58.457636Z"
+      "fetched_at": "2026-12-24T20:57:58.457636Z",
+      "title_ja": "ヘッダーファイルへの頌歌"
     },
     {
       "id": "a5afe4240803",
@@ -2679,12 +1996,17 @@
       "source_score": 66,
       "comments_count": 33,
       "comments_url": "https://news.ycombinator.com/item?id=51028723",
-      "summary": null,
-      "tags": [],
+      "summary": "メキシコシティで長年、排水溝の清掃作業に携わってきたベテラン作業員が引退を控えているが、後任者が見つからず、都市のインフラ維持に懸念が生じている。",
+      "tags": [
+        "メキシコシティ",
+        "インフラ",
+        "社会問題"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-23T20:50:59Z",
-      "fetched_at": "2026-12-24T20:57:58.569332Z"
+      "fetched_at": "2026-12-24T20:57:58.569332Z",
+      "title_ja": "数十年間、メキシコシティの排水溝を詰まりから救ってきた男。しかし、誰も彼の後を継ぎたがらない"
     },
     {
       "id": "f5b2acf9d2b8",
@@ -2694,12 +2016,17 @@
       "source_score": 6,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=51042528",
-      "summary": null,
-      "tags": [],
+      "summary": "Rocは、非同期I/O（sans-io）を前提とした、よりシンプルで宣言的なプログラミングモデルを提供します。これにより、複雑な非同期処理を効率的に記述できるようになります。",
+      "tags": [
+        "プログラミング言語",
+        "非同期処理",
+        "宣言的プログラミング"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T20:40:16Z",
-      "fetched_at": "2026-12-24T20:57:58.681576Z"
+      "fetched_at": "2026-12-24T20:57:58.681576Z",
+      "title_ja": "Rocはsans-io"
     },
     {
       "id": "640201f3067f",
@@ -2709,12 +2036,17 @@
       "source_score": 56,
       "comments_count": 13,
       "comments_url": "https://news.ycombinator.com/item?id=51032936",
-      "summary": null,
-      "tags": [],
+      "summary": "IBMメインフレームは、その堅牢性、信頼性、そして膨大なトランザクション処理能力により、現代でも多くの基幹業務で利用され続けています。この記事では、その仕組みと存続の秘密に迫ります。",
+      "tags": [
+        "IBMメインフレーム",
+        "基幹システム",
+        "ITインフラ"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T03:58:11Z",
-      "fetched_at": "2026-12-24T20:57:58.797143Z"
+      "fetched_at": "2026-12-24T20:57:58.797143Z",
+      "title_ja": "IBMメインフレーム：その仕組みと存続の理由（2023年）"
     },
     {
       "id": "b1106064e839",
@@ -2724,12 +2056,17 @@
       "source_score": 28,
       "comments_count": 2,
       "comments_url": "https://news.ycombinator.com/item?id=51019439",
-      "summary": null,
-      "tags": [],
+      "summary": "量子力学の父、ポール・ディラックが、どのようにして物理学における画期的なディラック方程式を発見したのか、その思考プロセスと背景を解説しています。",
+      "tags": [
+        "量子力学",
+        "物理学",
+        "理論物理学"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-23T07:04:44Z",
-      "fetched_at": "2026-12-24T20:57:59.182663Z"
+      "fetched_at": "2026-12-24T20:57:59.182663Z",
+      "title_ja": "ポール・ディラックがいかにして有名な方程式を発見したか"
     },
     {
       "id": "747166f32ad3",
@@ -2739,12 +2076,17 @@
       "source_score": 37,
       "comments_count": 8,
       "comments_url": "https://news.ycombinator.com/item?id=51035762",
-      "summary": null,
-      "tags": [],
+      "summary": "投稿者は、子どもたちが遊ぶテーブルホッケーゲームの様子を、まるでスポーツ中継のように解説してくれるAIシステムを自作しました。",
+      "tags": [
+        "DIY",
+        "AI",
+        "プロジェクト"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T10:33:33Z",
-      "fetched_at": "2026-12-24T20:57:59.300663Z"
+      "fetched_at": "2026-12-24T20:57:59.300663Z",
+      "title_ja": "子どもたちのテーブルホッケーゲームのためのライブ実況解説システムを構築"
     },
     {
       "id": "56fc760884f4",
@@ -2754,12 +2096,17 @@
       "source_score": 28,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=51031019",
-      "summary": null,
-      "tags": [],
+      "summary": "筋肉を再配置する外科手術により、義肢が身体の一部であるかのように自然に動かせ、感覚も得られるようになる可能性についての研究を紹介します。",
+      "tags": [
+        "義肢",
+        "バイオメカニクス",
+        "医療技術"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T00:09:53Z",
-      "fetched_at": "2026-12-24T20:57:59.524241Z"
+      "fetched_at": "2026-12-24T20:57:59.524241Z",
+      "title_ja": "外科手術が義肢を身体の自然な延長のように感じさせる助けに"
     },
     {
       "id": "6a8bed3950b8",
@@ -2769,12 +2116,17 @@
       "source_score": 24,
       "comments_count": 16,
       "comments_url": "https://news.ycombinator.com/item?id=51041036",
-      "summary": null,
-      "tags": [],
+      "summary": "NitroUIは、ReactとTypeScriptを使用して、ネイティブのiOSおよびAndroidアプリを構築できるフレームワークです。",
+      "tags": [
+        "フロントエンド開発",
+        "モバイルアプリ開発",
+        "UIフレームワーク"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T18:29:22Z",
-      "fetched_at": "2026-12-24T20:57:59.756116Z"
+      "fetched_at": "2026-12-24T20:57:59.756116Z",
+      "title_ja": "ReactとTypeScriptでネイティブiOS/Androidアプリを構築するNitroUI"
     },
     {
       "id": "4b751f3a7e00",
@@ -2784,12 +2136,17 @@
       "source_score": 47,
       "comments_count": 10,
       "comments_url": "https://news.ycombinator.com/item?id=51010047",
-      "summary": null,
-      "tags": [],
+      "summary": "オジカジカ（シロアシカジカ）が紫外線の光を浴びると、体毛が蛍光を発するという、これまで知られていなかった現象が発見されました。",
+      "tags": [
+        "生物学",
+        "動物",
+        "蛍光現象"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-22T17:27:32Z",
-      "fetched_at": "2026-12-24T20:58:00.232080Z"
+      "fetched_at": "2026-12-24T20:58:00.232080Z",
+      "title_ja": "オジカジカはUVライト下で光る、蛍光現象を生成"
     },
     {
       "id": "50bf3f05d307",
@@ -2799,12 +2156,17 @@
       "source_score": 27,
       "comments_count": 4,
       "comments_url": "https://news.ycombinator.com/item?id=51018510",
-      "summary": null,
-      "tags": [],
+      "summary": "この記事では、アインシュタインとゲーデルという二人の偉大な科学者の関係性を、逆転する視点から考察しています。",
+      "tags": [
+        "科学史",
+        "哲学",
+        "思考実験"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-23T04:50:36Z",
-      "fetched_at": "2026-12-24T20:58:00.349980Z"
+      "fetched_at": "2026-12-24T20:58:00.349980Z",
+      "title_ja": "アインシュタインとゲーデル、逆転する"
     },
     {
       "id": "61ee473794dc",
@@ -2814,12 +2176,17 @@
       "source_score": 24,
       "comments_count": 12,
       "comments_url": "https://news.ycombinator.com/item?id=51034656",
-      "summary": null,
-      "tags": [],
+      "summary": "Wikimileは、Wikipediaの情報を活用した、位置情報ベースのゲームアプリです。ユーザーは現実世界を歩き回り、Wikipediaの項目を発見・収集します。",
+      "tags": [
+        "位置情報ゲーム",
+        "教育アプリ",
+        "オープンデータ"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T07:51:17Z",
-      "fetched_at": "2026-12-24T20:58:00.462833Z"
+      "fetched_at": "2026-12-24T20:58:00.462833Z",
+      "title_ja": "Show HN: Wikimile: Wikipedia版「ポケモンGO」"
     },
     {
       "id": "562b96fc4f7e",
@@ -2829,12 +2196,17 @@
       "source_score": 10,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=51042275",
-      "summary": null,
-      "tags": [],
+      "summary": "Oracleのクラウド部門では、従業員が週100時間労働を強いられ、給与への不満や離職率の高さが問題となっていることがリークされたメモから明らかになりました。",
+      "tags": [
+        "クラウドコンピューティング",
+        "企業",
+        "IT業界"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T20:18:17Z",
-      "fetched_at": "2026-12-24T20:58:03.276772Z"
+      "fetched_at": "2026-12-24T20:58:03.276772Z",
+      "title_ja": "Oracleのクラウド部門、100時間労働、給与不満、退職問題に直面"
     },
     {
       "id": "f917ef5f8aa2",
@@ -2844,12 +2216,17 @@
       "source_score": 9,
       "comments_count": 4,
       "comments_url": "https://news.ycombinator.com/item?id=51040449",
-      "summary": null,
-      "tags": [],
+      "summary": "太陽嵐による地球への影響を予測し、早期に警報を発するためのシステムについて説明しています。このシステムは、宇宙天気予報の精度向上に貢献します。",
+      "tags": [
+        "太陽嵐",
+        "宇宙天気",
+        "早期警報"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T17:36:43Z",
-      "fetched_at": "2026-12-24T20:58:03.422929Z"
+      "fetched_at": "2026-12-24T20:58:03.422929Z",
+      "title_ja": "太陽嵐早期警報システムが地球をどう守るか"
     },
     {
       "id": "3a0db5f30bbb",
@@ -2859,12 +2236,17 @@
       "source_score": 50,
       "comments_count": 42,
       "comments_url": "https://news.ycombinator.com/item?id=51040683",
-      "summary": null,
-      "tags": [],
+      "summary": "App Storeの登場が、ソフトウェアの流通と入手方法に革命をもたらし、ソフトウェアが「希少」ではなくなった現状について論じています。",
+      "tags": [
+        "App Store",
+        "ソフトウェア流通",
+        "デジタル経済"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T17:56:56Z",
-      "fetched_at": "2026-12-24T20:58:03.791916Z"
+      "fetched_at": "2026-12-24T20:58:03.791916Z",
+      "title_ja": "App Storeとソフトウェアの希少性の終焉"
     },
     {
       "id": "32dd213f1d14",
@@ -2874,12 +2256,17 @@
       "source_score": 63,
       "comments_count": 57,
       "comments_url": "https://news.ycombinator.com/item?id=51020168",
-      "summary": null,
-      "tags": [],
+      "summary": "自分の語彙がどれだけ一般的か、あるいは珍しいかを判定できる「Rarewords」というゲームを紹介しています。",
+      "tags": [
+        "語彙力",
+        "言語ゲーム",
+        "trivia"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-23T08:34:17Z",
-      "fetched_at": "2026-12-24T20:58:03.899956Z"
+      "fetched_at": "2026-12-24T20:58:03.899956Z",
+      "title_ja": "Show HN: Rarewords – あなたの語彙はどれだけ珍しい？"
     },
     {
       "id": "39e9503edb30",
@@ -2889,42 +2276,17 @@
       "source_score": 24,
       "comments_count": 10,
       "comments_url": "https://news.ycombinator.com/item?id=51041330",
-      "summary": null,
-      "tags": [],
+      "summary": "シリコンバレーで、AIが社会においてどのような役割を果たすべきか、特にAIによる支配の可能性について議論されている現状を伝えています。",
+      "tags": [
+        "AI",
+        "人工知能",
+        "テクノロジー倫理"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T18:55:36Z",
-      "fetched_at": "2026-12-24T20:58:04.584427Z"
-    },
-    {
-      "id": "4b2ca3e5a2c6",
-      "title": "MGBA 0.11.0",
-      "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
-      "source": "Hacker News",
-      "source_score": 14,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51039187",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-24T15:57:28Z",
-      "fetched_at": "2026-12-24T20:58:04.824735Z"
-    },
-    {
-      "id": "92c9e0f6e6fd",
-      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
-      "url": "https://www.elarisbrowser.com/",
-      "source": "Hacker News",
-      "source_score": 16,
-      "comments_count": 2,
-      "comments_url": "https://news.ycombinator.com/item?id=51029005",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-23T21:16:35Z",
-      "fetched_at": "2026-12-24T20:58:05.192395Z"
+      "fetched_at": "2026-12-24T20:58:04.584427Z",
+      "title_ja": "シリコンバレーはAIに我々を支配させるべきか議論"
     },
     {
       "id": "a2aaf99bff08",
@@ -2934,12 +2296,18 @@
       "source_score": 8,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=51041764",
-      "summary": null,
-      "tags": [],
+      "summary": "MicrosoftはWindows 11にネイティブNVMeドライバを導入し、SSDのパフォーマンスを大幅に向上させ、CPU使用率を低下させる予定です。",
+      "tags": [
+        "Windows 11",
+        "SSD",
+        "パフォーマンス",
+        "NVMe"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T19:35:16Z",
-      "fetched_at": "2026-12-24T20:58:05.429806Z"
+      "fetched_at": "2026-12-24T20:58:05.429806Z",
+      "title_ja": "Microsoft、Windows 11にネイティブNVMeドライバを導入しSSDパフォーマンスを向上"
     },
     {
       "id": "92fa4bd6a9a8",
@@ -2949,12 +2317,18 @@
       "source_score": 36,
       "comments_count": 13,
       "comments_url": "https://news.ycombinator.com/item?id=51040212",
-      "summary": null,
-      "tags": [],
+      "summary": "Metaは、AIによって生成されたコンテンツと広告が循環する「デッドインターネット」とも呼べる状況を作り出していると批判されています。",
+      "tags": [
+        "AI",
+        "メタ",
+        "インターネット",
+        "広告"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T17:17:48Z",
-      "fetched_at": "2026-12-24T20:58:05.555486Z"
+      "fetched_at": "2026-12-24T20:58:05.555486Z",
+      "title_ja": "Meta、AI広告地獄の循環するデッドインターネットを創出"
     },
     {
       "id": "b2f546065101",
@@ -2964,12 +2338,17 @@
       "source_score": 18,
       "comments_count": 9,
       "comments_url": "https://news.ycombinator.com/item?id=51030004",
-      "summary": null,
-      "tags": [],
+      "summary": "人気オーディオブック「ダンジョン・クローラー・カール」で200ものキャラクターの声色を演じ分ける声優、ジェフ・ヘイズ氏に焦点が当てられています。",
+      "tags": [
+        "オーディオブック",
+        "声優",
+        "ダンジョン・クローラー・カール"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-23T22:34:30Z",
-      "fetched_at": "2026-12-24T20:58:05.778002Z"
+      "fetched_at": "2026-12-24T20:58:05.778002Z",
+      "title_ja": "「ダンジョン・クローラー・カール」の200役を演じる男"
     },
     {
       "id": "a55d4eed853e",
@@ -2979,12 +2358,18 @@
       "source_score": 5,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=51041719",
-      "summary": null,
-      "tags": [],
+      "summary": "NVIDIAのCEOであるジェンスン・フアン氏が、スキャンダルに言及する直前にステージ上で大量のウイスキーを飲んでいたというエピソードが報じられています。",
+      "tags": [
+        "AI",
+        "NVIDIA",
+        "ジェンスン・フアン",
+        "スキャンダル"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-24T19:31:32Z",
-      "fetched_at": "2026-12-24T20:58:06.794596Z"
+      "fetched_at": "2026-12-24T20:58:06.794596Z",
+      "title_ja": "ジェンスン・フアン氏、スキャンダル直前にステージで「大量のウイスキー」を飲んでいた"
     },
     {
       "id": "63b30b4a4fb8",
@@ -11685,6 +11070,621 @@
       "matched_keywords": [],
       "created_at": "2026-12-30T22:35:23Z",
       "fetched_at": "2026-12-31T04:37:06.811421Z"
+    },
+    {
+      "id": "623020be02cb",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "source": "Hacker News",
+      "source_score": 65,
+      "comments_count": 26,
+      "comments_url": "https://news.ycombinator.com/item?id=51132881",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T14:04:36Z",
+      "fetched_at": "2026-12-31T15:54:22.572534Z"
+    },
+    {
+      "id": "36ccdde60b70",
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+      "source": "Hacker News",
+      "source_score": 42,
+      "comments_count": 38,
+      "comments_url": "https://news.ycombinator.com/item?id=51119503",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-30T14:51:36Z",
+      "fetched_at": "2026-12-31T15:54:22.687410Z"
+    },
+    {
+      "id": "cc445f67bd0a",
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "source": "Hacker News",
+      "source_score": 29,
+      "comments_count": 8,
+      "comments_url": "https://news.ycombinator.com/item?id=51133521",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T14:51:14Z",
+      "fetched_at": "2026-12-31T15:54:22.827915Z"
+    },
+    {
+      "id": "c2bb472e8c0b",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "source": "Hacker News",
+      "source_score": 120,
+      "comments_count": 24,
+      "comments_url": "https://news.ycombinator.com/item?id=51131787",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T12:15:39Z",
+      "fetched_at": "2026-12-31T15:54:22.958545Z"
+    },
+    {
+      "id": "f675f11b55f9",
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "source": "Hacker News",
+      "source_score": 23,
+      "comments_count": 5,
+      "comments_url": "https://news.ycombinator.com/item?id=51133629",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T14:58:42Z",
+      "fetched_at": "2026-12-31T15:54:23.062762Z"
+    },
+    {
+      "id": "1d7934027970",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "source": "Hacker News",
+      "source_score": 16,
+      "comments_count": 5,
+      "comments_url": "https://news.ycombinator.com/item?id=51103500",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-29T13:33:18Z",
+      "fetched_at": "2026-12-31T15:54:23.302400Z"
+    },
+    {
+      "id": "c17fa8c5c098",
+      "title": "Maybe We're All a Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "source": "Hacker News",
+      "source_score": 44,
+      "comments_count": 23,
+      "comments_url": "https://news.ycombinator.com/item?id=51132243",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T13:07:42Z",
+      "fetched_at": "2026-12-31T15:54:23.434193Z"
+    },
+    {
+      "id": "58da899231e8",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "source": "Hacker News",
+      "source_score": 71,
+      "comments_count": 55,
+      "comments_url": "https://news.ycombinator.com/item?id=51132740",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T13:55:13Z",
+      "fetched_at": "2026-12-31T15:54:23.582116Z"
+    },
+    {
+      "id": "782e967ec7e7",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "source": "Hacker News",
+      "source_score": 170,
+      "comments_count": 55,
+      "comments_url": "https://news.ycombinator.com/item?id=51129807",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T07:49:12Z",
+      "fetched_at": "2026-12-31T15:54:23.755766Z"
+    },
+    {
+      "id": "2b8214abf837",
+      "title": "Titanium Cutting Boards Tested – Worst for Knife Dulling",
+      "url": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/",
+      "source": "Hacker News",
+      "source_score": 12,
+      "comments_count": 15,
+      "comments_url": "https://news.ycombinator.com/item?id=51133761",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T15:07:29Z",
+      "fetched_at": "2026-12-31T15:54:23.850617Z"
+    },
+    {
+      "id": "0c278101a19c",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "source": "Hacker News",
+      "source_score": 52,
+      "comments_count": 31,
+      "comments_url": "https://news.ycombinator.com/item?id=51133483",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T14:48:13Z",
+      "fetched_at": "2026-12-31T15:54:23.943073Z"
+    },
+    {
+      "id": "fb682bc317e5",
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "source": "Hacker News",
+      "source_score": 26,
+      "comments_count": 7,
+      "comments_url": "https://news.ycombinator.com/item?id=51104900",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-29T15:18:35Z",
+      "fetched_at": "2026-12-31T15:54:24.075541Z"
+    },
+    {
+      "id": "34fbf5fa981b",
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
+      "source": "Hacker News",
+      "source_score": 111,
+      "comments_count": 65,
+      "comments_url": "https://news.ycombinator.com/item?id=51130541",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T09:42:04Z",
+      "fetched_at": "2026-12-31T15:54:24.343807Z"
+    },
+    {
+      "id": "907d042f0d21",
+      "title": "Goodbye EC-256",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "source": "Hacker News",
+      "source_score": 21,
+      "comments_count": 3,
+      "comments_url": "https://news.ycombinator.com/item?id=51132170",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T12:59:39Z",
+      "fetched_at": "2026-12-31T15:54:24.435000Z"
+    },
+    {
+      "id": "cd0de28b8383",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "source": "Hacker News",
+      "source_score": 127,
+      "comments_count": 27,
+      "comments_url": "https://news.ycombinator.com/item?id=51129845",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T07:55:34Z",
+      "fetched_at": "2026-12-31T15:54:24.527680Z"
+    },
+    {
+      "id": "82dc1506448f",
+      "title": "Kimi 3.2 Flash (332B)",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "source": "Hacker News",
+      "source_score": 64,
+      "comments_count": 24,
+      "comments_url": "https://news.ycombinator.com/item?id=51132311",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T13:13:51Z",
+      "fetched_at": "2026-12-31T15:54:24.920709Z"
+    },
+    {
+      "id": "28577cb2a11c",
+      "title": "Dark Magic with Matrix",
+      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
+      "source": "Hacker News",
+      "source_score": 48,
+      "comments_count": 13,
+      "comments_url": "https://news.ycombinator.com/item?id=51109579",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-29T20:35:44Z",
+      "fetched_at": "2026-12-31T15:54:25.086716Z"
+    },
+    {
+      "id": "f32c193eb55c",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "Hacker News",
+      "source_score": 373,
+      "comments_count": 387,
+      "comments_url": "https://news.ycombinator.com/item?id=51130327",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T09:16:33Z",
+      "fetched_at": "2026-12-31T15:54:25.302651Z"
+    },
+    {
+      "id": "29b7f3f9b1a3",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "source": "Hacker News",
+      "source_score": 165,
+      "comments_count": 21,
+      "comments_url": "https://news.ycombinator.com/item?id=51131263",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T11:11:00Z",
+      "fetched_at": "2026-12-31T15:54:25.429141Z"
+    },
+    {
+      "id": "8e71a108d4db",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "source": "Hacker News",
+      "source_score": 382,
+      "comments_count": 141,
+      "comments_url": "https://news.ycombinator.com/item?id=51129195",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T06:05:35Z",
+      "fetched_at": "2026-12-31T15:54:25.560937Z"
+    },
+    {
+      "id": "ef2a5586dec3",
+      "title": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf",
+      "source": "Hacker News",
+      "source_score": 9,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51110485",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-29T21:38:24Z",
+      "fetched_at": "2026-12-31T15:54:26.259423Z"
+    },
+    {
+      "id": "116baf5d1efc",
+      "title": "Meta's Billion-Dollar Push to Gobble Up the Books",
+      "url": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4",
+      "source": "Hacker News",
+      "source_score": 9,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51133908",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T15:17:40Z",
+      "fetched_at": "2026-12-31T15:54:26.354417Z"
+    },
+    {
+      "id": "ad0ae794d516",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "source": "Hacker News",
+      "source_score": 165,
+      "comments_count": 76,
+      "comments_url": "https://news.ycombinator.com/item?id=51129875",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T08:00:01Z",
+      "fetched_at": "2026-12-31T15:54:27.298952Z"
+    },
+    {
+      "id": "9c1f8cc21064",
+      "title": "2027",
+      "url": "https://en.wikipedia.org/wiki/2027",
+      "source": "Hacker News",
+      "source_score": 5,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=51134037",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T15:26:09Z",
+      "fetched_at": "2026-12-31T15:54:27.394858Z"
+    },
+    {
+      "id": "36b12d71c5a4",
+      "title": "I stopped letting coding agents pretend to be me",
+      "url": "https://www.alexghr.me/blog/coding-agent-identity/",
+      "source": "Hacker News",
+      "source_score": 7,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=51133461",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T14:46:00Z",
+      "fetched_at": "2026-12-31T15:54:27.519630Z"
+    },
+    {
+      "id": "fd44340b030d",
+      "title": "UK recycles nuclear submarine for first time",
+      "url": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time",
+      "source": "Hacker News",
+      "source_score": 8,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51133394",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T14:40:35Z",
+      "fetched_at": "2026-12-31T15:54:27.929449Z"
+    },
+    {
+      "id": "a67ea30c0f5d",
+      "title": "Work Without Leisure Is Slavery",
+      "url": "https://thelucidmuse.substack.com/p/work-without-leisure-is-slavery",
+      "source": "Hacker News",
+      "source_score": 10,
+      "comments_count": 4,
+      "comments_url": "https://news.ycombinator.com/item?id=51133376",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T14:39:28Z",
+      "fetched_at": "2026-12-31T15:54:28.065529Z"
+    },
+    {
+      "id": "c4f953af2e15",
+      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "url": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
+      "source": "Hacker News",
+      "source_score": 20,
+      "comments_count": 8,
+      "comments_url": "https://news.ycombinator.com/item?id=51101657",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-29T10:29:59Z",
+      "fetched_at": "2026-12-31T15:54:29.185155Z"
+    },
+    {
+      "id": "cd7261af5209",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "source": "Hacker News",
+      "source_score": 5,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51133798",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T15:09:57Z",
+      "fetched_at": "2026-12-31T15:54:32.713554Z"
+    },
+    {
+      "id": "4b67a8e98810",
+      "title": "Local privilege escalation in touchpad driver old Asus laptops",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-137719",
+      "source": "Hacker News",
+      "source_score": 15,
+      "comments_count": 4,
+      "comments_url": "https://news.ycombinator.com/item?id=51129750",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T07:40:24Z",
+      "fetched_at": "2026-12-31T15:54:33.535033Z"
+    },
+    {
+      "id": "a7aaa0d25250",
+      "title": "Large Indian ad network may have exposed users to iPhone malware",
+      "url": "https://www.infohawk.com/news/2026-12-30-adgebra-iphone-malware",
+      "source": "Hacker News",
+      "source_score": 8,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51133024",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T14:15:16Z",
+      "fetched_at": "2026-12-31T15:54:34.007659Z"
+    },
+    {
+      "id": "4bedf3ef6e35",
+      "title": "FreeBSD Is Ready for 2038",
+      "url": "https://vivianvoss.net/blog/freebsd-2038",
+      "source": "Hacker News",
+      "source_score": 7,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51132961",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T14:10:22Z",
+      "fetched_at": "2026-12-31T15:54:34.268634Z"
+    },
+    {
+      "id": "0a5380aceb25",
+      "title": "Before orbit: turning Kubernetes telemetry into certification evidence",
+      "url": "https://me.bertof.net/post/before-orbit-kubernetes-certification-evidence/",
+      "source": "Hacker News",
+      "source_score": 15,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51106231",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-29T16:44:30Z",
+      "fetched_at": "2026-12-31T15:54:34.362150Z"
+    },
+    {
+      "id": "a8dc553033d6",
+      "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+      "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+      "source": "Hacker News",
+      "source_score": 80,
+      "comments_count": 13,
+      "comments_url": "https://news.ycombinator.com/item?id=51129748",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T07:40:04Z",
+      "fetched_at": "2026-12-31T15:54:35.232582Z"
+    },
+    {
+      "id": "fbe2f2ffe0b4",
+      "title": "Decline of Beavers Might Be Responsible for the Link Between Uralic Languages",
+      "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
+      "source": "Hacker News",
+      "source_score": 13,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51131345",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T11:20:51Z",
+      "fetched_at": "2026-12-31T15:54:35.744823Z"
+    },
+    {
+      "id": "79c199ca04c8",
+      "title": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+      "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+      "source": "Hacker News",
+      "source_score": 17,
+      "comments_count": 3,
+      "comments_url": "https://news.ycombinator.com/item?id=51131300",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T11:13:53Z",
+      "fetched_at": "2026-12-31T15:54:35.959407Z"
+    },
+    {
+      "id": "9eb686999a87",
+      "title": "The QR Code Backlash Is Back",
+      "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+      "source": "Hacker News",
+      "source_score": 10,
+      "comments_count": 3,
+      "comments_url": "https://news.ycombinator.com/item?id=51133038",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T14:15:58Z",
+      "fetched_at": "2026-12-31T15:54:36.529888Z"
+    },
+    {
+      "id": "e2fd059707c3",
+      "title": "We live in a poorly written sci-fi movie",
+      "url": "https://galshaya.com/sci-fi",
+      "source": "Hacker News",
+      "source_score": 158,
+      "comments_count": 94,
+      "comments_url": "https://news.ycombinator.com/item?id=51128534",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T04:10:11Z",
+      "fetched_at": "2026-12-31T15:54:36.675729Z"
+    },
+    {
+      "id": "8578f89662f6",
+      "title": "[GitHub] KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "GitHub Trending",
+      "source_score": 55835,
+      "comments_count": 178,
+      "comments_url": "https://github.com/KeygraphHQ/shannon/issues",
+      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T15:54:38.261502Z",
+      "fetched_at": "2026-12-31T15:54:38.261502Z"
+    },
+    {
+      "id": "32d41bca1d59",
+      "title": "[GitHub] soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "source": "GitHub Trending",
+      "source_score": 42719,
+      "comments_count": 134,
+      "comments_url": "https://github.com/soxoj/maigret/issues",
+      "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T15:54:38.261854Z",
+      "fetched_at": "2026-12-31T15:54:38.261855Z"
+    },
+    {
+      "id": "fd46f9049b4b",
+      "title": "[GitHub] OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "source": "GitHub Trending",
+      "source_score": 27928,
+      "comments_count": 208,
+      "comments_url": "https://github.com/OpenBMB/MiniCPM-o/issues",
+      "summary": "See, listen, and speak while thinking and acting.",
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T15:54:38.262838Z",
+      "fetched_at": "2026-12-31T15:54:38.262839Z"
     }
   ]
 }
