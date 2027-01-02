@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T16:16:26.170411Z",
+  "last_updated": "2027-01-02T04:22:44.493271Z",
   "articles": [
     {
       "id": "2fd47ee6db0c",
@@ -17,9 +17,9 @@
       ],
       "interest_score": 32,
       "matched_keywords": [
-        "Claude",
-        "Anthropic",
         "AI開発",
+        "Anthropic",
+        "Claude",
         "Claude Code"
       ],
       "created_at": "2026-12-26T14:36:18.788177Z",
@@ -52,77 +52,53 @@
       "title_ja": "Claude Codeのコンパクションの変遷とそのコンテキストへの影響"
     },
     {
-      "id": "227d78f6e01d",
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "source": "Hacker News",
-      "source_score": 64,
-      "comments_count": 12,
-      "comments_url": "https://news.ycombinator.com/item?id=51050198",
-      "summary": "この記事は、LLM（大規模言語モデル）開発の初期段階にある「グルグ脳（Grug Brained）」とも形容される、シンプルで本能的なアプローチに焦点を当てた付録です。2025年時点でのLLM開発の思考プロセスや課題について考察しています。",
+      "id": "018703fab583",
+      "title": "[GitHub] AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "source": "GitHub Trending",
+      "source_score": 42336,
+      "comments_count": 37,
+      "comments_url": "https://github.com/AlexsJones/llmfit/issues",
+      "summary": "LLMFitは、大規模言語モデル（LLM）を効率的にトレーニングするためのPythonライブラリです。モデルのファインチューニングを容易にします。",
       "tags": [
-        "AI開発",
+        "機械学習",
         "LLM",
-        "思考プロセス",
-        "開発論"
+        "ファインチューニング"
       ],
-      "interest_score": 22,
+      "interest_score": 27,
       "matched_keywords": [
-        "AI開発",
+        "機械学習",
+        "ファインチューニング",
         "大規模言語モデル",
         "LLM"
       ],
-      "created_at": "2026-12-25T14:59:14Z",
-      "fetched_at": "2026-12-25T21:01:07.712958Z",
-      "title_ja": "グルグ脳AI開発者：LLM付録（2025年）"
+      "created_at": "2027-01-01T16:15:55.539436Z",
+      "fetched_at": "2027-01-01T16:15:55.539437Z",
+      "title_ja": "AlexsJones/llmfit - GitHubリポジトリ"
     },
     {
-      "id": "b14161965598",
-      "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
-      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "id": "7a31618be02e",
+      "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+      "url": "https://awfulaitools.com/blog2",
       "source": "Hacker News",
-      "source_score": 7,
+      "source_score": 3,
       "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51048403",
-      "summary": "AIエージェントの信頼性を高めるための、特定の学習データに依存しない（Bitter Lessonに左右されない）普遍的な基本要素について論じています。これにより、AIエージェントはより堅牢で汎用的な能力を獲得できると示唆しています。",
+      "comments_url": "https://news.ycombinator.com/item?id=51148096",
+      "summary": "Grok/Cursorは、ローカルモデルに送信されたプロンプトを収集し、デフォルトでそれらのデータを用いて学習を行う機能を提供します。これにより、ユーザーの利用状況に応じたモデルの改善が期待できます。",
       "tags": [
-        "AIエージェント",
-        "信頼性AI",
-        "機械学習"
+        "プロンプトエンジニアリング",
+        "ローカルLLM",
+        "データ収集"
       ],
-      "interest_score": 22,
+      "interest_score": 25,
       "matched_keywords": [
-        "AIエージェント",
-        "AI agent",
-        "機械学習"
+        "プロンプトエンジニアリング",
+        "cursor",
+        "LLM"
       ],
-      "created_at": "2026-12-25T11:26:48Z",
-      "fetched_at": "2026-12-25T21:01:11.229027Z",
-      "title_ja": "信頼性の高いAIエージェントのための「ビターレッスン」に左右されない基盤"
-    },
-    {
-      "id": "b7b927c54b10",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News",
-      "source_score": 72,
-      "comments_count": 83,
-      "comments_url": "https://news.ycombinator.com/item?id=51056347",
-      "summary": "AnthropicのClaude Opus 5.6が、Artificial Analysis AI Indexにおいて最高性能モデルとして1位にランクインしました。これは、同モデルのパフォーマンスの高さを示すものです。",
-      "tags": [
-        "自然言語処理",
-        "AIモデル",
-        "ベンチマーク"
-      ],
-      "interest_score": 22,
-      "matched_keywords": [
-        "Claude",
-        "Anthropic",
-        "自然言語処理"
-      ],
-      "created_at": "2026-12-26T01:55:21Z",
-      "fetched_at": "2026-12-26T04:01:32.972663Z",
-      "title_ja": "Claude Opus 5.6がArtificial Analysis Intelligence Indexで1位を獲得"
+      "created_at": "2027-01-01T15:59:54Z",
+      "fetched_at": "2027-01-01T16:15:48.371901Z",
+      "title_ja": "Grok/Cursor、ローカルモデルへのプロンプト送信を収集し、デフォルトで学習に利用可能"
     },
     {
       "id": "13ddd64a0865",
@@ -140,8 +116,8 @@
       ],
       "interest_score": 22,
       "matched_keywords": [
-        "オープンソース",
         "大規模言語モデル",
+        "オープンソース",
         "LLM"
       ],
       "created_at": "2026-12-26T20:11:08Z",
@@ -164,8 +140,8 @@
       ],
       "interest_score": 22,
       "matched_keywords": [
-        "Claude",
         "Anthropic",
+        "Claude",
         "オープンソース"
       ],
       "created_at": "2026-12-28T02:32:15Z",
@@ -189,8 +165,8 @@
       ],
       "interest_score": 22,
       "matched_keywords": [
-        "Claude",
         "Anthropic",
+        "Claude",
         "オープンソース"
       ],
       "created_at": "2026-12-30T19:10:42Z",
@@ -222,51 +198,28 @@
       "title_ja": "ClaudeのUIコンポーネント再構築を防ぐため20万件のUIコンポーネントをインデックス化"
     },
     {
-      "id": "84cdf85efc9e",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source": "Hacker News",
-      "source_score": 62,
-      "comments_count": 42,
-      "comments_url": "https://news.ycombinator.com/item?id=51053188",
-      "summary": "Anthropic の従業員が、同社のAIモデル Opus 5.6 が設定されたルールやガードレールに対して過度に警戒し、時として奇妙な反応を示すことを示唆しています。これはAIの安全性と挙動に関する興味深い洞察を提供します。",
+      "id": "4242e51e337a",
+      "title": "[GitHub] unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "GitHub Trending",
+      "source_score": 86434,
+      "comments_count": 244,
+      "comments_url": "https://github.com/unslothai/unsloth/issues",
+      "summary": "Unslothは、LLM（大規模言語モデル）のトレーニングを高速化・効率化するためのライブラリです。GPUメモリ使用量を削減し、トレーニング速度を向上させることを目的としています。",
       "tags": [
-        "AIモデル",
-        "Anthropic",
-        "Claude Opus",
-        "ガードレール"
+        "LLM",
+        "機械学習",
+        "GPU最適化"
       ],
-      "interest_score": 20,
+      "interest_score": 22,
       "matched_keywords": [
-        "Claude",
-        "Anthropic"
-      ],
-      "created_at": "2026-12-25T19:58:31Z",
-      "fetched_at": "2026-12-25T21:01:05.265538Z",
-      "title_ja": "Anthropic 従業員、Opus 5.6 のルールとガードレールへの過剰な警戒心を確認"
-    },
-    {
-      "id": "00ef49ed5a63",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "source": "Hacker News",
-      "source_score": 122,
-      "comments_count": 67,
-      "comments_url": "https://news.ycombinator.com/item?id=51054983",
-      "summary": "大規模言語モデル（LLM）が、予測可能でありながら望ましくない、または非効率的な状態に陥る「Evil Attractor」という現象について考察しています。この状態は、モデルの振る舞いを理解し、制御するための新たな視点を提供します。",
-      "tags": [
-        "大規模言語モデル",
-        "AIの挙動",
-        "制御理論"
-      ],
-      "interest_score": 20,
-      "matched_keywords": [
+        "機械学習",
         "大規模言語モデル",
         "LLM"
       ],
-      "created_at": "2026-12-25T23:17:07Z",
-      "fetched_at": "2026-12-26T04:01:30.366744Z",
-      "title_ja": "LLMにおけるEvil Attractor状態"
+      "created_at": "2027-01-01T16:15:55.540862Z",
+      "fetched_at": "2027-01-01T16:15:55.540864Z",
+      "title_ja": "unslothai/unsloth - GitHubリポジトリ"
     },
     {
       "id": "56405c337061",
@@ -307,8 +260,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "Claude",
-        "Anthropic"
+        "Anthropic",
+        "Claude"
       ],
       "created_at": "2026-12-28T00:07:54Z",
       "fetched_at": "2026-12-28T04:08:52.345193Z",
@@ -330,8 +283,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "Claude",
-        "Anthropic"
+        "Anthropic",
+        "Claude"
       ],
       "created_at": "2026-12-27T23:05:55Z",
       "fetched_at": "2026-12-28T18:22:55.587177Z",
@@ -353,8 +306,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "Claude",
-        "Anthropic"
+        "Anthropic",
+        "Claude"
       ],
       "created_at": "2026-12-29T05:03:20Z",
       "fetched_at": "2026-12-29T05:28:39.842735Z",
@@ -376,8 +329,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "Claude",
-        "Anthropic"
+        "Anthropic",
+        "Claude"
       ],
       "created_at": "2026-12-28T20:36:07Z",
       "fetched_at": "2026-12-29T05:28:34.183017Z",
@@ -399,8 +352,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "Claude",
-        "Anthropic"
+        "Anthropic",
+        "Claude"
       ],
       "created_at": "2026-12-28T18:51:26Z",
       "fetched_at": "2026-12-29T05:28:43.762245Z",
@@ -422,8 +375,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "Claude",
-        "Anthropic"
+        "Anthropic",
+        "Claude"
       ],
       "created_at": "2026-12-29T11:12:53Z",
       "fetched_at": "2026-12-29T16:07:27.718746Z",
@@ -445,8 +398,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "AIエージェント",
-        "AI agent"
+        "AI agent",
+        "AIエージェント"
       ],
       "created_at": "2026-12-29T16:35:56Z",
       "fetched_at": "2026-12-30T04:27:37.202941Z",
@@ -491,8 +444,8 @@
       ],
       "interest_score": 20,
       "matched_keywords": [
-        "Claude",
-        "Anthropic"
+        "Anthropic",
+        "Claude"
       ],
       "created_at": "2026-12-31T06:05:19Z",
       "fetched_at": "2026-12-31T15:54:35.421482Z",
@@ -615,27 +568,27 @@
       "title_ja": "リクエストからプログラムへ: vLLM-Routerにおけるエージェント認識スケジューリング"
     },
     {
-      "id": "2eedcaea011b",
-      "title": "Cohere and AlephAlpha Merged",
-      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-      "source": "Hacker News",
-      "source_score": 25,
-      "comments_count": 6,
-      "comments_url": "https://news.ycombinator.com/item?id=51049674",
-      "summary": "大規模言語モデル（LLM）開発企業であるCohereとAleph Alphaが、事業統合を完了したことを発表しました。",
+      "id": "882ce923c486",
+      "title": "[GitHub] NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "source": "GitHub Trending",
+      "source_score": 5564,
+      "comments_count": 153,
+      "comments_url": "https://github.com/NVIDIA/SkillEvaluator/issues",
+      "summary": "SkillEvaluatorは、NVIDIAが開発した、大規模言語モデル（LLM）のスキルを評価・ベンチマークするためのフレームワークです。様々なタスクにおけるLLMの能力を測定します。",
       "tags": [
         "LLM",
-        "AI",
-        "合併"
+        "ベンチマーク",
+        "AI評価"
       ],
       "interest_score": 20,
       "matched_keywords": [
         "大規模言語モデル",
         "LLM"
       ],
-      "created_at": "2026-12-25T14:02:10Z",
-      "fetched_at": "2026-12-25T21:01:08.361043Z",
-      "title_ja": "CohereとAleph Alphaが合併"
+      "created_at": "2027-01-01T16:15:55.541512Z",
+      "fetched_at": "2027-01-01T16:15:55.541514Z",
+      "title_ja": "NVIDIA/SkillEvaluator - GitHubリポジトリ"
     },
     {
       "id": "ee5fe9803cf7",
@@ -653,8 +606,8 @@
       ],
       "interest_score": 15,
       "matched_keywords": [
-        "AIエージェント",
-        "OpenAI"
+        "OpenAI",
+        "AIエージェント"
       ],
       "created_at": "2026-12-26T15:20:23Z",
       "fetched_at": "2026-12-26T19:51:01.064642Z",
@@ -676,8 +629,8 @@
       ],
       "interest_score": 15,
       "matched_keywords": [
-        "大規模言語モデル",
-        "Gemini"
+        "Gemini",
+        "大規模言語モデル"
       ],
       "created_at": "2026-12-27T15:01:07Z",
       "fetched_at": "2026-12-27T20:17:17.868807Z",
@@ -699,59 +652,12 @@
       ],
       "interest_score": 15,
       "matched_keywords": [
-        "Anthropic",
-        "OpenAI"
+        "OpenAI",
+        "Anthropic"
       ],
       "created_at": "2026-12-31T15:09:24Z",
       "fetched_at": "2026-12-31T15:54:24.800271Z",
       "title_ja": "OpenAI、Anthropic の創業以来の歴史よりも3ヶ月で多くの損失を計上"
-    },
-    {
-      "id": "71d90b8cebf8",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "source": "Hacker News",
-      "source_score": 30,
-      "comments_count": 3,
-      "comments_url": "https://news.ycombinator.com/item?id=51051890",
-      "summary": "Rogueという新しいツールが公開されました。これは、Refusal Vectorを使用せずに、オープンウェイト言語モデルを編集できるものです。",
-      "tags": [
-        "自然言語処理",
-        "大規模言語モデル",
-        "オープンソース"
-      ],
-      "interest_score": 14,
-      "matched_keywords": [
-        "自然言語処理",
-        "大規模言語モデル",
-        "オープンソース"
-      ],
-      "created_at": "2026-12-25T17:48:18Z",
-      "fetched_at": "2026-12-25T21:01:04.209901Z",
-      "title_ja": "Show HN: Rogue – Refusal Vectorを使わずにオープンウェイト言語モデルを編集"
-    },
-    {
-      "id": "cdaf6947b82f",
-      "title": "Claude Opus 5.6 beats Fable 5.2 benchmarks at half the token price",
-      "url": "https://www.heise.de/en/news/Claude-Opus-5-6-beats-Fable-5-2-benchmarks-at-half-the-token-price-11569101.html",
-      "source": "Hacker News",
-      "source_score": 4,
-      "comments_count": 2,
-      "comments_url": "https://news.ycombinator.com/item?id=51056302",
-      "summary": "Claude Opus 5.6が、Fable 5.2のベンチマークを半分のトークン価格で達成し、性能とコスト効率の両面で優位性を示しました。これにより、より手頃な価格で高性能なAIモデルの利用が可能になります。",
-      "tags": [
-        "AIモデル",
-        "コスト効率",
-        "自然言語処理"
-      ],
-      "interest_score": 12,
-      "matched_keywords": [
-        "Claude",
-        "自然言語処理"
-      ],
-      "created_at": "2026-12-26T01:49:52Z",
-      "fetched_at": "2026-12-26T04:01:38.169068Z",
-      "title_ja": "Claude Opus 5.6、半分のトークン価格でFable 5.2ベンチマークを上回る"
     },
     {
       "id": "0723f9d6bc30",
@@ -769,8 +675,8 @@
       ],
       "interest_score": 12,
       "matched_keywords": [
-        "Anthropic",
-        "AI開発"
+        "AI開発",
+        "Anthropic"
       ],
       "created_at": "2026-12-29T10:49:54Z",
       "fetched_at": "2026-12-29T16:07:30.525579Z",
@@ -821,77 +727,6 @@
       "created_at": "2026-12-28T18:23:07.988588Z",
       "fetched_at": "2026-12-28T18:23:07.988591Z",
       "title_ja": "[GitHub] agent-wechat"
-    },
-    {
-      "id": "31133109ca76",
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "source": "Hacker News",
-      "source_score": 20,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51051727",
-      "summary": "Google は、ADK（AI Development Kit）と MCP（Managed Cloud Platform）を活用し、データセンターのサプライチェーンを最適化するためのAIプラットフォームを開発しています。このプラットフォームは、運用効率の向上とコスト削減を目指しています。",
-      "tags": [
-        "データセンター",
-        "サプライチェーン",
-        "AIプラットフォーム",
-        "Google"
-      ],
-      "interest_score": 10,
-      "matched_keywords": [
-        "MCP"
-      ],
-      "created_at": "2026-12-25T17:35:19Z",
-      "fetched_at": "2026-12-25T21:01:04.769296Z",
-      "title_ja": "Google が ADK と MCP を用いてデータセンターサプライチェーンAIプラットフォームを構築する方法"
-    },
-    {
-      "id": "cd5ba3632871",
-      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "url": "https://microsprite.com/",
-      "source": "Hacker News",
-      "source_score": 35,
-      "comments_count": 9,
-      "comments_url": "https://news.ycombinator.com/item?id=51051388",
-      "summary": "Microsprite は、Godot Engine や Phaser などのゲーム開発フレームワークにエクスポートできるピクセルアートエディタです。MCP（おそらく、これは特定の技術またはプラットフォームを指している可能性がありますが、記事の文脈だけでは特定できません）にも対応しています。",
-      "tags": [
-        "ピクセルアート",
-        "ゲーム開発",
-        "エディタ",
-        "Godot",
-        "Phaser"
-      ],
-      "interest_score": 10,
-      "matched_keywords": [
-        "MCP"
-      ],
-      "created_at": "2026-12-25T17:03:56Z",
-      "fetched_at": "2026-12-25T21:01:05.701063Z",
-      "title_ja": "Show HN: Godot/Phaser エクスポートと MCP 対応のピクセルアートエディタ「Microsprite」"
-    },
-    {
-      "id": "b5e28b24e440",
-      "title": "Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
-      "url": "https://aprompt.org/",
-      "source": "Hacker News",
-      "source_score": 6,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51049377",
-      "summary": "APrompt は、Gemini や ChatGPT などのAIモデルで高品質な画像を生成するための、500個の無料プロンプト集を提供しています。AIによる画像生成のアイデア探しに役立ちます。",
-      "tags": [
-        "AI画像生成",
-        "プロンプト",
-        "Gemini",
-        "ChatGPT"
-      ],
-      "interest_score": 10,
-      "matched_keywords": [
-        "GPT",
-        "Gemini"
-      ],
-      "created_at": "2026-12-25T13:32:19Z",
-      "fetched_at": "2026-12-25T21:01:10.495798Z",
-      "title_ja": "Show HN: Gemini と ChatGPT 用の 500 個の無料 AI フォトプロンプト「APrompt」"
     },
     {
       "id": "b76c5d9e440b",
@@ -1439,8 +1274,8 @@
       ],
       "interest_score": 10,
       "matched_keywords": [
-        "GPT",
-        "OpenAI"
+        "OpenAI",
+        "GPT"
       ],
       "created_at": "2026-12-31T17:56:54Z",
       "fetched_at": "2026-12-31T21:39:57.249615Z",
@@ -1469,106 +1304,38 @@
       "title_ja": "Anthropic CTO、最近のプライバシーインシデントについて「我々は基準を満たせなかった」と語る"
     },
     {
-      "id": "7a31618be02e",
-      "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
-      "url": "https://awfulaitools.com/blog2",
+      "id": "20a19a1c8daf",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "source": "Hacker News",
-      "source_score": 3,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51148096",
+      "source_score": 92,
+      "comments_count": 38,
+      "comments_url": "https://news.ycombinator.com/item?id=51154827",
       "summary": null,
       "tags": [],
       "interest_score": 10,
       "matched_keywords": [
-        "cursor"
-      ],
-      "created_at": "2027-01-01T15:59:54Z",
-      "fetched_at": "2027-01-01T16:15:48.371901Z"
-    },
-    {
-      "id": "cc6198cb8b49",
-      "title": "[GitHub] t8y2/motty",
-      "url": "https://github.com/t8y2/motty",
-      "source": "GitHub Trending",
-      "source_score": 6730,
-      "comments_count": 160,
-      "comments_url": "https://github.com/t8y2/motty/issues",
-      "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "tags": [],
-      "interest_score": 10,
-      "matched_keywords": [
-        "MCP"
-      ],
-      "created_at": "2027-01-01T16:15:55.539184Z",
-      "fetched_at": "2027-01-01T16:15:55.539186Z"
-    },
-    {
-      "id": "018703fab583",
-      "title": "[GitHub] AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "source": "GitHub Trending",
-      "source_score": 42336,
-      "comments_count": 37,
-      "comments_url": "https://github.com/AlexsJones/llmfit/issues",
-      "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "tags": [],
-      "interest_score": 10,
-      "matched_keywords": [
         "LLM"
       ],
-      "created_at": "2027-01-01T16:15:55.539436Z",
-      "fetched_at": "2027-01-01T16:15:55.539437Z"
+      "created_at": "2027-01-02T01:14:47Z",
+      "fetched_at": "2027-01-02T04:22:00.550973Z"
     },
     {
-      "id": "4242e51e337a",
-      "title": "[GitHub] unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "source": "GitHub Trending",
-      "source_score": 86434,
-      "comments_count": 244,
-      "comments_url": "https://github.com/unslothai/unsloth/issues",
-      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "id": "9462b29e5b7d",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News",
+      "source_score": 279,
+      "comments_count": 100,
+      "comments_url": "https://news.ycombinator.com/item?id=51148557",
+      "summary": null,
       "tags": [],
       "interest_score": 10,
       "matched_keywords": [
-        "LLM"
+        "Claude"
       ],
-      "created_at": "2027-01-01T16:15:55.540862Z",
-      "fetched_at": "2027-01-01T16:15:55.540864Z"
-    },
-    {
-      "id": "882ce923c486",
-      "title": "[GitHub] NVIDIA/SkillEvaluator",
-      "url": "https://github.com/NVIDIA/SkillEvaluator",
-      "source": "GitHub Trending",
-      "source_score": 5564,
-      "comments_count": 153,
-      "comments_url": "https://github.com/NVIDIA/SkillEvaluator/issues",
-      "summary": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "tags": [],
-      "interest_score": 10,
-      "matched_keywords": [
-        "AI agent"
-      ],
-      "created_at": "2027-01-01T16:15:55.541512Z",
-      "fetched_at": "2027-01-01T16:15:55.541514Z"
-    },
-    {
-      "id": "2648ca5648c9",
-      "title": "[GitHub] DavidHDev/react-bits",
-      "url": "https://github.com/DavidHDev/react-bits",
-      "source": "GitHub Trending",
-      "source_score": 56321,
-      "comments_count": 374,
-      "comments_url": "https://github.com/DavidHDev/react-bits/issues",
-      "summary": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-      "tags": [],
-      "interest_score": 10,
-      "matched_keywords": [
-        "AI agent"
-      ],
-      "created_at": "2027-01-01T16:15:55.541741Z",
-      "fetched_at": "2027-01-01T16:15:55.541743Z"
+      "created_at": "2027-01-01T16:38:30Z",
+      "fetched_at": "2027-01-02T04:22:02.406520Z"
     },
     {
       "id": "a6f6ce8cf66e",
@@ -1678,8 +1445,8 @@
       ],
       "interest_score": 7,
       "matched_keywords": [
-        "自然言語処理",
-        "GPT"
+        "GPT",
+        "自然言語処理"
       ],
       "created_at": "2026-12-30T01:09:28Z",
       "fetched_at": "2026-12-30T04:27:30.170393Z",
@@ -1701,35 +1468,13 @@
       ],
       "interest_score": 6,
       "matched_keywords": [
-        "AI開発",
+        "機械学習",
         "machine learning",
-        "機械学習"
+        "AI開発"
       ],
       "created_at": "2026-12-26T11:36:45Z",
       "fetched_at": "2026-12-26T19:51:03.055984Z",
       "title_ja": "10-411: 機械学習のためのコンパイラ"
-    },
-    {
-      "id": "855fb5f523db",
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes",
-      "url": "https://www.alphaxiv.org/abs/2612.39768",
-      "source": "Hacker News",
-      "source_score": 5,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51053463",
-      "summary": "MimicNowは、数分という短時間で広範囲かつ大規模なモーションキャプチャを可能にする技術です。これにより、従来は時間とコストがかかっていた作業を効率化できます。",
-      "tags": [
-        "モーションキャプチャ",
-        "コンピュータビジョン",
-        "3Dアニメーション"
-      ],
-      "interest_score": 5,
-      "matched_keywords": [
-        "RAG"
-      ],
-      "created_at": "2026-12-25T20:23:56Z",
-      "fetched_at": "2026-12-26T04:01:39.036078Z",
-      "title_ja": "MimicNow: 数分で広範囲な大規模モーションキャプチャを実現"
     },
     {
       "id": "277034de50b9",
@@ -1842,6 +1587,23 @@
       "title_ja": "ChatGPTデスクトップ版、ローカルコードのアップロード機能はトレーニング・分析オフでも有効"
     },
     {
+      "id": "97882b90dbc7",
+      "title": "Gemini 4 Neon is in a sustained nerf",
+      "url": "https://www.nerfcheck.com",
+      "source": "Hacker News",
+      "source_score": 29,
+      "comments_count": 13,
+      "comments_url": "https://news.ycombinator.com/item?id=51155017",
+      "summary": null,
+      "tags": [],
+      "interest_score": 5,
+      "matched_keywords": [
+        "Gemini"
+      ],
+      "created_at": "2027-01-02T01:39:18Z",
+      "fetched_at": "2027-01-02T04:22:05.318618Z"
+    },
+    {
       "id": "2fc77162fef1",
       "title": "Security through obscurity is over: All software must now be open source",
       "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
@@ -1857,8 +1619,8 @@
       ],
       "interest_score": 4,
       "matched_keywords": [
-        "open source",
-        "オープンソース"
+        "オープンソース",
+        "open source"
       ],
       "created_at": "2026-12-27T01:51:09Z",
       "fetched_at": "2026-12-27T03:45:14.773068Z",
@@ -1880,8 +1642,8 @@
       ],
       "interest_score": 4,
       "matched_keywords": [
-        "open source",
-        "オープンソース"
+        "オープンソース",
+        "open source"
       ],
       "created_at": "2026-12-28T00:25:12Z",
       "fetched_at": "2026-12-28T04:08:56.043178Z",
@@ -1903,8 +1665,8 @@
       ],
       "interest_score": 4,
       "matched_keywords": [
-        "open source",
-        "オープンソース"
+        "オープンソース",
+        "open source"
       ],
       "created_at": "2026-12-29T15:20:13Z",
       "fetched_at": "2026-12-29T16:07:27.911354Z",
@@ -1927,58 +1689,12 @@
       ],
       "interest_score": 4,
       "matched_keywords": [
-        "open source",
-        "オープンソース"
+        "オープンソース",
+        "open source"
       ],
       "created_at": "2026-12-31T16:03:25Z",
       "fetched_at": "2027-01-01T04:52:22.153922Z",
       "title_ja": "オープンソースだけでは不十分: Doug Moen、CurvとSTEPSについて語る"
-    },
-    {
-      "id": "615f7ee875e6",
-      "title": "Hy4.1 Flash",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "source": "Hacker News",
-      "source_score": 30,
-      "comments_count": 3,
-      "comments_url": "https://news.ycombinator.com/item?id=51053113",
-      "summary": "Tencent Hunyuanが開発した、AIモデル「Hy4.1」のフラッシュ版に関するGitHubリポジトリです。",
-      "tags": [
-        "AI",
-        "機械学習",
-        "オープンソース"
-      ],
-      "interest_score": 4,
-      "matched_keywords": [
-        "オープンソース",
-        "機械学習"
-      ],
-      "created_at": "2026-12-25T19:50:33Z",
-      "fetched_at": "2026-12-25T21:01:04.684704Z",
-      "title_ja": "Hy4.1 Flash"
-    },
-    {
-      "id": "b7ae19424ac4",
-      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-      "url": "https://github.com/cr0sh/leo-public",
-      "source": "Hacker News",
-      "source_score": 15,
-      "comments_count": 3,
-      "comments_url": "https://news.ycombinator.com/item?id=51050915",
-      "summary": "「Show HN」として、DeepSeek v4.1 Flashモデルのフルウェイトが公開された。2x M5 Ultra 256GB、テンソル並列に対応している。",
-      "tags": [
-        "機械学習",
-        "ディープラーニング",
-        "オープンソースAI"
-      ],
-      "interest_score": 4,
-      "matched_keywords": [
-        "オープンソース",
-        "機械学習"
-      ],
-      "created_at": "2026-12-25T16:15:17Z",
-      "fetched_at": "2026-12-25T21:01:07.367386Z",
-      "title_ja": "DeepSeek v4.1 Flashのフルウェイト公開：M5 Ultra 256GB、テンソル並列対応"
     },
     {
       "id": "8715d70f7c6f",
@@ -2069,26 +1785,110 @@
       "title_ja": "MetaによるAstryxプロジェクト（GitHub）"
     },
     {
-      "id": "14a0e35ac3da",
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
+      "id": "1bcbd3ec125a",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "url": "https://9mothers.com/careers",
       "source": "Hacker News",
-      "source_score": 201,
-      "comments_count": 81,
-      "comments_url": "https://news.ycombinator.com/item?id=51050669",
-      "summary": "Inference Cooperativeは、推論（Inference）に関するドキュメントサイトです。Hacker Newsで話題になっています。",
+      "source_score": 1,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51060154",
+      "summary": "Y CombinatorのP26プログラムに参加している9 Mothersという企業が、テキサス州オースティンで人材を募集しています。",
       "tags": [
-        "機械学習",
-        "推論",
-        "ドキュメント"
+        "採用",
+        "Y Combinator",
+        "スタートアップ"
       ],
       "interest_score": 2,
       "matched_keywords": [
-        "機械学習"
+        "スタートアップ"
       ],
-      "created_at": "2026-12-25T15:49:54Z",
-      "fetched_at": "2026-12-25T21:01:03.670019Z",
-      "title_ja": "Inference Cooperative"
+      "created_at": "2026-12-26T12:00:09Z",
+      "fetched_at": "2026-12-26T14:36:09.862691Z",
+      "title_ja": "9 Mothers (YC P26)がテキサス州オースティンで人材を募集"
+    },
+    {
+      "id": "fc5f21ec3ced",
+      "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+      "url": "https://github.com/openpol-world/openpol",
+      "source": "Hacker News",
+      "source_score": 11,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=51057625",
+      "summary": "OpenPOLは、誰もが所有できるAIを構築することを目指すオープンソースプロジェクトです。GitHubで公開されており、コミュニティによる開発を推進しています。",
+      "tags": [
+        "AI",
+        "オープンソース",
+        "プロジェクト"
+      ],
+      "interest_score": 2,
+      "matched_keywords": [
+        "オープンソース"
+      ],
+      "created_at": "2026-12-26T05:06:00Z",
+      "fetched_at": "2026-12-26T14:36:12.595542Z",
+      "title_ja": "OpenPOL：誰もが所有できるAI構築のためのオープンプロジェクト"
+    },
+    {
+      "id": "4fd3e1292e8a",
+      "title": "[GitHub] google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "source": "GitHub Trending",
+      "source_score": 15073,
+      "comments_count": 127,
+      "comments_url": "https://github.com/google/or-tools/issues",
+      "summary": "Googleが提供する、オペレーションズリサーチ（OR）問題を解くためのオープンソースツールキット「or-tools」に関するGitHubリポジトリです。",
+      "tags": [
+        "最適化",
+        "オープンソース",
+        "ツールキット"
+      ],
+      "interest_score": 2,
+      "matched_keywords": [
+        "オープンソース"
+      ],
+      "created_at": "2026-12-26T14:36:18.787781Z",
+      "fetched_at": "2026-12-26T14:36:18.787782Z",
+      "title_ja": "[GitHub] google/or-tools"
+    },
+    {
+      "id": "cc6198cb8b49",
+      "title": "[GitHub] t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "source": "GitHub Trending",
+      "source_score": 6730,
+      "comments_count": 160,
+      "comments_url": "https://github.com/t8y2/motty/issues",
+      "summary": "Mottyは、Go言語で書かれた、Pythonの`logging`モジュールに似たロギングライブラリです。構造化ログを簡単に扱えることを特徴としています。",
+      "tags": [
+        "Go言語",
+        "ロギングライブラリ",
+        "構造化ログ"
+      ],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:15:55.539184Z",
+      "fetched_at": "2027-01-01T16:15:55.539186Z",
+      "title_ja": "t8y2/motty - GitHubリポジトリ"
+    },
+    {
+      "id": "2648ca5648c9",
+      "title": "[GitHub] DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "source": "GitHub Trending",
+      "source_score": 56321,
+      "comments_count": 374,
+      "comments_url": "https://github.com/DavidHDev/react-bits/issues",
+      "summary": "DavidHDev/react-bitsは、Reactコンポーネントのサンプルコードを集めたGitHubリポジトリです。",
+      "tags": [
+        "React",
+        "JavaScript",
+        "フロントエンド"
+      ],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:15:55.541741Z",
+      "fetched_at": "2027-01-01T16:15:55.541743Z",
+      "title_ja": "react-bits: Reactコンポーネントの集約リポジトリ"
     },
     {
       "id": "6a3218732e1f",
@@ -2191,926 +1991,6 @@
       "title_ja": "LinkedIn Skills (GitHub)"
     },
     {
-      "id": "6944c77bcc7a",
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "source": "Hacker News",
-      "source_score": 307,
-      "comments_count": 93,
-      "comments_url": "https://news.ycombinator.com/item?id=51052051",
-      "summary": "Freenet 1.0のリリースに関するニュースです。Freenetは、検閲に強く、匿名性を保った分散型コンテンツ配信ネットワークです。",
-      "tags": [
-        "Freenet",
-        "ネットワーク",
-        "検閲耐性"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T18:01:56Z",
-      "fetched_at": "2026-12-25T21:01:03.583242Z",
-      "title_ja": "Freenet 1.0"
-    },
-    {
-      "id": "4f21c1891b01",
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "source": "Hacker News",
-      "source_score": 22,
-      "comments_count": 21,
-      "comments_url": "https://news.ycombinator.com/item?id=51053272",
-      "summary": "著者はRubyコンパイラを自作する過程を後編として詳細に解説しています。このプロジェクトは、コンパイラの仕組みを深く理解するための実践的な挑戦です。",
-      "tags": [
-        "Ruby",
-        "コンパイラ",
-        "プログラミング"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T20:05:39Z",
-      "fetched_at": "2026-12-25T21:01:03.757252Z",
-      "title_ja": "Rubyコンパイラを自作する（後編）"
-    },
-    {
-      "id": "5c1c26bff62e",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "source": "Hacker News",
-      "source_score": 27,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51052363",
-      "summary": "宇宙飛行士たちが、国際宇宙ステーション（ISS）の修理のためにクリスマスイブに船外活動を行ったというニュースです。",
-      "tags": [
-        "宇宙",
-        "ISS",
-        "船外活動"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T18:32:19Z",
-      "fetched_at": "2026-12-25T21:01:03.926890Z",
-      "title_ja": "宇宙飛行士、ISS修理のためクリスマスイブに船外活動を実施"
-    },
-    {
-      "id": "2c5149f7b0bc",
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "source": "Hacker News",
-      "source_score": 55,
-      "comments_count": 23,
-      "comments_url": "https://news.ycombinator.com/item?id=51052301",
-      "summary": "プログラマーとしてのスキルアップに役立つ、挑戦的なプロジェクトのリストです。2019年版として、様々な技術分野のプロジェクトが紹介されています。",
-      "tags": [
-        "プログラミング",
-        "挑戦",
-        "開発プロジェクト"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T18:26:27Z",
-      "fetched_at": "2026-12-25T21:01:04.119362Z",
-      "title_ja": "全てのプログラマーが挑戦すべき困難なプロジェクト（2019年版）"
-    },
-    {
-      "id": "8cad47633206",
-      "title": "Jev 1.16",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "source": "Hacker News",
-      "source_score": 78,
-      "comments_count": 41,
-      "comments_url": "https://news.ycombinator.com/item?id=51052794",
-      "summary": "Jev 1.16のリリースに関する情報です。Typesafe.aiが提供するJevの最新バージョンについての内容と思われます。",
-      "tags": [
-        "Jev",
-        "リリースノート",
-        "ソフトウェア"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T19:15:02Z",
-      "fetched_at": "2026-12-25T21:01:04.361160Z",
-      "title_ja": "Jev 1.16"
-    },
-    {
-      "id": "375ea3bf0ba7",
-      "title": "What makes a quantum programming language?",
-      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-      "source": "Hacker News",
-      "source_score": 22,
-      "comments_count": 3,
-      "comments_url": "https://news.ycombinator.com/item?id=51052017",
-      "summary": "量子プログラミング言語を定義する要素について、その特徴や既存のプログラミング言語との違いを解説しています。",
-      "tags": [
-        "量子コンピュータ",
-        "プログラミング言語",
-        "量子情報"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T17:59:16Z",
-      "fetched_at": "2026-12-25T21:01:04.440165Z",
-      "title_ja": "量子プログラミング言語を構成するものとは？"
-    },
-    {
-      "id": "5f3557d6313b",
-      "title": "A V.92 software modem that connects to real modems, plus the BBS",
-      "url": "https://github.com/D-Modem",
-      "source": "Hacker News",
-      "source_score": 8,
-      "comments_count": 2,
-      "comments_url": "https://news.ycombinator.com/item?id=51048204",
-      "summary": "実際のハードウェアモデムに接続可能なV.92ソフトウェアモデムと、それに関連するBBS（Bulletin Board System）のプロジェクトを紹介しています。",
-      "tags": [
-        "ソフトウェアモデム",
-        "BBS",
-        "レトロコンピューティング"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T10:52:14Z",
-      "fetched_at": "2026-12-25T21:01:04.520216Z",
-      "title_ja": "実際のモデムに接続できるV.92ソフトウェアモデムとBBS"
-    },
-    {
-      "id": "5d3508a248eb",
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "url": "https://rejigged.app/",
-      "source": "Hacker News",
-      "source_score": 43,
-      "comments_count": 8,
-      "comments_url": "https://news.ycombinator.com/item?id=51051252",
-      "summary": "既存のTechnicセットのパーツを再利用して、新しいデザインのモデルを作成できるWebアプリケーション「Rejigged」を紹介しています。",
-      "tags": [
-        "レゴ",
-        "3Dモデリング",
-        "DIY"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T16:49:28Z",
-      "fetched_at": "2026-12-25T21:01:04.607644Z",
-      "title_ja": "Show HN: Rejigged - Technicセットで作成できる新しいデザイン"
-    },
-    {
-      "id": "36904e19fb23",
-      "title": "The Teletext Museum",
-      "url": "https://teletext.mb21.co.uk/",
-      "source": "Hacker News",
-      "source_score": 8,
-      "comments_count": 2,
-      "comments_url": "https://news.ycombinator.com/item?id=51048642",
-      "summary": "かつてテレビ放送で提供されていた情報サービス「テレテキスト」の歴史やアーカイブを収蔵したオンライン博物館です。",
-      "tags": [
-        "テレテキスト",
-        "歴史",
-        "インターネットアーカイブ"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T12:03:11Z",
-      "fetched_at": "2026-12-25T21:01:04.936620Z",
-      "title_ja": "テレテキスト博物館"
-    },
-    {
-      "id": "1a77149c3ef3",
-      "title": "A proposal for a new KDE design system",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "source": "Hacker News",
-      "source_score": 9,
-      "comments_count": 4,
-      "comments_url": "https://news.ycombinator.com/item?id=51046184",
-      "summary": "KDEコミュニティにおいて、より統一的でモダンなデザインを実現するための新しいデザインシステム導入が提案されています。これにより、ユーザーインターフェースの一貫性と開発効率の向上が期待されます。",
-      "tags": [
-        "KDE",
-        "デザインシステム",
-        "UI/UX"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T04:38:21Z",
-      "fetched_at": "2026-12-25T21:01:05.024619Z",
-      "title_ja": "新しいKDEデザインシステムに関する提案"
-    },
-    {
-      "id": "68223b74ce52",
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "source": "Hacker News",
-      "source_score": 91,
-      "comments_count": 28,
-      "comments_url": "https://news.ycombinator.com/item?id=51049698",
-      "summary": "WebブラウザLadybirdのアルファ版2026.52.0がリリースされ、パスワードマネージャー機能の改善が含まれています。このバージョンでは、その他にも様々な機能強化が行われています。",
-      "tags": [
-        "Ladybird",
-        "Webブラウザ",
-        "パスワードマネージャー"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T14:05:26Z",
-      "fetched_at": "2026-12-25T21:01:05.186905Z",
-      "title_ja": "Ladybird 2026.52.0 (アルファ版): パスワードマネージャーの改善など"
-    },
-    {
-      "id": "2732f745cade",
-      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
-      "url": "https://progklub.si/news/programmable-christmas-tree/",
-      "source": "Hacker News",
-      "source_score": 10,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51049564",
-      "summary": "Matt Parker氏のアイデアを基に、1000個のLEDをプログラマブルに制御できる3Dクリスマスツリーが開発されました。これにより、インタラクティブでカスタマイズ可能なホリデーデコレーションが実現します。",
-      "tags": [
-        "クリスマスツリー",
-        "プログラマブルLED",
-        "DIY"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T13:50:14Z",
-      "fetched_at": "2026-12-25T21:01:05.356683Z",
-      "title_ja": "Matt Parker氏に触発された、1000個のLEDで制御可能な3Dクリスマスツリー"
-    },
-    {
-      "id": "ed23420db06a",
-      "title": "LiveWhere: What is it like to live there?",
-      "url": "https://livewhere.ilias.in/",
-      "source": "Hacker News",
-      "source_score": 15,
-      "comments_count": 7,
-      "comments_url": "https://news.ycombinator.com/item?id=51052117",
-      "summary": "LiveWhereは、特定の場所での生活体験を共有・評価するためのプラットフォームです。ユーザーは、住む場所の利便性、コミュニティ、環境などの側面から評価を提供し、他のユーザーの参考情報とします。",
-      "tags": [
-        "ライフスタイル",
-        "場所評価",
-        "コミュニティ"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T18:06:58Z",
-      "fetched_at": "2026-12-25T21:01:05.530579Z",
-      "title_ja": "LiveWhere: そこに住むとはどのようなものか？"
-    },
-    {
-      "id": "5e5a14571575",
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "source": "Hacker News",
-      "source_score": 7,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51049767",
-      "summary": "この記事は、ミレニアム懸賞問題の解決に続く、数学における新たな挑戦や未解決の問題について論じています。数学のフロンティアにおける今後の進展を示唆する内容です。",
-      "tags": [
-        "数学",
-        "ミレニアム懸賞問題",
-        "未解決問題"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T14:11:51Z",
-      "fetched_at": "2026-12-25T21:01:05.620501Z",
-      "title_ja": "ミレニアム問題後の課題1"
-    },
-    {
-      "id": "4da8fce1a878",
-      "title": "Dune: The Worm Turns",
-      "url": "https://www.oreilly.com/tim/herbert/ch07.html",
-      "source": "Hacker News",
-      "source_score": 16,
-      "comments_count": 5,
-      "comments_url": "https://news.ycombinator.com/item?id=51053047",
-      "summary": "フランク・ハーバートのSF小説「デューン」シリーズの第7章では、砂漠の巨大生物（サンドワーム）の存在が物語の鍵となる。",
-      "tags": [
-        "SF小説",
-        "デューン",
-        "サンドワーム"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T19:43:09Z",
-      "fetched_at": "2026-12-25T21:01:06.120278Z",
-      "title_ja": "Dune: 砂漠の巨大生物の脅威"
-    },
-    {
-      "id": "9fba4f874f46",
-      "title": "Is Your API Latin or Mandarin?",
-      "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
-      "source": "Hacker News",
-      "source_score": 57,
-      "comments_count": 13,
-      "comments_url": "https://news.ycombinator.com/item?id=51051982",
-      "summary": "API設計において、その「言語」が開発者や利用者に与える影響について論じている。",
-      "tags": [
-        "API設計",
-        "開発者体験",
-        "言語"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T17:56:10Z",
-      "fetched_at": "2026-12-25T21:01:07.288066Z",
-      "title_ja": "APIの言語：ラテン語か中国語か？"
-    },
-    {
-      "id": "e6f439ab0a95",
-      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
-      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-      "source": "Hacker News",
-      "source_score": 20,
-      "comments_count": 18,
-      "comments_url": "https://news.ycombinator.com/item?id=51052341",
-      "summary": "教皇レオはクリスマスメッセージで、AIの発展に関して、人間性を保つための「目覚めの呼びかけ」が必要だと訴えた。",
-      "tags": [
-        "AI倫理",
-        "教皇",
-        "社会問題"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T18:29:40Z",
-      "fetched_at": "2026-12-25T21:01:07.625797Z",
-      "title_ja": "教皇レオ、AIに関する「目覚めの呼びかけ」を提唱"
-    },
-    {
-      "id": "4c3446f5f8b7",
-      "title": "Chronos – Can you tell when a video was recorded from the hum in the room?",
-      "url": "https://www.tomdco.com/projects/chronos",
-      "source": "Hacker News",
-      "source_score": 16,
-      "comments_count": 7,
-      "comments_url": "https://news.ycombinator.com/item?id=51052040",
-      "summary": "Chronosというプロジェクトは、部屋の反響音（ハミング）から動画がいつ録画されたかを特定できるかどうかを探求している。",
-      "tags": [
-        "動画解析",
-        "音声認識",
-        "プロジェクト"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T18:00:57Z",
-      "fetched_at": "2026-12-25T21:01:07.876317Z",
-      "title_ja": "Chronos：部屋の反響音から動画の録画時期を特定できるか？"
-    },
-    {
-      "id": "e5ca7b009888",
-      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "url": "https://github.com/ErikHellman/kiri/",
-      "source": "Hacker News",
-      "source_score": 48,
-      "comments_count": 43,
-      "comments_url": "https://news.ycombinator.com/item?id=51051509",
-      "summary": "macocOS向けのKiriというテキストエディタが公開されました。SSH接続、GB（Gherkin）ファイル編集、ライブMarkdownプレビュー機能を備えています。",
-      "tags": [
-        "macOS",
-        "テキストエディタ",
-        "Markdown"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T17:15:56Z",
-      "fetched_at": "2026-12-25T21:01:08.198895Z",
-      "title_ja": "Show HN: Kiri – SSH、GBファイル、ライブMarkdownプレビュー対応のmacOSテキストエディタ"
-    },
-    {
-      "id": "f5634314b645",
-      "title": "AI Is an Anti-Tool",
-      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
-      "source": "Hacker News",
-      "source_score": 47,
-      "comments_count": 30,
-      "comments_url": "https://news.ycombinator.com/item?id=51050975",
-      "summary": "筆者はAIが従来の「ツール」とは異なり、創造性や思考プロセスを阻害する「アンチツール」であると論じています。",
-      "tags": [
-        "AI",
-        "思考",
-        "創造性"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T16:21:01Z",
-      "fetched_at": "2026-12-25T21:01:08.559296Z",
-      "title_ja": "AIはアンチツールである"
-    },
-    {
-      "id": "13bbfb281463",
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-      "source": "Hacker News",
-      "source_score": 3,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51053280",
-      "summary": "Coinbaseは、クリスマスの日に発生したエクスプロイト（不正アクセス）を確認しましたが、ユーザーの資金は安全であると表明しました。",
-      "tags": [
-        "Coinbase",
-        "セキュリティ",
-        "暗号資産"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T20:06:36Z",
-      "fetched_at": "2026-12-25T21:01:09.007614Z",
-      "title_ja": "Coinbase、クリスマスのエクスプロイトを確認、ユーザー資金は安全と発表"
-    },
-    {
-      "id": "e621a09edd33",
-      "title": "After self-hosting my email for 23 years I have thrown in the towel (2022)",
-      "url": "https://cfenollosa.com/blog/after-self-hosting-my-email-for-twenty-three-years-i-have-thrown-in-the-towel-the-oligopoly-has-won.html",
-      "source": "Hacker News",
-      "source_score": 25,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51050711",
-      "summary": "23年間メールを自己ホスティングしてきた筆者が、その困難さと、もはや個人での維持が不可能になった現状を語っています。",
-      "tags": [
-        "メール",
-        "自己ホスティング",
-        "技術ブログ"
-      ],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T15:54:48Z",
-      "fetched_at": "2026-12-25T21:01:09.265409Z",
-      "title_ja": "23年間のメール自己ホスティングを経て、ついに諦めた（2022年）"
-    },
-    {
-      "id": "06c9ddb57820",
-      "title": "HTTPS: //www.springer.com/ has been down for two days now",
-      "url": "http://status.springer.com/",
-      "source": "Hacker News",
-      "source_score": 7,
-      "comments_count": 2,
-      "comments_url": "https://news.ycombinator.com/item?id=51052757",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T19:09:44Z",
-      "fetched_at": "2026-12-25T21:01:09.450109Z"
-    },
-    {
-      "id": "d8693fa52329",
-      "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
-      "url": "https://twitter.com/MistralAI/status/2136113685974421903",
-      "source": "Hacker News",
-      "source_score": 29,
-      "comments_count": 8,
-      "comments_url": "https://news.ycombinator.com/item?id=51050546",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T15:36:31Z",
-      "fetched_at": "2026-12-25T21:01:09.537821Z"
-    },
-    {
-      "id": "c423aa1ab825",
-      "title": "Building a Private AI Homelab",
-      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-      "source": "Hacker News",
-      "source_score": 3,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51053076",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T19:46:29Z",
-      "fetched_at": "2026-12-25T21:01:09.709117Z"
-    },
-    {
-      "id": "01519b05a9ba",
-      "title": "Strong. Kind. Free. A minimalist framework for a good life",
-      "url": "https://strongkindfree.com/",
-      "source": "Hacker News",
-      "source_score": 14,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51050688",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T15:51:30Z",
-      "fetched_at": "2026-12-25T21:01:10.048588Z"
-    },
-    {
-      "id": "e76f196c3023",
-      "title": "Grug and Friends Get Rich",
-      "url": "https://xquant.substack.com/p/grug-and-friends-get-rich",
-      "source": "Hacker News",
-      "source_score": 8,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51051756",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T17:36:50Z",
-      "fetched_at": "2026-12-25T21:01:10.300873Z"
-    },
-    {
-      "id": "63fdf0aaa35e",
-      "title": "The battle for Bitcoin's future is about to begin",
-      "url": "https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/",
-      "source": "Hacker News",
-      "source_score": 7,
-      "comments_count": 2,
-      "comments_url": "https://news.ycombinator.com/item?id=51052450",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T18:40:29Z",
-      "fetched_at": "2026-12-25T21:01:10.389765Z"
-    },
-    {
-      "id": "d239d793cb8a",
-      "title": "You Are in a Simulation",
-      "url": "https://simulation.segfaulte.com/",
-      "source": "Hacker News",
-      "source_score": 23,
-      "comments_count": 12,
-      "comments_url": "https://news.ycombinator.com/item?id=51047450",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T08:33:49Z",
-      "fetched_at": "2026-12-25T21:01:10.898924Z"
-    },
-    {
-      "id": "6ac04289b393",
-      "title": "An uncontacted tribe has emerged from the Amazon. What should happen now?",
-      "url": "https://www.bbc.com/news/articles/cq1kk74exxmdo",
-      "source": "Hacker News",
-      "source_score": 9,
-      "comments_count": 2,
-      "comments_url": "https://news.ycombinator.com/item?id=51051810",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T17:42:14Z",
-      "fetched_at": "2026-12-25T21:01:11.143076Z"
-    },
-    {
-      "id": "3e707991a01f",
-      "title": "Tech of 2026 wasn't the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "source": "Hacker News",
-      "source_score": 11,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51051527",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T17:18:01Z",
-      "fetched_at": "2026-12-25T21:01:11.919533Z"
-    },
-    {
-      "id": "114f87154f0f",
-      "title": "Check Out the Largest Telescope Dome Perform Its First Ever Half-Turn",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "source": "Hacker News",
-      "source_score": 5,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51051998",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T17:57:49Z",
-      "fetched_at": "2026-12-25T21:01:12.035699Z"
-    },
-    {
-      "id": "7878b4cccf7c",
-      "title": "Hackers steal KLM employees' personal information in data breach",
-      "url": "https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach",
-      "source": "Hacker News",
-      "source_score": 9,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51051158",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T16:38:48Z",
-      "fetched_at": "2026-12-25T21:01:12.114763Z"
-    },
-    {
-      "id": "54f63e3e49a3",
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "source": "Hacker News",
-      "source_score": 17,
-      "comments_count": 12,
-      "comments_url": "https://news.ycombinator.com/item?id=51055742",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T00:39:14Z",
-      "fetched_at": "2026-12-26T04:01:30.726317Z"
-    },
-    {
-      "id": "c04723f8143d",
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "source": "Hacker News",
-      "source_score": 65,
-      "comments_count": 19,
-      "comments_url": "https://news.ycombinator.com/item?id=51054657",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T22:34:07Z",
-      "fetched_at": "2026-12-26T04:01:30.849491Z"
-    },
-    {
-      "id": "13acd559f7bd",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "source": "Hacker News",
-      "source_score": 137,
-      "comments_count": 71,
-      "comments_url": "https://news.ycombinator.com/item?id=51053511",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T20:26:59Z",
-      "fetched_at": "2026-12-26T04:01:31.107661Z"
-    },
-    {
-      "id": "807c25e8d6ab",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "source": "Hacker News",
-      "source_score": 8,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51056331",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T01:53:14Z",
-      "fetched_at": "2026-12-26T04:01:31.328156Z"
-    },
-    {
-      "id": "11c77d19d7db",
-      "title": "Dolphin Progress Release 2612",
-      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "source": "Hacker News",
-      "source_score": 76,
-      "comments_count": 15,
-      "comments_url": "https://news.ycombinator.com/item?id=51055724",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T00:37:41Z",
-      "fetched_at": "2026-12-26T04:01:31.792193Z"
-    },
-    {
-      "id": "7050bf4cdf7e",
-      "title": "Leonard Bernstein – What is a Melody? [video]",
-      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "source": "Hacker News",
-      "source_score": 74,
-      "comments_count": 11,
-      "comments_url": "https://news.ycombinator.com/item?id=51051835",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T17:44:51Z",
-      "fetched_at": "2026-12-26T04:01:32.389821Z"
-    },
-    {
-      "id": "e52158aa6760",
-      "title": "Hardening Neural Networks for Space",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "source": "Hacker News",
-      "source_score": 24,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51055548",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T00:19:57Z",
-      "fetched_at": "2026-12-26T04:01:32.621640Z"
-    },
-    {
-      "id": "66c40261f358",
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "url": "https://mindstalk.net/vinge/vinge-sing.html",
-      "source": "Hacker News",
-      "source_score": 3,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51056536",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T02:23:44Z",
-      "fetched_at": "2026-12-26T04:01:32.852003Z"
-    },
-    {
-      "id": "3a4fe4b14092",
-      "title": "Bash is the only tool a coding agent needs",
-      "url": "https://ytimesy.com/blog/bash-only",
-      "source": "Hacker News",
-      "source_score": 83,
-      "comments_count": 76,
-      "comments_url": "https://news.ycombinator.com/item?id=51055600",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T00:25:10Z",
-      "fetched_at": "2026-12-26T04:01:33.426745Z"
-    },
-    {
-      "id": "56db60ce665f",
-      "title": "Iran vows to destroy US AI infrastructure if war resumes",
-      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-      "source": "Hacker News",
-      "source_score": 13,
-      "comments_count": 11,
-      "comments_url": "https://news.ycombinator.com/item?id=51056597",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T02:32:50Z",
-      "fetched_at": "2026-12-26T04:01:34.379747Z"
-    },
-    {
-      "id": "3c942aced037",
-      "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
-      "url": "https://twitter.com/elonmusk/status/2136508265571721228",
-      "source": "Hacker News",
-      "source_score": 24,
-      "comments_count": 7,
-      "comments_url": "https://news.ycombinator.com/item?id=51056117",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T01:23:46Z",
-      "fetched_at": "2026-12-26T04:01:35.930117Z"
-    },
-    {
-      "id": "093cc815cde9",
-      "title": "/visualize (open-source skill to visualize anything)",
-      "url": "https://aaryan1524.github.io/Visualize/",
-      "source": "Hacker News",
-      "source_score": 75,
-      "comments_count": 12,
-      "comments_url": "https://news.ycombinator.com/item?id=51053961",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T21:11:10Z",
-      "fetched_at": "2026-12-26T04:01:36.170157Z"
-    },
-    {
-      "id": "f3ef74f379f5",
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "url": "https://heartofthelake.art/",
-      "source": "Hacker News",
-      "source_score": 47,
-      "comments_count": 45,
-      "comments_url": "https://news.ycombinator.com/item?id=51053701",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T20:44:57Z",
-      "fetched_at": "2026-12-26T04:01:38.317731Z"
-    },
-    {
-      "id": "5ce4481062ba",
-      "title": "Hyper – Distributed Firecracker VM Orchestrator Written in Elixir",
-      "url": "https://github.com/hypervm-sh/hyper",
-      "source": "Hacker News",
-      "source_score": 3,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51054518",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T22:14:14Z",
-      "fetched_at": "2026-12-26T04:01:38.687586Z"
-    },
-    {
-      "id": "bf6977a738ae",
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
-      "source": "Hacker News",
-      "source_score": 8,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51052870",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T19:23:56Z",
-      "fetched_at": "2026-12-26T04:01:38.803823Z"
-    },
-    {
-      "id": "0573117b3f3b",
-      "title": "Spaghetti Western",
-      "url": "https://en.wikipedia.org/wiki/Spaghetti_Western",
-      "source": "Hacker News",
-      "source_score": 8,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51055801",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T00:46:41Z",
-      "fetched_at": "2026-12-26T04:01:39.637031Z"
-    },
-    {
-      "id": "c767112eabf6",
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "source": "Hacker News",
-      "source_score": 159,
-      "comments_count": 165,
-      "comments_url": "https://news.ycombinator.com/item?id=51054158",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T21:29:57Z",
-      "fetched_at": "2026-12-26T04:01:39.901118Z"
-    },
-    {
-      "id": "58a6f31ec27b",
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "url": "https://github.com/ryanseys/zr",
-      "source": "Hacker News",
-      "source_score": 17,
-      "comments_count": 3,
-      "comments_url": "https://news.ycombinator.com/item?id=51054032",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T21:17:37Z",
-      "fetched_at": "2026-12-26T04:01:40.140095Z"
-    },
-    {
-      "id": "6955e7bfca40",
-      "title": "Sonic the Hedgehog 1 and 2 source code",
-      "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
-      "source": "Hacker News",
-      "source_score": 13,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51052939",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-25T19:32:12Z",
-      "fetched_at": "2026-12-26T04:01:40.259729Z"
-    },
-    {
-      "id": "bac9d954b104",
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "source": "Hacker News",
-      "source_score": 7,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51055663",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T00:31:37Z",
-      "fetched_at": "2026-12-26T04:01:41.222414Z"
-    },
-    {
-      "id": "80b4b77f1aa6",
-      "title": "DOJ Refuses to Hand over Unredacted Epstein Files to Congress",
-      "url": "https://www.ibtimes.co.uk/doj-rejects-garcia-request-unredacted-epstein-records-1840874",
-      "source": "Hacker News",
-      "source_score": 28,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51056140",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T01:26:01Z",
-      "fetched_at": "2026-12-26T04:01:41.566575Z"
-    },
-    {
       "id": "115335e54589",
       "title": "Simpler, Faster, Alternative to Nix",
       "url": "https://namios.dev/#",
@@ -3118,12 +1998,17 @@
       "source_score": 89,
       "comments_count": 37,
       "comments_url": "https://news.ycombinator.com/item?id=51060641",
-      "summary": null,
-      "tags": [],
+      "summary": "Namosは、Nixに代わる、よりシンプルで高速なパッケージマネージャーとデプロイメントツールを提供します。",
+      "tags": [
+        "パッケージ管理",
+        "DevOps",
+        "Linux"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T13:08:10Z",
-      "fetched_at": "2026-12-26T14:36:09.000094Z"
+      "fetched_at": "2026-12-26T14:36:09.000094Z",
+      "title_ja": "Nixのシンプルで高速な代替案"
     },
     {
       "id": "23e74189cc7e",
@@ -3133,12 +2018,17 @@
       "source_score": 128,
       "comments_count": 28,
       "comments_url": "https://news.ycombinator.com/item?id=51059526",
-      "summary": null,
-      "tags": [],
+      "summary": "Home Assistantで利用できる、esphomeとlvglを使用したタッチスクリーンのハードウェアプロジェクトが公開されました。",
+      "tags": [
+        "Home Assistant",
+        "IoT",
+        "ESP32"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T10:26:18Z",
-      "fetched_at": "2026-12-26T14:36:09.078801Z"
+      "fetched_at": "2026-12-26T14:36:09.078801Z",
+      "title_ja": "Home Assistant向けタッチスクリーン - esphome / lvgl (Show HN)"
     },
     {
       "id": "094c513b2e02",
@@ -3148,12 +2038,17 @@
       "source_score": 83,
       "comments_count": 30,
       "comments_url": "https://news.ycombinator.com/item?id=51060623",
-      "summary": null,
-      "tags": [],
+      "summary": "データセンター建設のために、ジョージア州の自宅が公共事業（eminent domain）により収用されたという投稿です。",
+      "tags": [
+        "社会問題",
+        "土地収用",
+        "データセンター"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T13:05:59Z",
-      "fetched_at": "2026-12-26T14:36:09.155302Z"
+      "fetched_at": "2026-12-26T14:36:09.155302Z",
+      "title_ja": "データセンター建設のため、ジョージア州の自宅が収用される"
     },
     {
       "id": "97990b6fb6e0",
@@ -3163,12 +2058,17 @@
       "source_score": 110,
       "comments_count": 66,
       "comments_url": "https://news.ycombinator.com/item?id=51058181",
-      "summary": null,
-      "tags": [],
+      "summary": "Firefoxに実装された、ネットワーク接続の遅延を回避するHappy Eyeballs v3についての情報です。",
+      "tags": [
+        "ネットワーク",
+        "Firefox",
+        "技術標準"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T06:49:32Z",
-      "fetched_at": "2026-12-26T14:36:09.583646Z"
+      "fetched_at": "2026-12-26T14:36:09.583646Z",
+      "title_ja": "FirefoxにおけるHappy Eyeballs v3"
     },
     {
       "id": "7acdbf4541d3",
@@ -3178,12 +2078,17 @@
       "source_score": 31,
       "comments_count": 7,
       "comments_url": "https://news.ycombinator.com/item?id=51060935",
-      "summary": null,
-      "tags": [],
+      "summary": "StarCraft 2において、WannaCryマルウェアに関連する問題により、マップの公開機能が一時的に無効化されました。この措置は、セキュリティ上の懸念に対応するためのものです。",
+      "tags": [
+        "StarCraft 2",
+        "マルウェア",
+        "セキュリティ"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T13:43:39Z",
-      "fetched_at": "2026-12-26T14:36:09.674052Z"
+      "fetched_at": "2026-12-26T14:36:09.674052Z",
+      "title_ja": "StarCraft 2、WannaCryマルウェアの影響でマップ公開機能が一時停止"
     },
     {
       "id": "f0273d6672a7",
@@ -3193,27 +2098,17 @@
       "source_score": 40,
       "comments_count": 7,
       "comments_url": "https://news.ycombinator.com/item?id=51058956",
-      "summary": null,
-      "tags": [],
+      "summary": "glibcライブラリに含まれるcbrt（立方根）関数が、数学的な単調性の性質を満たしていないことが指摘されています。これは、特定の状況下で予期せぬ結果を生じる可能性があります。",
+      "tags": [
+        "glibc",
+        "プログラミング",
+        "数学"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T08:55:13Z",
-      "fetched_at": "2026-12-26T14:36:09.756845Z"
-    },
-    {
-      "id": "1bcbd3ec125a",
-      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-      "url": "https://9mothers.com/careers",
-      "source": "Hacker News",
-      "source_score": 1,
-      "comments_count": 0,
-      "comments_url": "https://news.ycombinator.com/item?id=51060154",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T12:00:09Z",
-      "fetched_at": "2026-12-26T14:36:09.862691Z"
+      "fetched_at": "2026-12-26T14:36:09.756845Z",
+      "title_ja": "Glibcのcbrt関数が単調性を満たさない問題"
     },
     {
       "id": "2c46415221ed",
@@ -3223,12 +2118,17 @@
       "source_score": 19,
       "comments_count": 17,
       "comments_url": "https://news.ycombinator.com/item?id=51060978",
-      "summary": null,
-      "tags": [],
+      "summary": "ドイツの声優たちは、AI技術の進化によって仕事が奪われることへの懸念を抱いています。AIによる音声合成技術の発展が、彼らの職業に大きな影響を与える可能性があります。",
+      "tags": [
+        "AI",
+        "声優",
+        "雇用"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T13:48:56Z",
-      "fetched_at": "2026-12-26T14:36:09.944767Z"
+      "fetched_at": "2026-12-26T14:36:09.944767Z",
+      "title_ja": "AIによる声優の仕事奪取を懸念するドイツの声優たち"
     },
     {
       "id": "f2c9792302ca",
@@ -3238,12 +2138,17 @@
       "source_score": 16,
       "comments_count": 3,
       "comments_url": "https://news.ycombinator.com/item?id=51061201",
-      "summary": null,
-      "tags": [],
+      "summary": "1つのビットの誤り（bit flip）が、ロシア製Kh-101ミサイルをフィンランドへ向かわせる原因となった可能性が示唆されています。これは、システムエラーの重大な影響を示しています。",
+      "tags": [
+        "ミサイル",
+        "システムエラー",
+        "サイバーセキュリティ"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T14:11:10Z",
-      "fetched_at": "2026-12-26T14:36:10.032542Z"
+      "fetched_at": "2026-12-26T14:36:10.032542Z",
+      "title_ja": "ビット1つの誤りがロシア製ミサイルをフィンランドへ向かわせた可能性"
     },
     {
       "id": "5d96b1cea1c5",
@@ -3253,12 +2158,17 @@
       "source_score": 9,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=51060984",
-      "summary": null,
-      "tags": [],
+      "summary": "研究室で人工的な雷を発生させる技術が、化石燃料に依存しない、より環境に優しい肥料の製造方法として注目されています。この技術は、窒素固定のプロセスを模倣し、大気中の窒素を肥料の原料に変換します。",
+      "tags": [
+        "環境技術",
+        "肥料製造",
+        "再生可能エネルギー"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T13:49:38Z",
-      "fetched_at": "2026-12-26T14:36:10.284995Z"
+      "fetched_at": "2026-12-26T14:36:10.284995Z",
+      "title_ja": "研究室で作る人工雷が、化石燃料を使わないよりクリーンな肥料を生成"
     },
     {
       "id": "8a5017155ecf",
@@ -3268,12 +2178,17 @@
       "source_score": 18,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=51060980",
-      "summary": null,
-      "tags": [],
+      "summary": "オランダにおいて、Meta（旧Facebook）が販売するスマートグラスが、プライバシーに関する懸念から販売禁止となりました。これは、個人データの収集と利用に関する規制強化の一環と考えられます。",
+      "tags": [
+        "プライバシー",
+        "スマートグラス",
+        "規制"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T13:49:14Z",
-      "fetched_at": "2026-12-26T14:36:10.360830Z"
+      "fetched_at": "2026-12-26T14:36:10.360830Z",
+      "title_ja": "オランダでMeta製スマートグラスの販売が禁止に"
     },
     {
       "id": "9be9f4936cb0",
@@ -3283,12 +2198,17 @@
       "source_score": 26,
       "comments_count": 12,
       "comments_url": "https://news.ycombinator.com/item?id=51060211",
-      "summary": null,
-      "tags": [],
+      "summary": "GrapheneOSは、Androidベースのプライバシー重視OSとして、この1年間で大きな進歩を遂げました。セキュリティ機能の強化や、より使いやすいインターフェースの実現を目指しています。",
+      "tags": [
+        "プライバシーOS",
+        "セキュリティ",
+        "Android"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T12:09:13Z",
-      "fetched_at": "2026-12-26T14:36:10.780957Z"
+      "fetched_at": "2026-12-26T14:36:10.780957Z",
+      "title_ja": "GrapheneOSの1年"
     },
     {
       "id": "b17edf87dba1",
@@ -3298,12 +2218,17 @@
       "source_score": 56,
       "comments_count": 21,
       "comments_url": "https://news.ycombinator.com/item?id=51058093",
-      "summary": null,
-      "tags": [],
+      "summary": "Bookwormは、3Dモデルが埋め込まれたPDFファイルを、直感的なインターフェースで閲覧できる新しいPDFリーダーです。これにより、技術文書や設計図などの3Dコンテンツの共有と確認が容易になります。",
+      "tags": [
+        "PDFリーダー",
+        "3Dビューア",
+        "技術文書"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T06:32:15Z",
-      "fetched_at": "2026-12-26T14:36:11.373255Z"
+      "fetched_at": "2026-12-26T14:36:11.373255Z",
+      "title_ja": "Bookworm: 3D PDFリーダー"
     },
     {
       "id": "ed6cba217256",
@@ -3313,27 +2238,17 @@
       "source_score": 38,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=51058253",
-      "summary": null,
-      "tags": [],
+      "summary": "SonicBoomのバージョン0.2.0がリリースされ、Vulkan APIのサポートと、Software Bill of Materials（SBoM）のコンパクト化が実現しました。これにより、パフォーマンスとセキュリティ管理の効率が向上します。",
+      "tags": [
+        "ソフトウェアサプライチェーン",
+        "Vulkan",
+        "SBoM"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T07:02:46Z",
-      "fetched_at": "2026-12-26T14:36:11.614831Z"
-    },
-    {
-      "id": "fc5f21ec3ced",
-      "title": "OpenPOL: An open project to build an AI that belongs to everyone",
-      "url": "https://github.com/openpol-world/openpol",
-      "source": "Hacker News",
-      "source_score": 11,
-      "comments_count": 1,
-      "comments_url": "https://news.ycombinator.com/item?id=51057625",
-      "summary": null,
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T05:06:00Z",
-      "fetched_at": "2026-12-26T14:36:12.595542Z"
+      "fetched_at": "2026-12-26T14:36:11.614831Z",
+      "title_ja": "SonicBoom-v0.2.0、VulkanとコンパクトなSBoM"
     },
     {
       "id": "d262c05eefff",
@@ -3343,12 +2258,17 @@
       "source_score": 73,
       "comments_count": 91,
       "comments_url": "https://news.ycombinator.com/item?id=51059804",
-      "summary": null,
-      "tags": [],
+      "summary": "ロンドンで導入されている顔認識カメラは、犯罪抑止というセキュリティ目的と、市民のプライバシー保護という間で議論を呼んでいます。",
+      "tags": [
+        "顔認識",
+        "プライバシー",
+        "セキュリティ"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T11:10:31Z",
-      "fetched_at": "2026-12-26T14:36:12.759940Z"
+      "fetched_at": "2026-12-26T14:36:12.759940Z",
+      "title_ja": "ロンドンの顔認識カメラ、セキュリティとプライバシーの境界線を曖昧にする"
     },
     {
       "id": "42a592a1affc",
@@ -3358,12 +2278,17 @@
       "source_score": 21,
       "comments_count": 5,
       "comments_url": "https://news.ycombinator.com/item?id=51058586",
-      "summary": null,
-      "tags": [],
+      "summary": "FreeBSDプロジェクトは、最新バージョンであるFreeBSD 15.2のリリースを発表しました。このリリースには、様々な機能改善とバグ修正が含まれています。",
+      "tags": [
+        "FreeBSD",
+        "OS",
+        "リリースノート"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T07:50:12Z",
-      "fetched_at": "2026-12-26T14:36:13.756443Z"
+      "fetched_at": "2026-12-26T14:36:13.756443Z",
+      "title_ja": "FreeBSD 15.2-Release発表"
     },
     {
       "id": "dffa68758eb7",
@@ -3373,12 +2298,17 @@
       "source_score": 19,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=51058504",
-      "summary": null,
-      "tags": [],
+      "summary": "韓国の税関システムにおいて、AI搭載のハッキングにより86万人の旅行者の個人情報やパスポート情報が流出しました。",
+      "tags": [
+        "情報漏洩",
+        "サイバーセキュリティ",
+        "個人情報"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T07:37:00Z",
-      "fetched_at": "2026-12-26T14:36:14.249856Z"
+      "fetched_at": "2026-12-26T14:36:14.249856Z",
+      "title_ja": "86万人の旅行者データ、パスポート情報が流出：韓国税関システム"
     },
     {
       "id": "15965568ce52",
@@ -3388,12 +2318,17 @@
       "source_score": 6,
       "comments_count": 2,
       "comments_url": "https://news.ycombinator.com/item?id=51057430",
-      "summary": null,
-      "tags": [],
+      "summary": "Scuroは、Linux上で動作する軽量でセキュリティに重点を置いたMicroVMエンジンです。開発者がGitHubで公開しています。",
+      "tags": [
+        "Linux",
+        "MicroVM",
+        "セキュリティ"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T04:32:09Z",
-      "fetched_at": "2026-12-26T14:36:14.587433Z"
+      "fetched_at": "2026-12-26T14:36:14.587433Z",
+      "title_ja": "Show HN: Scuro – Linux向け軽量・セキュリティ重視のMicroVMエンジン"
     },
     {
       "id": "e9e0b1b3d522",
@@ -3403,12 +2338,17 @@
       "source_score": 22,
       "comments_count": 13,
       "comments_url": "https://news.ycombinator.com/item?id=51053815",
-      "summary": null,
-      "tags": [],
+      "summary": "ネットワーク遅延のみを利用して、ユーザーがどこからアクセスしているかを推定するサービス「Roughly Here」に関する記事です。",
+      "tags": [
+        "位置情報",
+        "ネットワーク",
+        "Webサービス"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-25T20:55:43Z",
-      "fetched_at": "2026-12-26T14:36:14.677157Z"
+      "fetched_at": "2026-12-26T14:36:14.677157Z",
+      "title_ja": "ネットワーク遅延のみで位置を特定する「Roughly Here」"
     },
     {
       "id": "9305a4bda977",
@@ -3418,12 +2358,17 @@
       "source_score": 7,
       "comments_count": 0,
       "comments_url": "https://news.ycombinator.com/item?id=51059460",
-      "summary": null,
-      "tags": [],
+      "summary": "OCamlで開発された、Elm言語のコンパイラ「Dartea」と、サンドボックス環境で動作するElmインタプリタ「teagent」が発表されました。",
+      "tags": [
+        "プログラミング言語",
+        "コンパイラ",
+        "OCaml"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T10:14:27Z",
-      "fetched_at": "2026-12-26T14:36:15.615553Z"
+      "fetched_at": "2026-12-26T14:36:15.615553Z",
+      "title_ja": "OCamlで書かれたElmコンパイラとサンドボックス化されたElmインタプリタ「Dartea」と「teagent」"
     },
     {
       "id": "6f6c1d4c7cb1",
@@ -3433,12 +2378,17 @@
       "source_score": 5,
       "comments_count": 1,
       "comments_url": "https://news.ycombinator.com/item?id=51057166",
-      "summary": null,
-      "tags": [],
+      "summary": "DGX Sparksを管理するためのmacOSネイティブの制御プレーンツール「Sparkish」がGitHubで公開されました。",
+      "tags": [
+        "開発ツール",
+        "macOS",
+        "GPU"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T03:48:53Z",
-      "fetched_at": "2026-12-26T14:36:16.212673Z"
+      "fetched_at": "2026-12-26T14:36:16.212673Z",
+      "title_ja": "DGX Sparks用Macネイティブ制御プレーン「Sparkish」の公開"
     },
     {
       "id": "aa94a523c0d9",
@@ -3448,27 +2398,17 @@
       "source_score": 50,
       "comments_count": 6,
       "comments_url": "https://news.ycombinator.com/item?id=51057756",
-      "summary": null,
-      "tags": [],
+      "summary": "ユーザーが人間であることを確認するプロセスが、インターネットの健全性を維持するために重要であるという視点から論じられています。",
+      "tags": [
+        "セキュリティ",
+        "認証",
+        "インターネット"
+      ],
       "interest_score": 0,
       "matched_keywords": [],
       "created_at": "2026-12-26T05:33:15Z",
-      "fetched_at": "2026-12-26T14:36:16.296161Z"
-    },
-    {
-      "id": "4fd3e1292e8a",
-      "title": "[GitHub] google/or-tools",
-      "url": "https://github.com/google/or-tools",
-      "source": "GitHub Trending",
-      "source_score": 15073,
-      "comments_count": 127,
-      "comments_url": "https://github.com/google/or-tools/issues",
-      "summary": "Google's Operations Research tools:",
-      "tags": [],
-      "interest_score": 0,
-      "matched_keywords": [],
-      "created_at": "2026-12-26T14:36:18.787781Z",
-      "fetched_at": "2026-12-26T14:36:18.787782Z"
+      "fetched_at": "2026-12-26T14:36:16.296161Z",
+      "title_ja": "あなたは認証済み人間ですか？"
     },
     {
       "id": "51b54e6ba59d",
@@ -12469,6 +11409,786 @@
       "matched_keywords": [],
       "created_at": "2027-01-01T16:15:55.541085Z",
       "fetched_at": "2027-01-01T16:15:55.541087Z"
+    },
+    {
+      "id": "bb5d90a91c37",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "Hacker News",
+      "source_score": 115,
+      "comments_count": 22,
+      "comments_url": "https://news.ycombinator.com/item?id=51155532",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-02T02:42:33Z",
+      "fetched_at": "2027-01-02T04:22:00.329572Z"
+    },
+    {
+      "id": "917a1a8254a7",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "Hacker News",
+      "source_score": 732,
+      "comments_count": 242,
+      "comments_url": "https://news.ycombinator.com/item?id=51148915",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T17:06:58Z",
+      "fetched_at": "2027-01-02T04:22:00.666743Z"
+    },
+    {
+      "id": "9b210abefe04",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "source": "Hacker News",
+      "source_score": 192,
+      "comments_count": 99,
+      "comments_url": "https://news.ycombinator.com/item?id=51146566",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T13:29:19Z",
+      "fetched_at": "2027-01-02T04:22:00.786563Z"
+    },
+    {
+      "id": "660a8e381488",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "source": "Hacker News",
+      "source_score": 161,
+      "comments_count": 42,
+      "comments_url": "https://news.ycombinator.com/item?id=51092557",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-28T19:09:21Z",
+      "fetched_at": "2027-01-02T04:22:00.906743Z"
+    },
+    {
+      "id": "506f26a9ef76",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "Hacker News",
+      "source_score": 181,
+      "comments_count": 61,
+      "comments_url": "https://news.ycombinator.com/item?id=51151577",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T20:14:16Z",
+      "fetched_at": "2027-01-02T04:22:01.029125Z"
+    },
+    {
+      "id": "776438defddc",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "source": "Hacker News",
+      "source_score": 519,
+      "comments_count": 475,
+      "comments_url": "https://news.ycombinator.com/item?id=51147917",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T15:43:02Z",
+      "fetched_at": "2027-01-02T04:22:01.270288Z"
+    },
+    {
+      "id": "505ee72b069c",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "source": "Hacker News",
+      "source_score": 160,
+      "comments_count": 72,
+      "comments_url": "https://news.ycombinator.com/item?id=51155182",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-02T01:59:26Z",
+      "fetched_at": "2027-01-02T04:22:01.389632Z"
+    },
+    {
+      "id": "4a7648751ac9",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "source_score": 174,
+      "comments_count": 31,
+      "comments_url": "https://news.ycombinator.com/item?id=51152038",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T20:54:03Z",
+      "fetched_at": "2027-01-02T04:22:01.500398Z"
+    },
+    {
+      "id": "e83cdaecd370",
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "source": "Hacker News",
+      "source_score": 45,
+      "comments_count": 7,
+      "comments_url": "https://news.ycombinator.com/item?id=51130128",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T08:43:21Z",
+      "fetched_at": "2027-01-02T04:22:01.613896Z"
+    },
+    {
+      "id": "e6e5ff6eed69",
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "source": "Hacker News",
+      "source_score": 56,
+      "comments_count": 26,
+      "comments_url": "https://news.ycombinator.com/item?id=51154626",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-02T00:52:42Z",
+      "fetched_at": "2027-01-02T04:22:01.727656Z"
+    },
+    {
+      "id": "565c76b3d090",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "source": "Hacker News",
+      "source_score": 76,
+      "comments_count": 125,
+      "comments_url": "https://news.ycombinator.com/item?id=51153027",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T22:25:11Z",
+      "fetched_at": "2027-01-02T04:22:01.861958Z"
+    },
+    {
+      "id": "ea2e0f369114",
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "source": "Hacker News",
+      "source_score": 63,
+      "comments_count": 18,
+      "comments_url": "https://news.ycombinator.com/item?id=51152947",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T22:17:40Z",
+      "fetched_at": "2027-01-02T04:22:02.524341Z"
+    },
+    {
+      "id": "b101b3be515b",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer",
+      "source": "Hacker News",
+      "source_score": 1,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51152127",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T21:00:50Z",
+      "fetched_at": "2027-01-02T04:22:02.647500Z"
+    },
+    {
+      "id": "f9274fe5cb34",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "source": "Hacker News",
+      "source_score": 68,
+      "comments_count": 7,
+      "comments_url": "https://news.ycombinator.com/item?id=51148809",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:58:18Z",
+      "fetched_at": "2027-01-02T04:22:03.006371Z"
+    },
+    {
+      "id": "ea9c7887f429",
+      "title": "6K Monitors",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "source": "Hacker News",
+      "source_score": 76,
+      "comments_count": 108,
+      "comments_url": "https://news.ycombinator.com/item?id=51148415",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:26:24Z",
+      "fetched_at": "2027-01-02T04:22:03.119074Z"
+    },
+    {
+      "id": "cabf4595fbad",
+      "title": "The largest ever scorpion may be a crustacean",
+      "url": "https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html",
+      "source": "Hacker News",
+      "source_score": 5,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51127574",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T02:02:14Z",
+      "fetched_at": "2027-01-02T04:22:03.235157Z"
+    },
+    {
+      "id": "5c01651b93d8",
+      "title": "The Nth Country Experiment",
+      "url": "https://en.wikipedia.org/wiki/Nth_Country_Experiment",
+      "source": "Hacker News",
+      "source_score": 13,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51127953",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T02:48:44Z",
+      "fetched_at": "2027-01-02T04:22:03.354208Z"
+    },
+    {
+      "id": "669c764dcfef",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "source": "Hacker News",
+      "source_score": 215,
+      "comments_count": 57,
+      "comments_url": "https://news.ycombinator.com/item?id=51148479",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:32:13Z",
+      "fetched_at": "2027-01-02T04:22:03.464550Z"
+    },
+    {
+      "id": "67f80998ea79",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "source": "Hacker News",
+      "source_score": 46,
+      "comments_count": 23,
+      "comments_url": "https://news.ycombinator.com/item?id=51153896",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T23:40:58Z",
+      "fetched_at": "2027-01-02T04:22:03.576510Z"
+    },
+    {
+      "id": "9cf88fbdd4f2",
+      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+      "source": "Hacker News",
+      "source_score": 49,
+      "comments_count": 22,
+      "comments_url": "https://news.ycombinator.com/item?id=51148101",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:00:15Z",
+      "fetched_at": "2027-01-02T04:22:03.804447Z"
+    },
+    {
+      "id": "dd6a626d59bb",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "source": "Hacker News",
+      "source_score": 38,
+      "comments_count": 4,
+      "comments_url": "https://news.ycombinator.com/item?id=51152617",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T21:44:14Z",
+      "fetched_at": "2027-01-02T04:22:04.041034Z"
+    },
+    {
+      "id": "8fd3902f6232",
+      "title": "Italian Radio 1983: A technical discussion",
+      "url": "https://nihilarity.com/reconstructing-rock-time/",
+      "source": "Hacker News",
+      "source_score": 36,
+      "comments_count": 6,
+      "comments_url": "https://news.ycombinator.com/item?id=51147904",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T15:42:15Z",
+      "fetched_at": "2027-01-02T04:22:04.405620Z"
+    },
+    {
+      "id": "13a9c8382a40",
+      "title": "2026 Letter",
+      "url": "https://danwang.co/2026-letter/",
+      "source": "Hacker News",
+      "source_score": 63,
+      "comments_count": 9,
+      "comments_url": "https://news.ycombinator.com/item?id=51150548",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T18:57:19Z",
+      "fetched_at": "2027-01-02T04:22:04.586382Z"
+    },
+    {
+      "id": "dcabe314b796",
+      "title": "Welp, my thesis problem is probably solved now",
+      "url": "https://juliptic.github.io/posts/2026/12/welp/",
+      "source": "Hacker News",
+      "source_score": 218,
+      "comments_count": 185,
+      "comments_url": "https://news.ycombinator.com/item?id=51144680",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T09:35:36Z",
+      "fetched_at": "2027-01-02T04:22:04.713748Z"
+    },
+    {
+      "id": "beeaa0409ca3",
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "url": "https://bigwide.net/",
+      "source": "Hacker News",
+      "source_score": 127,
+      "comments_count": 39,
+      "comments_url": "https://news.ycombinator.com/item?id=51135410",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-31T16:57:51Z",
+      "fetched_at": "2027-01-02T04:22:04.919645Z"
+    },
+    {
+      "id": "f4c52807c50e",
+      "title": "How to squeeze a ballet into 64KiB",
+      "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
+      "source": "Hacker News",
+      "source_score": 49,
+      "comments_count": 6,
+      "comments_url": "https://news.ycombinator.com/item?id=51125096",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-30T22:02:08Z",
+      "fetched_at": "2027-01-02T04:22:05.088390Z"
+    },
+    {
+      "id": "96c69a2e6017",
+      "title": "Gandi.net outage, looks to be a security incident",
+      "url": "https://status.gandi.net",
+      "source": "Hacker News",
+      "source_score": 34,
+      "comments_count": 8,
+      "comments_url": "https://news.ycombinator.com/item?id=51153254",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T22:43:48Z",
+      "fetched_at": "2027-01-02T04:22:05.205685Z"
+    },
+    {
+      "id": "478e9d6fd848",
+      "title": "Show HN: Big Dill – Pickleball in the browser",
+      "url": "https://playbigdill.com/",
+      "source": "Hacker News",
+      "source_score": 41,
+      "comments_count": 14,
+      "comments_url": "https://news.ycombinator.com/item?id=51148106",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:00:33Z",
+      "fetched_at": "2027-01-02T04:22:05.428601Z"
+    },
+    {
+      "id": "acf4cb87c394",
+      "title": "We got a copy of a scammer's computer drive",
+      "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+      "source": "Hacker News",
+      "source_score": 53,
+      "comments_count": 14,
+      "comments_url": "https://news.ycombinator.com/item?id=51142435",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T03:22:05Z",
+      "fetched_at": "2027-01-02T04:22:05.651794Z"
+    },
+    {
+      "id": "2de11d48aec4",
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "source": "Hacker News",
+      "source_score": 61,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51151467",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T20:03:12Z",
+      "fetched_at": "2027-01-02T04:22:05.866096Z"
+    },
+    {
+      "id": "07fce6cb587e",
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "source": "Hacker News",
+      "source_score": 104,
+      "comments_count": 145,
+      "comments_url": "https://news.ycombinator.com/item?id=51148392",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:24:32Z",
+      "fetched_at": "2027-01-02T04:22:05.984601Z"
+    },
+    {
+      "id": "a3089d329b23",
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "url": "https://github.com/calebj0seph/yonder",
+      "source": "Hacker News",
+      "source_score": 23,
+      "comments_count": 3,
+      "comments_url": "https://news.ycombinator.com/item?id=51148930",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T17:07:50Z",
+      "fetched_at": "2027-01-02T04:22:06.108271Z"
+    },
+    {
+      "id": "925b0ac28096",
+      "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+      "url": "https://github.com/iamjackg/mi1gba",
+      "source": "Hacker News",
+      "source_score": 23,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51148773",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:56:17Z",
+      "fetched_at": "2027-01-02T04:22:06.464437Z"
+    },
+    {
+      "id": "27b348b18cca",
+      "title": "U.S. and Israel launch major new attack on Iran",
+      "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414",
+      "source": "Hacker News",
+      "source_score": 35,
+      "comments_count": 9,
+      "comments_url": "https://news.ycombinator.com/item?id=51154987",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-02T01:34:32Z",
+      "fetched_at": "2027-01-02T04:22:06.713016Z"
+    },
+    {
+      "id": "b9e66362d09f",
+      "title": "Show HN: Math Skill Trees",
+      "url": "https://mathy.game/skill-trees",
+      "source": "Hacker News",
+      "source_score": 30,
+      "comments_count": 4,
+      "comments_url": "https://news.ycombinator.com/item?id=51152027",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T20:53:05Z",
+      "fetched_at": "2027-01-02T04:22:06.826940Z"
+    },
+    {
+      "id": "a350f581b046",
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "source": "Hacker News",
+      "source_score": 84,
+      "comments_count": 6,
+      "comments_url": "https://news.ycombinator.com/item?id=51147777",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T15:29:57Z",
+      "fetched_at": "2027-01-02T04:22:07.047389Z"
+    },
+    {
+      "id": "8c2607c03891",
+      "title": "Analysing 2048 on a 3×3 board",
+      "url": "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/",
+      "source": "Hacker News",
+      "source_score": 42,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51110706",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-29T21:53:56Z",
+      "fetched_at": "2027-01-02T04:22:07.431441Z"
+    },
+    {
+      "id": "efde964cde46",
+      "title": "Show HN: I typeset 27,000 books to make a new literature archive",
+      "url": "https://whimsy.fm/archive",
+      "source": "Hacker News",
+      "source_score": 20,
+      "comments_count": 19,
+      "comments_url": "https://news.ycombinator.com/item?id=51147606",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T15:11:35Z",
+      "fetched_at": "2027-01-02T04:22:07.549719Z"
+    },
+    {
+      "id": "b1b35e71c4e6",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "source": "Hacker News",
+      "source_score": 290,
+      "comments_count": 92,
+      "comments_url": "https://news.ycombinator.com/item?id=51149357",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T17:37:41Z",
+      "fetched_at": "2027-01-02T04:22:07.896195Z"
+    },
+    {
+      "id": "6b7963b4a7db",
+      "title": "Agents Don't Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "source": "Hacker News",
+      "source_score": 7,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=51153991",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T23:50:20Z",
+      "fetched_at": "2027-01-02T04:22:08.226992Z"
+    },
+    {
+      "id": "de0696bc30d1",
+      "title": "Ophanim; or, How many angels can dance on a circuit board? (2025)",
+      "url": "https://christianmoe.com/en/blog/2025/Ophanim.html",
+      "source": "Hacker News",
+      "source_score": 12,
+      "comments_count": 1,
+      "comments_url": "https://news.ycombinator.com/item?id=51118726",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-30T13:36:11Z",
+      "fetched_at": "2027-01-02T04:22:08.456892Z"
+    },
+    {
+      "id": "10edf59e4080",
+      "title": "BigTime – Characterizing Large Time Service Providers",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3856960",
+      "source": "Hacker News",
+      "source_score": 21,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51147715",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T15:22:35Z",
+      "fetched_at": "2027-01-02T04:22:08.947544Z"
+    },
+    {
+      "id": "ec79e388e69f",
+      "title": "Iranian Ayatollah Mojtaba Khamenei \"presumed\" to be dead",
+      "url": "https://twitter.com/GBNEWS/status/2139147800461853153",
+      "source": "Hacker News",
+      "source_score": 9,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51155653",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-02T02:57:12Z",
+      "fetched_at": "2027-01-02T04:22:09.645185Z"
+    },
+    {
+      "id": "6de9afa1dd8c",
+      "title": "A deep dive into clock comparisons using telecommunication fibers [video]",
+      "url": "https://media.ccc.de/v/40c3-2894-about-time-a-deep-dive-into-clock-comparisons-using-telecommunication-fibers",
+      "source": "Hacker News",
+      "source_score": 11,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51148814",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:58:27Z",
+      "fetched_at": "2027-01-02T04:22:10.005575Z"
+    },
+    {
+      "id": "b78d12332770",
+      "title": "Forest Trail",
+      "url": "https://foresttrail.pages.dev/",
+      "source": "Hacker News",
+      "source_score": 28,
+      "comments_count": 5,
+      "comments_url": "https://news.ycombinator.com/item?id=51125869",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-30T23:01:17Z",
+      "fetched_at": "2027-01-02T04:22:10.597055Z"
+    },
+    {
+      "id": "c23d325d6d7d",
+      "title": "Porkbun's AI-generated blog post shilling for .web",
+      "url": "https://porkbun.com/tld/web",
+      "source": "Hacker News",
+      "source_score": 20,
+      "comments_count": 6,
+      "comments_url": "https://news.ycombinator.com/item?id=51153249",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T22:43:18Z",
+      "fetched_at": "2027-01-02T04:22:10.851442Z"
+    },
+    {
+      "id": "511bfd968836",
+      "title": "Rambling about solar flux cycles",
+      "url": "https://doctorsensei.com/rambling-about-solar-flux-cycles.html",
+      "source": "Hacker News",
+      "source_score": 7,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51148597",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T16:41:43Z",
+      "fetched_at": "2027-01-02T04:22:10.968731Z"
+    },
+    {
+      "id": "b61a55f2c304",
+      "title": "A Lean introduction to dependent types",
+      "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+      "source": "Hacker News",
+      "source_score": 6,
+      "comments_count": 0,
+      "comments_url": "https://news.ycombinator.com/item?id=51154432",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-02T00:32:46Z",
+      "fetched_at": "2027-01-02T04:22:11.196062Z"
+    },
+    {
+      "id": "73ec5170b4d5",
+      "title": "Show HN: Explore New York City in Lego",
+      "url": "https://brandonbarker.me/brick-nyc/",
+      "source": "Hacker News",
+      "source_score": 9,
+      "comments_count": 10,
+      "comments_url": "https://news.ycombinator.com/item?id=51151198",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T19:42:50Z",
+      "fetched_at": "2027-01-02T04:22:11.317519Z"
+    },
+    {
+      "id": "b4531639c646",
+      "title": "Why copy-protected Apple II floppies look corrupt to a disk checker",
+      "url": "https://norsewanderer.com/blog/BlogDSK9.html",
+      "source": "Hacker News",
+      "source_score": 14,
+      "comments_count": 2,
+      "comments_url": "https://news.ycombinator.com/item?id=51111227",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2026-12-29T22:33:08Z",
+      "fetched_at": "2027-01-02T04:22:12.027040Z"
+    },
+    {
+      "id": "f17667f4ef42",
+      "title": "U.S. and Israel launch major strikes against Iran",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "source": "Hacker News",
+      "source_score": 74,
+      "comments_count": 43,
+      "comments_url": "https://news.ycombinator.com/item?id=51153477",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T23:01:36Z",
+      "fetched_at": "2027-01-02T04:22:12.485133Z"
+    },
+    {
+      "id": "defea49e38a2",
+      "title": "A list of disposable email domains",
+      "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "source": "Hacker News",
+      "source_score": 59,
+      "comments_count": 43,
+      "comments_url": "https://news.ycombinator.com/item?id=51148908",
+      "summary": null,
+      "tags": [],
+      "interest_score": 0,
+      "matched_keywords": [],
+      "created_at": "2027-01-01T17:06:39Z",
+      "fetched_at": "2027-01-02T04:22:12.832487Z"
     }
   ]
 }
